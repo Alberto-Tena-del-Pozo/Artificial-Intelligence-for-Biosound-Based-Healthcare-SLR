@@ -1,0 +1,93 @@
+﻿Study ID,Real-time capability standardized,Deployment maturity standardized,Eligible,Eligibility decision,Decision reason
+2,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+9,"Claimed, not demonstrated",Pilot deployment,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+10,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+11,Computational real-time demonstrated,Pilot deployment,True,Included in restricted synthesis,Computational demonstration
+13,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+18,Not reported,Functional prototype,False,Excluded from restricted synthesis,Real-time capability not reported
+19,Not reported,Functional prototype,False,Excluded from restricted synthesis,Real-time capability not reported
+21,Not reported,Functional prototype,False,Excluded from restricted synthesis,Real-time capability not reported
+23,"Claimed, not demonstrated",Pilot deployment,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+32,"Claimed, not demonstrated",Pilot deployment,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+37,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+51,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+52,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+55,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+57,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+59,Computational real-time demonstrated,Functional prototype,True,Included in restricted synthesis,Computational demonstration
+60,Computational real-time demonstrated,Pilot deployment,True,Included in restricted synthesis,Computational demonstration
+77,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+78,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+110,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+111,Not reported,Functional prototype,False,Excluded from restricted synthesis,Real-time capability not reported
+121,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+123,Computational real-time demonstrated,Functional prototype,True,Included in restricted synthesis,Computational demonstration
+131,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+138,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+139,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+142,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+151,Computational real-time demonstrated,Functional prototype,True,Included in restricted synthesis,Computational demonstration
+154,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+157,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+161,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+162,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+165,"Claimed, not demonstrated",Pilot deployment,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+172,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+176,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+177,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+178,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+191,Computational real-time demonstrated,Functional prototype,True,Included in restricted synthesis,Computational demonstration
+192,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+194,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+197,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+211,Computational real-time demonstrated,Functional prototype,True,Included in restricted synthesis,Computational demonstration
+222,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+228,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+230,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+232,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+234,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+235,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+240,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+249,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+252,Not reported,Functional prototype,False,Excluded from restricted synthesis,Real-time capability not reported
+257,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+260,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+264,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+266,Operational real-time demonstrated,Pilot deployment,True,Included in restricted synthesis,Operational demonstration
+270,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+271,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+278,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+279,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+281,Computational real-time demonstrated,Functional prototype,True,Included in restricted synthesis,Computational demonstration
+291,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+292,Computational real-time demonstrated,Pilot deployment,True,Included in restricted synthesis,Computational demonstration
+295,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+304,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+305,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+308,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+312,Computational real-time demonstrated,Pilot deployment,True,Included in restricted synthesis,Computational demonstration
+320,Computational real-time demonstrated,Functional prototype,True,Included in restricted synthesis,Computational demonstration
+328,Not reported,Functional prototype,False,Excluded from restricted synthesis,Real-time capability not reported
+336,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+359,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+363,"Claimed, not demonstrated",Functional prototype,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+365,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+367,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+374,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+380,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+381,Not reported,Pilot deployment,False,Excluded from restricted synthesis,Real-time capability not reported
+382,Computational real-time demonstrated,Functional prototype,True,Included in restricted synthesis,Computational demonstration
+394,Not reported,Functional prototype,False,Excluded from restricted synthesis,Real-time capability not reported
+398,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+400,Not reported,Functional prototype,False,Excluded from restricted synthesis,Real-time capability not reported
+402,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+403,Not reported,Functional prototype,False,Excluded from restricted synthesis,Real-time capability not reported
+416,Computational real-time demonstrated,Functional prototype,True,Included in restricted synthesis,Computational demonstration
+418,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+430,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+431,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported
+444,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+445,"Claimed, not demonstrated",Concept validation,False,Excluded from restricted synthesis,Real-time capability claimed but not demonstrated
+446,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+471,Computational real-time demonstrated,Concept validation,True,Included in restricted synthesis,Computational demonstration
+472,Not reported,Concept validation,False,Excluded from restricted synthesis,Real-time capability not reported

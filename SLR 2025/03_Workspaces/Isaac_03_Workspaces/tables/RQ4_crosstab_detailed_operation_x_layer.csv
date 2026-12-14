@@ -1,0 +1,41 @@
+﻿Computational operation,On-device,Edge,Fog,Local workstation,Cloud,Server,Federated nodes,Federated server,Blockchain network
+Biosound acquisition,69,0,0,0,0,0,0,0,0
+Data acquisition,14,0,0,0,0,0,0,0,0
+Signal preprocessing,0,17,0,3,8,4,3,0,0
+Signal processing,0,3,0,0,3,0,0,0,0
+Signal segmentation,0,0,0,0,1,0,0,0,0
+Signal quality assessment,1,0,0,0,0,1,0,0,0
+Data preprocessing,0,0,1,2,0,0,0,0,0
+Data augmentation,0,0,0,3,0,0,1,0,0
+Feature extraction,0,14,0,10,17,6,2,0,0
+Feature transformation,0,0,1,2,3,0,0,0,0
+Feature selection,0,1,0,6,5,1,0,0,0
+Model training,0,0,0,33,11,0,12,2,0
+Model compression,0,0,0,1,2,0,0,0,0
+Model optimisation,0,0,0,0,1,0,0,2,0
+Model evaluation,0,0,0,6,1,0,0,0,0
+Performance evaluation,0,0,0,11,4,0,3,0,0
+Statistical analysis,1,0,0,1,0,0,0,0,0
+Model inference,0,33,0,16,26,5,5,0,0
+Classification,0,3,0,1,1,0,0,0,0
+Severity assessment,0,0,0,0,2,0,0,0,0
+Event detection,0,1,0,0,0,0,0,0,0
+Event counting,0,0,0,1,0,0,0,0,0
+Monitoring,0,0,0,0,1,0,0,0,0
+Decision making,0,1,0,0,3,0,0,0,0
+Decision support,0,0,0,0,1,0,0,0,0
+Result generation,0,4,0,1,11,4,0,0,0
+Alert generation,1,5,0,1,7,0,0,0,0
+Visualisation,11,3,0,2,3,0,0,0,0
+Data storage,5,1,0,3,15,7,4,0,0
+Data management,1,2,0,0,1,0,0,0,0
+Model storage,0,0,0,0,0,0,0,0,1
+Model updating,0,0,0,0,3,0,8,0,0
+Model aggregation,0,0,0,0,0,0,1,10,1
+Model synchronisation,0,0,0,0,0,0,1,10,0
+Multimodal fusion,0,0,0,0,2,0,1,0,0
+Data integration,0,0,0,1,0,0,0,0,0
+Decision fusion,0,2,0,1,1,0,0,3,0
+Explainability analysis,0,0,0,0,1,0,0,0,0
+Data analysis,0,0,0,0,1,0,0,0,0
+Speech-to-text transcription,0,0,0,0,2,2,0,0,0

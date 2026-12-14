@@ -1,0 +1,7 @@
+﻿Architectural deployment strategy,Total studies,Deployment maturity frequency total,Demonstrated real-time frequency total,"Claimed, not demonstrated",Not reported,Demonstrated real-time percentage,Study IDs,Demonstrated real-time Study IDs,Integrity status
+Cloud,31,31,6,13,12,19.35483870967742,"2, 9, 11, 19, 21, 23, 37, 51, 57, 60, 78, 110, 142, 157, 161, 162, 172, 234, 240, 252, 260, 264, 270, 278, 279, 292, 308, 312, 363, 365, 374","11, 37, 60, 157, 292, 312",PASS
+Edge,30,30,14,8,8,46.666666666666664,"18, 32, 55, 59, 77, 123, 138, 139, 151, 165, 176, 177, 197, 211, 222, 235, 249, 281, 291, 320, 328, 336, 380, 382, 400, 416, 418, 430, 471, 472","55, 59, 123, 151, 176, 177, 211, 235, 281, 320, 382, 416, 418, 471",PASS
+Edge–Cloud,12,12,3,5,4,25.0,"52, 111, 121, 154, 230, 257, 266, 359, 381, 394, 444, 445","52, 266, 444",PASS
+Federated Edge,12,12,3,2,7,25.0,"178, 191, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431","191, 295, 402",PASS
+Local,6,6,2,2,2,33.33333333333333,"13, 131, 232, 367, 403, 446","13, 446",PASS
+Edge–Fog–Cloud,1,1,0,1,0,0.0,10,,PASS

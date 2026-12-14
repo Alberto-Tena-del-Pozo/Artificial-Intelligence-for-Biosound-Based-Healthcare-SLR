@@ -1,0 +1,10 @@
+﻿Analytical dimension,Representation,Denominator,Unique studies,Observed categories,Observed substantive categories,Total study-category memberships,Substantive study-category memberships,Studies reporting information,Studies not reporting information,Sum of frequencies,Sum of percentages,Output file,Integrity status
+Architectural deployment strategy,Single-label,92,92,6,6,92,92,92,0,92,100.0,RQ4_frequency_deployment_strategy.csv,PASS
+Deployment maturity,Single-label,92,92,3,3,92,92,92,0,92,100.0,RQ4_frequency_deployment_maturity.csv,PASS
+Real-time capability,Single-label,92,92,4,3,92,59,59,33,92,100.0,RQ4_frequency_realtime_capability.csv,PASS
+Computational infrastructure,Multi-label,92,92,9,8,207,205,90,2,207,224.99999999999994,RQ4_frequency_infrastructure.csv,PASS
+Computational capabilities,Multi-label,92,92,4,3,93,31,30,62,93,101.08695652173915,RQ4_frequency_computational_capabilities.csv,PASS
+Computational operations,Multi-label,92,92,40,40,506,506,92,0,506,550.0,RQ4_frequency_operations.csv,PASS
+Architectural layers,Multi-label,92,92,9,9,217,217,92,0,217,235.8695652173913,RQ4_frequency_layers.csv,PASS
+Computational performance categories,Multi-label,92,92,6,5,126,80,46,46,126,136.9565217391304,RQ4_frequency_computational_performance.csv,PASS
+Privacy and confidentiality mechanisms,Multi-label,92,92,12,11,145,95,42,50,145,157.60869565217394,RQ4_frequency_privacy.csv,PASS

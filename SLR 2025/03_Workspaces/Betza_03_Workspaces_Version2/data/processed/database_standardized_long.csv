@@ -1,0 +1,137 @@
+﻿Study ID,Database standardized
+2,Coswara
+2,Virufy
+9,Homely Care dataset
+10,Kaggle Speech Emotion Recognition Dataset
+10,Private counselling-session speech dataset
+11,CoughDetect
+13,UCI Parkinson's Disease Dataset
+18,Neural Impairment Test Suite (NITS)
+19,Private mobile speech dataset
+21,UEX Database
+21,mPower
+23,Private multimodal speech dataset
+32,Private snoring dataset
+37,UCI Parkinson's Telemonitoring Dataset
+51,ESC-50
+51,Private clinical cough dataset
+52,UCI Parkinson's Disease Dataset
+55,PC-GITA Parkinson's Speech Corpus
+55,Private Spanish speech dataset
+57,Coswara
+59,UCI Parkinson's Disease Dataset
+60,Private Dalian Medical University Speech Dataset
+60,UCI Parkinson's Disease Dataset
+60,UCI Parkinson's Telemonitoring Dataset
+77,MIT Open Voice Dataset
+78,Private clinical speech dataset
+110,Public GitHub Parkinson's voice dataset
+110,UCI Parkinson's Disease Dataset
+111,UCI Parkinson's Disease Dataset
+121,Saarbruecken Voice Database (SVD)
+123,COUGHVID
+123,Public multimodal cough dataset
+131,Private multicentre COVID-19 voice dataset
+138,Coswara
+139,Private NITS speech dataset
+142,Private MDD conversational speech dataset
+151,UCI Parkinson's Disease Dataset
+154,Private hospital cough dataset [study 154]
+157,Cerrahpasa Parkinson Voice Dataset
+157,Oxford Parkinson Voice Dataset
+161,Private Xuanwu Hospital external validation dataset
+161,Private multicentre clinical-trial smartphone dataset
+162,CoronaHack Respiratory Sound Dataset
+162,Private smart-stethoscope volunteer recordings
+162,Respiratory Sound Database
+165,Private respiratory sound dataset
+172,ICBHI 2017 Respiratory Sound Database
+172,Private FESS recordings
+176,Berlin Emotional Speech Database (EMO-DB)
+177,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset
+178,Chest Wall Lung Sound Database
+178,ICBHI 2017 Respiratory Sound Database
+178,RespiratoryDatabase@TR
+191,COVID-19 Thermal Face & Cough Dataset
+192,MPI-Leipzig Mind-Brain-Body Dataset (MPI-LMBB)
+194,Chinese Parkinson's Speech Dataset
+194,Czech Parkinson's Speech Dataset
+194,Italian Parkinson's Voice and Speech Database
+194,MDVR-KCL
+194,PC-GITA Parkinson's Speech Corpus
+197,COVID-19 Thermal Face & Cough Dataset
+211,ICBHI 2017 Respiratory Sound Database
+222,ESC-50
+228,Italian Parkinson's Voice and Speech Database
+228,Vowel Pronunciation Dataset
+230,UCI Parkinson's Telemonitoring Dataset
+232,Private day/night sleep sensor dataset
+234,CoronaHack Respiratory Sound Dataset
+235,mPower Voice dataset
+240,Private AcRIS trial dataset
+249,Korean Parkinson's Speech Dataset
+249,UCI Parkinson's Disease Dataset
+249,University of Extremadura Speech Dataset
+252,DAIC-WOZ
+252,EATD-Corpus
+257,Public sound effects dataset
+260,Private MoodMon clinical study dataset
+264,Coswara
+266,BreathSet
+266,ICBHI 2017 Respiratory Sound Database
+270,Private D-MOMO dataset
+271,APPLES
+271,HMC sleep staging dataset
+271,SHHS
+278,Nocturnal Sleep Sound Dataset
+279,Snoring Dataset
+281,CREMA-D
+281,RAVDESS
+281,SAVEE
+281,TEES
+291,Coswara
+291,Virufy Clinical-India-1 dataset
+291,Virufy Open Cough dataset
+292,UCI Parkinson's Telemonitoring Dataset
+295,Respiratory Sound Database
+304,Kay Elemetrics Voice Disorders Database
+305,COUGHVID
+308,COUGHVID
+308,COVID-19 Cough Dataset
+308,Coswara
+308,Private hospital cough dataset [study 308]
+308,Project Achoo Dataset
+308,Virufy
+312,Cambridge COVID-19 Sounds Dataset
+312,QU Cough Dataset
+320,ICBHI 2017 Respiratory Sound Database
+328,Firefly Sleep Dataset
+336,Private tracheal breathing sound dataset
+359,Cough sound files from SoundSnap
+363,UCI Parkinson's voice dataset
+365,BioBank Alzheimer Centre Limburg (BBACL)
+367,Private ChAMP dataset
+374,BioBank Alzheimer Centre Limburg (BBACL)
+380,ICBHI 2017 Respiratory Sound Database
+381,Private Ubi-AD smartwatch dataset
+382,Private smartwatch breathing and guttural sound dataset
+394,COUGHVID
+398,ICBHI 2017 Respiratory Sound Database
+398,JUT Respiratory Sound Dataset
+400,Private respiratory activity dataset
+402,ICBHI 2017 Respiratory Sound Database
+403,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset
+403,Velcro Crackle Dataset
+416,Berlin Emotional Speech Database (EMO-DB)
+416,Private bilingual speech emotion corpus
+418,DAIC-WOZ
+418,EATD-Corpus
+430,TORGO
+431,Ace Alzheimer Center Barcelona Memory Clinic Speech Cohort
+444,Coswara
+444,Private local wearable clinical dataset
+445,Public voice dataset
+446,KaraOne
+446,UNLP-CONICET
+471,Vowels of Speakers with Parkinson's Disease and Parkinsonism Dataset
+472,MDVR-KCL

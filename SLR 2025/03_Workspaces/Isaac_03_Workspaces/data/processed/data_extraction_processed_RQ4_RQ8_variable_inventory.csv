@@ -1,0 +1,61 @@
+﻿Column,Origin,Data type,Non-missing values,Missing values
+Study ID,Betza processed master,int64,92,0
+Title,Betza processed master,str,92,0
+ISSN,Betza processed master,str,92,0
+Journal,Betza processed master,str,92,0
+Authors,Betza processed master,str,92,0
+Publication year,Betza processed master,int64,92,0
+Country of origin,Betza processed master,str,92,0
+Study aim,Betza processed master,str,92,0
+Targeted disorder / application domain,Betza processed master,str,92,0
+Clinical or functional purpose,Betza processed master,str,92,0
+Study design,Betza processed master,str,92,0
+Database,Betza processed master,str,92,0
+Data availability,Betza processed master,str,92,0
+Sample Size,Betza processed master,str,92,0
+Biosound modality,Betza processed master,str,92,0
+Feature sets,Betza processed master,str,92,0
+Additional data,Betza processed master,str,92,0
+ML paradigm,Betza processed master,str,92,0
+Proposed ML algoritm,Betza processed master,str,92,0
+Computational workflow architecture,Betza processed master,str,92,0
+Computational infrastructure,Betza processed master,str,92,0
+Architectural deployment strategy,Betza processed master,str,92,0
+Deployment maturity,Betza processed master,str,92,0
+Clinical Setting,Betza processed master,str,92,0
+Real-time capability,Betza processed master,str,92,0
+Privacy/confidential mechanisms,Betza processed master,str,92,0
+Explainability,Betza processed master,str,92,0
+Primary ML Task(s),Betza processed master,str,92,0
+Quantitative ML result(s),Betza processed master,str,92,0
+Quantitative computational result(s),Betza processed master,str,92,0
+Type(s) of validation,Betza processed master,str,92,0
+Targeted disorder standardized,Betza processed master,str,92,0
+Clinical/Healthcare domain,Betza processed master,str,92,0
+Clinical purpose standardized,Betza processed master,str,92,0
+Clinical Setting standardized,Betza processed master,str,92,0
+Biosound modality standardized,Betza processed master,str,92,0
+Acquisition task standardized,Betza processed master,str,92,0
+ML paradigm standardized,Betza processed master,str,92,0
+Algorithmic family,Betza processed master,str,92,0
+Architectural / modelling characteristic,Betza processed master,str,13,79
+Primary ML task standardized,Betza processed master,str,92,0
+Explainability standardized,Betza processed master,str,92,0
+Feature set standardized,Betza processed master,str,92,0
+Additional data family,Betza processed master,str,92,0
+Architectural deployment strategy standardized,Betza processed master,str,92,0
+Country of origin standardized,Betza processed master,str,92,0
+XAI method(s),Betza processed master,str,10,82
+Participant reporting status,Betza processed master,str,92,0
+Participant N (conservative),Betza processed master,float64,40,52
+Deployment maturity standardized,RQ4-RQ8 analytical consolidation,str,92,0
+Real-time capability standardized,RQ4-RQ8 analytical consolidation,str,92,0
+Workflow layers,RQ4-RQ8 analytical consolidation,str,92,0
+Workflow operations,RQ4-RQ8 analytical consolidation,str,92,0
+Infrastructure types,RQ4-RQ8 analytical consolidation,str,92,0
+Computational capabilities,RQ4-RQ8 analytical consolidation,str,92,0
+Validation strategies,RQ4-RQ8 analytical consolidation,str,92,0
+Validation independence,RQ4-RQ8 analytical consolidation,str,92,0
+ML metrics reported,RQ4-RQ8 analytical consolidation,str,92,0
+Computational performance categories,RQ4-RQ8 analytical consolidation,str,92,0
+Privacy mechanisms,RQ4-RQ8 analytical consolidation,str,92,0

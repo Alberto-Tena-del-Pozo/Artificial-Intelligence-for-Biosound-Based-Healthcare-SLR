@@ -1,0 +1,94 @@
+Study ID,Sample Size RAW,Participant reporting status,Participant N (conservative),Derivation note
+2,Participants: NR. Recordings: Cough: 289; Speech: 276; Breathing: 502.,Not reported,,Explicit NR
+9,"Participants: 43 (11 bulbar-onset ALS, 32 HC). Recordings: 350. Longitudinal follow-up: 4 months.",Reported — exact,43.0,Single explicit aggregate participant count
+10,"Participants: NR. Recordings: 12,162; additional private recordings (NR).",Not reported,,Explicit NR
+11,"Participants: 4,256. Recordings: 8,380 (2,339 COVID-19 positive, 6,041 COVID-19 negative).",Reported — exact,4256.0,Single explicit aggregate participant count
+13,"Participants: 31 (23 PD, 8 HC). Recordings: 195.",Reported — exact,31.0,Single explicit aggregate participant count
+18,"Participants: 15 (7 neurological patients, 8 HC). Recordings: 269. Longitudinal follow-up: 5 assessment visits.",Reported — exact,15.0,Single explicit aggregate participant count
+19,"Participants: 114 (43 cognitively normal, 46 MCI, 25 AD). Recordings: NR.",Reported — exact,114.0,Single explicit aggregate participant count
+21,"Participants: Cohort 1: 60 (30 PD, 30 HC); Cohort 2: 60 (matched subset). Recordings: Cohort 1: 180; Cohort 2: 60.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+23,Participants: 68. Recordings: 73 speech interview sessions.,Reported — exact,68.0,Single explicit aggregate participant count
+32,"Participants: 25 (15 snorers, 10 non-snorers). Additional samples: 39,989 (31,993 training, 7,996 validation). Longitudinal follow-up: ~1 month.",Reported — exact,25.0,Single explicit aggregate participant count
+37,"Participants: 42 PD. Recordings: 5,875 .",Reported — exact,42.0,Single explicit aggregate participant count
+51,"Participants: Cohort 1: 543 (70 COVID-19, 96 bronchitis, 130 pertussis, 247 HC). Recordings: Cohort 1: 543; Cohort 2: 5,435 (Cough: 1,838; Environmental sounds: 3,597).",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+52,"Participants: 31 (23 PD, 8 HC). Recordings: 195.",Reported — exact,31.0,Single explicit aggregate participant count
+55,"Participants: 137 (68 PD, 69 HC). Recordings: NR.",Reported — exact,137.0,Single explicit aggregate participant count
+57,Participants: NR. Recordings: NR.,Not reported,,Explicit NR
+59,"Participants: 31 (23 PD, 8 HC). Recordings: 195.",Reported — exact,31.0,Single explicit aggregate participant count
+60,"Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: 68 (48 PD, 20 HC); Cohort 3: 42 PD; Cohort 4: 44 (14 PD, 30 non-PD). Recordings: Cohort 1: 195 speech recordings; Cohort 2: 1,208 speech recordings; Cohort 3: 5,875 speech recordings; Cohort 4: NR.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+77,Participants: NR. Recordings: 822 (balanced COVID-19 positive and HC).,Not reported,,Explicit NR
+78,"Participants: Cohort 1: 400 (200 mild speech impairment after stroke, 200 HC); Cohort 2: NR. Recordings: Cohort 1: 400; Cohort 2: 60 (30 abnormal, 30 normal).",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+110,"Participants: 31 (23 PD, 8 HC). Recordings: 195.",Reported — exact,31.0,Single explicit aggregate participant count
+111,"Participants: 32 (24 PD, 8 HC). Recordings: 195.",Reported — exact,32.0,Single explicit aggregate participant count
+121,"Participants: >2,000 (dataset). Recordings: NR. Additional samples: 842 training groups; 281 validation groups.",Reported — lower bound,2000.0,Lower bound only
+123,"Participants: 20 HC (15 training/optimisation, 5 independent testing). Recordings: 4 hours of cough recordings. Additional samples: >4,000 annotated cough events.",Reported — exact,20.0,Single explicit aggregate participant count
+131,"Participants: 310 (70 COVID-19 positive, 120 recovered COVID-19, 120 HC). Recordings: Voice: 310; Speech: 310; Cough: 930.",Reported — exact,310.0,Single explicit aggregate participant count
+138,"Participants: 240 (120 COVID-19 positive, 120 HC). Recordings: Breathing: 480.",Reported — exact,240.0,Single explicit aggregate participant count
+139,"Participants: 15 (7 early-stage CNS disorder, 8 HC). Recordings: Speech: 339.",Reported — exact,15.0,Single explicit aggregate participant count
+142,"Participants: 144 (40 MDD, 104 HC). Recordings: Speech: 2,771. Longitudinal follow-up: 14 MDD participants (remission recordings).",Reported — exact,144.0,Single explicit aggregate participant count
+151,"Participants: NR.; Recordings: 195 (147 PD, 48 HC). ",Not reported,,Explicit NR
+154,"Participants: 123 (98 Gainesville, 25 Montréal). Recordings: 13,188.54 hours of continuous cough monitoring. Additional samples: 47,409 detected cough events.",Reported — exact,123.0,Single explicit aggregate participant count
+157,"Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: NR. Recordings/samples: Cohort 1: 283 (195 training, 88 testing); Cohort 2: 681 (435 training, 246 testing).",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+161,"Participants: Development cohort: 392 (282 de novo PD, 110 HC); External validation cohort: 178. Recordings: NR.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+162,"Participants: NR. Recordings: Cohort 1: Respiratory sounds: 1,520; Cohort 2: Respiratory sounds: 3.",Not reported,,Explicit NR
+165,"Participants: Development cohort: 86 (53 CRD, 33 HC); Prospective evaluation cohort: 35 (13 CRD, 22 HC). Recordings: Respiratory sounds: 132 (Cough: 85; Breathing: 47).",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+172,"Participants: 126. Additional samples: 1,394 respiratory sound segments.",Reported — exact,126.0,Single explicit aggregate participant count
+176,Participants: NR. Recordings: 339 speech recordings.,Not reported,,Explicit NR
+177,Participants: 105. Recordings: Respiratory sounds: 310 (Healthy: 105; Asthma: 94; Heart failure: 56; Pneumonia: 17; Bronchiectasis: 9; COPD: 29).,Reported — exact,105.0,Single explicit aggregate participant count
+178,Participants: Cohort 1: 126; Cohort 2: 41; Cohort 3: NR. Recordings: Cohort 1: Respiratory sounds: 920; Cohort 2: NR; Cohort 3: Respiratory sounds: 336.,Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+191,"Participants: NR. Recordings: 1,557 s of cough recordings.",Not reported,,Explicit NR
+192,Participants: NR. Recordings: NR.,Not reported,,Explicit NR
+194,"Participants: 291 (146 PD, 145 HC). Recordings: NR.",Reported — exact,291.0,Single explicit aggregate participant count
+197,"Participants: NR. Recordings: Development cohort: Cough: 1,557; Independent evaluation cohort: Cough: 374.",Not reported,,Explicit NR
+208,"Participants: 126. Recordings: Respiratory sounds: 920. Additional samples: 6,898 respiratory cycles.",Reported — exact,126.0,Single explicit aggregate participant count
+211,"Participants: 126. Recordings: Respiratory sounds: 920. Additional samples: 6,898 respiratory cycles.",Reported — exact,126.0,Single explicit aggregate participant count
+222,Participants: NR. Recordings: Snoring: 40; Breathing: 40.,Not reported,,Explicit NR
+228,Participants: Cohort 1: 65; Cohort 2: 181. Recordings: NR.,Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+230,"Participants: 42. Recordings: Voice: 5,875. Longitudinal follow-up: 6 months.",Reported — exact,42.0,Single explicit aggregate participant count
+232,Participants: NR. Recordings: Snoring: 830.,Not reported,,Explicit NR
+234,"Participants: NR. Recordings: Breathing: 156 (78 COVID-19, 78 HC).",Not reported,,Explicit NR
+235,"Participants: 31 (23 PD, 8 HC). Recordings: 195 voice recordings.",Reported — exact,31.0,Single explicit aggregate participant count
+240,"Participants: 9,151 enrolled; 8,755 after quality control; Development cohort: 126 (122 cross-sectional model, 90 change-from-baseline model). Recordings: Voice: NR.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+249,"Participants: Cohort 1: 200 (100 PD, 100 HC); Cohort 2: 188 (107 PD, 81 HC); Cohort 3: 80 (40 PD, 40 HC). Recordings: Voice: NR.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+252,"Participants: Cohort 1: 158 (30 high-risk depression, 128 low-risk controls); Cohort 2: 142 (42 depressed, 100 non-depressed). Recordings: Speech: NR.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+257,Participants: NR. Recordings: Voice: NR.,Not reported,,Explicit NR
+260,Participants: 75. Recordings: Daily voice recordings collected over 350 days (number of recordings not reported).,Reported — exact,75.0,Single explicit aggregate participant count
+264,"Participants: 1,411 (135 COVID-19 positive, 1,276 non-COVID). Recordings: NR.",Reported — exact,1411.0,Single explicit aggregate participant count
+266,"Participants: Cohort 1: 27 COPD; Cohort 2: 126. Recordings: Cohort 1: NR; Cohort 2: Respiratory sounds: 920. Additional samples: Cohort 1: 3,009 respiratory cycles; Cohort 2: 6,898 respiratory cycles.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+270,"Participants: 95 (54 MDD, 41 HC). Recordings: Speech: ≥95.",Reported — exact,95.0,Single explicit aggregate participant count
+271,"Participants: Cohort 1: 382; Cohort 2: 5,463; Cohort 3: 151. Recordings: NR.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+278,Participants: NR. Recordings: 140. Additional samples: 700 annotated sound observations.,Not reported,,Explicit NR
+279,Recordings: 500 snoring audio samples (including 137 samples with snoring and background noise) and 500 non-snoring audio samples (1 s each). Participants: NR.,Not reported,,Explicit NR
+281,Participants: NR. Recordings: NR.,Not reported,,Explicit NR
+291,"Participants: Development cohort: 1,299 (1,173 HC, 126 COVID-19 positive); External testing cohort: NR. Recordings: Development cohort: NR; External testing cohort: 107.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+292,"Participants: 31 (23 PD, 8 HC). Recordings: 195.",Reported — exact,31.0,Single explicit aggregate participant count
+295,"Participants: 126. Recordings: 920. Additional samples: 5,577 annotated respiratory cycles.",Reported — exact,126.0,Single explicit aggregate participant count
+304,Participants: NR. Recordings: 195 (distributed across two federated clients: 98 and 97).,Not reported,,Explicit NR
+305,"Participants: NR. Recordings: 25,000 (1,155 COVID-19 positive).",Not reported,,Explicit NR
+308,"Participants: Cohort 1: 439 (211 HC, 228 COVID-19 positive); Cohort 2: NR; Cohort 3: NR; Cohort 4: 1,035 devices. Recordings: Cohort 1: 1,317; Cohort 2: 20,072 (1,010 COVID-19 positive); Cohort 3: ~2,000 (~400 COVID-19 positive); Cohort 4: 1,395 recording sessions.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+312,"Participants: Cohort 1: 723 (582 HC, 141 COVID-19 positive); Cohort 2: 341 (245 HC, 96 COVID-19 positive). Recordings: NR.",Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+320,"Participants: 126. Recordings: 920. Additional samples: 6,898 respiratory cycles.",Reported — exact,126.0,Single explicit aggregate participant count
+328,Participants: 248. Recordings: 248 overnight recordings (128 training; 120 independent test).,Reported — exact,248.0,Single explicit aggregate participant count
+336,"Participants: 50. Additional samples: 4,441 respiratory events (3,780 obstructive; 661 central).",Reported — exact,50.0,Single explicit aggregate participant count
+359,Participants: NR. Recordings: 300.,Not reported,,Explicit NR
+363,Participants: 31. Recordings: 195.,Reported — exact,31.0,Single explicit aggregate participant count
+365,"Participants: 135 (69 SCD, 53 MCI, 13 mild dementia). Recordings: 135.",Reported — exact,135.0,Single explicit aggregate participant count
+367,Participants: 101. Recordings: NR.,Reported — exact,101.0,Single explicit aggregate participant count
+374,"Participants: 138 (69 SCD, 56 MCI, 13 mild dementia). Recordings: NR.",Reported — exact,138.0,Single explicit aggregate participant count
+380,"Participants: 128. Recordings: 920. Additional samples: 6,898 respiratory cycles (3,642 normal, 1,864 crackles, 886 wheezes, 506 crackles and wheezes).",Reported — exact,128.0,Single explicit aggregate participant count
+381,"Participants: 45 (15 HC, 15 MCI, 15 early-stage AD). Recordings: NR.",Reported — exact,45.0,Single explicit aggregate participant count
+382,"Participants: 50 (25 asthma, 25 HC). Recordings: NR.",Reported — exact,50.0,Single explicit aggregate participant count
+394,"Participants: NR. Recordings: 14,290 (5,332 COVID-19 positive, 8,958 negative).",Not reported,,Explicit NR
+398,Participants: Cohort 1: 126; Cohort 2: 16. Recordings: 936.,Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+400,"Participants: 31. Additional samples: 3,368 manually segmented respiratory activity samples.",Reported — exact,31.0,Single explicit aggregate participant count
+402,Participants: 126. Recordings: 920.,Reported — exact,126.0,Single explicit aggregate participant count
+403,Participants: 166. Recordings: 883.,Reported — exact,166.0,Single explicit aggregate participant count
+416,"Participants: 30. Recordings: 12,000.",Reported — exact,30.0,Single explicit aggregate participant count
+418,Participants: Cohort 1: 162; Cohort 2: 142. Recordings: NR.,Reported — complex,,Multiple/structured cohorts; no automatic aggregation
+430,"Participants: 15 (8 dysarthric, 7 HC). Recordings: 930 speech utterances.",Reported — exact,15.0,Single explicit aggregate participant count
+431,"Participants: 2,239 (221 CU, 1,219 MCI, 799 ADD). Recordings: NR.",Reported — exact,2239.0,Single explicit aggregate participant count
+444,"Participants: 52 (29 male, 23 female). Recordings: 1,912.",Reported — exact,52.0,Single explicit aggregate participant count
+445,"Participants: 81 (40 PD, 41 HC). Recordings: 81.",Reported — exact,81.0,Single explicit aggregate participant count
+446,"Participants: 27 HC. Recordings: 3,621 speech trials.",Reported — exact,27.0,Single explicit aggregate participant count
+471,"Participants: 60 (30 PD, 30 HC). Recordings: 674.",Reported — exact,60.0,Single explicit aggregate participant count
+472,"Participants: 37 (16 PD, 21 HC). Additional samples: 1,310 speech segments (495 PD, 815 HC).",Reported — exact,37.0,Single explicit aggregate participant count

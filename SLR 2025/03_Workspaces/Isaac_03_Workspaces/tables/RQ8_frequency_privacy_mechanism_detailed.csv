@@ -1,0 +1,22 @@
+﻿Privacy mechanism,n,%
+Local processing,25,27.173913043478258
+Raw-data avoidance (Zero raw-data sharing),15,16.304347826086957
+De-identification,10,10.869565217391305
+Model parameter exchange,10,10.869565217391305
+Authentication,7,7.608695652173914
+Federated aggregation,6,6.521739130434782
+Local model training,6,6.521739130434782
+Access control,5,5.434782608695652
+Data minimisation,4,4.3478260869565215
+Secure storage,4,4.3478260869565215
+Data minimisation and retention,3,3.260869565217391
+Content filtering,2,2.1739130434782608
+Data retention management,2,2.1739130434782608
+Encryption,2,2.1739130434782608
+Blockchain-based security,1,1.0869565217391304
+Federated privacy mechanisms,1,1.0869565217391304
+Local data deletion,1,1.0869565217391304
+Local inference,1,1.0869565217391304
+Raw-data avoidance,1,1.0869565217391304
+Secure communication (TLS/SSL),1,1.0869565217391304
+Not reported,50,54.347826086956516

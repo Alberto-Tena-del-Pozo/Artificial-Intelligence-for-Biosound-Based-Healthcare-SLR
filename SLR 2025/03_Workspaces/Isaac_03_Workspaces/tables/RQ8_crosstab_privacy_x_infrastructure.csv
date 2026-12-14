@@ -1,0 +1,13 @@
+﻿Privacy mechanism,Mobile device,Local workstation,Cloud server,Edge device,Wearable device,Server,Audio device,Smart sensor,Not reported
+Local signal processing and inference,9,11,8,14,7,2,5,1,0
+Raw-data avoidance,4,6,3,5,3,2,1,0,2
+Federated privacy mechanisms,2,5,3,3,1,2,0,0,2
+Data minimisation and retention,8,6,6,2,3,4,0,0,0
+De-identification,6,7,8,1,2,0,0,0,0
+Access control and authentication,6,3,4,1,1,2,0,1,0
+Local model training,2,2,1,2,1,2,0,0,2
+Secure storage,4,4,4,1,0,0,0,0,0
+Encryption and secure communication,2,3,2,0,0,0,0,0,0
+Content filtering,0,1,1,0,2,0,0,0,0
+Blockchain-based security,0,1,0,0,0,0,0,0,0
+Not reported,34,20,23,7,7,5,6,7,0

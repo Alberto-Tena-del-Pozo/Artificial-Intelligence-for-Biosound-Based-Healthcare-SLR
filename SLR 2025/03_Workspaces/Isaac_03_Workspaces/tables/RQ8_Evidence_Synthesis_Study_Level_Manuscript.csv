@@ -1,0 +1,43 @@
+﻿Targeted disorder,Deployment maturity,Deployment strategy,Privacy mechanism,Real-time capability,References
+Alzheimer’s disease; Mild cognitive impairment,Pilot deployment,Edge–Cloud,Content filtering; De-identification; Local signal processing and inference,Not reported,\cite{Wu2024study381}
+Alzheimer’s disease; Mild cognitive impairment,Concept validation,Federated Edge,Local signal processing and inference; Raw-data avoidance,Not reported,\cite{BlazquezFolch2025study431}
+Amyotrophic lateral sclerosis,Pilot deployment,Cloud,Access control and authentication; Secure storage,"Claimed, not demonstrated",\cite{Migliorelli2023study9}
+Asthma,Functional prototype,Edge,Content filtering; Local signal processing and inference; Raw-data avoidance,Computational real-time demonstrated,\cite{Wu2023study382}
+Asthma; Bronchiectasis; Bronchiolitis; Chronic obstructive pulmonary disease; Lower respiratory tract infection; Pneumonia; Upper respiratory tract infection,Concept validation,Federated Edge,Federated privacy mechanisms; Local model training; Raw-data avoidance,Not reported,\cite{Kumar2025study178}
+Asthma; Bronchitis; Chronic obstructive pulmonary disease; Heart failure; Pneumonia,Concept validation,Federated Edge,Federated privacy mechanisms; Local signal processing and inference; Raw-data avoidance,Not reported,\cite{Shaikh2023study398}
+Bipolar disorder,Pilot deployment,Cloud,Data minimisation and retention,Not reported,\cite{SokoSzawowska2024study260}
+Bronchitis; Chronic obstructive pulmonary disease; Pneumonia; Upper respiratory tract infection,Functional prototype,Edge,Local signal processing and inference,Computational real-time demonstrated,\cite{TrongThanh2025study211}
+Chronic obstructive pulmonary disease,Concept validation,Federated Edge,Federated privacy mechanisms; Local signal processing and inference; Raw-data avoidance,Computational real-time demonstrated,\cite{Jabbar2025study295}
+Chronic obstructive pulmonary disease,Concept validation,Federated Edge,Federated privacy mechanisms; Local signal processing and inference; Raw-data avoidance,Computational real-time demonstrated,\cite{Jabbar2026study402}
+Chronic obstructive pulmonary disease; Chronic respiratory disease,Pilot deployment,Edge,Local signal processing and inference,"Claimed, not demonstrated",\cite{RivasNavarrete2025study165}
+Chronic obstructive pulmonary disease; Respiratory activity monitoring,Pilot deployment,Edge–Cloud,Data minimisation and retention; Local signal processing and inference,Operational real-time demonstrated,\cite{TranAnh2022study266}
+Cough detection,Functional prototype,Edge,Data minimisation and retention; Local signal processing and inference,Computational real-time demonstrated,\cite{Albini2025study123}
+Cough detection,Functional prototype,Edge,Local signal processing and inference,"Claimed, not demonstrated",\cite{Ward2021study197}
+Cough type classification,Functional prototype,Federated Edge,Federated privacy mechanisms; Local model training; Local signal processing and inference; Raw-data avoidance,Computational real-time demonstrated,\cite{Hoang2023study191}
+Cough type classification,Functional prototype,Edge–Cloud,Access control and authentication; Data minimisation and retention; De-identification; Encryption and secure communication; Local signal processing and inference; Secure storage,"Claimed, not demonstrated",\cite{Petrellis2021study359}
+COVID-19,Pilot deployment,Cloud,Data minimisation and retention; De-identification; Encryption and secure communication,Computational real-time demonstrated,\cite{AndreuPerez2021study11}
+COVID-19,Pilot deployment,Edge–Cloud,Data minimisation and retention; Local signal processing and inference,Not reported,\cite{Altshuler2023study154}
+COVID-19,Concept validation,Federated Edge,Blockchain-based security; Data minimisation and retention; De-identification; Encryption and secure communication; Federated privacy mechanisms; Raw-data avoidance,Not reported,\cite{Thandu2024study305}
+COVID-19,Pilot deployment,Cloud,Data minimisation and retention,Not reported,\cite{Ponomarchuk2022study308}
+COVID-19,Pilot deployment,Cloud,De-identification,Computational real-time demonstrated,\cite{Rahman2022study312}
+Depression,Concept validation,Federated Edge,Federated privacy mechanisms; Local model training; Raw-data avoidance,"Claimed, not demonstrated",\cite{Patil2024study192}
+Emotion recognition,Functional prototype,Edge,Local signal processing and inference,Computational real-time demonstrated,\cite{Kim2025study281}
+Major depressive disorder,Pilot deployment,Cloud,Access control and authentication; De-identification,Not reported,\cite{Wasserzug2023study142}
+Obstructive sleep apnoea,Functional prototype,Edge,Local signal processing and inference; Raw-data avoidance,Not reported,\cite{Tiron2020study328}
+Parkinson’s disease,Functional prototype,Cloud,Access control and authentication,Not reported,\cite{Carron2021study21}
+Parkinson’s disease,Concept validation,Edge–Cloud,Local signal processing and inference,Computational real-time demonstrated,\cite{Saleh2024study52}
+Parkinson’s disease,Functional prototype,Edge,Local signal processing and inference,Computational real-time demonstrated,\cite{Khan2025study59}
+Parkinson’s disease,Functional prototype,Edge,Local signal processing and inference,Computational real-time demonstrated,\cite{Al2024study151}
+Parkinson’s disease,Concept validation,Federated Edge,Federated privacy mechanisms; Local model training; Raw-data avoidance,Not reported,\cite{Quan2025study194}
+Parkinson’s disease,Concept validation,Federated Edge,Federated privacy mechanisms; Local model training; Raw-data avoidance,Not reported,\cite{Pratihar2025study228}
+Parkinson’s disease,Concept validation,Edge,Access control and authentication,Computational real-time demonstrated,\cite{Pragadeeswaran2025study235}
+Parkinson’s disease,Pilot deployment,Cloud,Access control and authentication; Data minimisation and retention; De-identification; Secure storage,Computational real-time demonstrated,\cite{Mishra2024study292}
+Parkinson’s disease,Concept validation,Federated Edge,De-identification; Federated privacy mechanisms; Local signal processing and inference; Raw-data avoidance,Not reported,\cite{Altalbe2023study304}
+Parkinson’s disease,Concept validation,Edge–Cloud,De-identification; Local signal processing and inference; Secure storage,"Claimed, not demonstrated",\cite{Junior2026study445}
+Pneumonia,Concept validation,Edge–Cloud,Local signal processing and inference; Raw-data avoidance,Computational real-time demonstrated,\cite{Ibam2026study444}
+Respiratory disease,Pilot deployment,Cloud,Data minimisation and retention,Not reported,\cite{Santamaria2025study240}
+Sleep quality,Functional prototype,Local,Local signal processing and inference,"Claimed, not demonstrated",\cite{Saleem2020study232}
+Sleep staging; Sleep-disordered breathing,Concept validation,Federated Edge,Federated privacy mechanisms; Local model training; Raw-data avoidance,"Claimed, not demonstrated",\cite{Lin2025study271}
+Snoring,Pilot deployment,Edge,De-identification; Local signal processing and inference,"Claimed, not demonstrated",\cite{He2022study32}
+Snoring,Functional prototype,Edge,Local signal processing and inference; Raw-data avoidance,"Claimed, not demonstrated",\cite{Torres2024study222}
+Stress,Functional prototype,Edge–Cloud,Access control and authentication,"Claimed, not demonstrated",\cite{Kim2021study257}

@@ -1,0 +1,8 @@
+﻿Biosound modality standardized,Parkinson’s disease,COVID-19,Chronic obstructive pulmonary disease,Pneumonia,Mild cognitive impairment,Depression,Asthma,Upper respiratory tract infection,Emotion recognition,Dementia,Bronchiectasis,Alzheimer’s disease,Snoring,Adventitious respiratory sounds,Obstructive sleep apnoea,Stress,Respiratory disease,Respiratory activity monitoring,Anxiety,Bronchiolitis,Bronchitis,Cough type classification,Major depressive disorder,Cough detection,Central sleep apnoea,Amyotrophic lateral sclerosis,Bipolar disorder,Attention-deficit/hyperactivity disorder,Assistive communication,Nocturnal sleep sounds,Neurogenic speech impairment,Huntington’s disease,Lower respiratory tract infection,Heart failure,Cerebral palsy,Chronic respiratory disease,Dysarthria,Sleep-disordered breathing,Sleep staging,Sleep quality,Speech impairment,Stroke,Stroke-related impairment,Suicide risk,Voice pathology
+Speech,8,4,0,0,6,5,0,0,3,3,0,3,0,0,0,2,1,1,2,0,0,0,2,0,0,1,1,1,1,0,1,1,0,0,1,0,1,0,0,0,1,1,1,1,0
+Voice,21,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Cough,0,13,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,2,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Respiratory sounds,0,0,10,6,0,0,3,4,0,0,3,0,0,2,0,0,1,1,0,2,2,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0
+Breathing sounds,0,8,1,0,0,0,0,0,0,0,0,0,1,0,2,0,0,2,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Snoring sounds,0,0,0,0,0,0,0,0,0,0,0,0,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
+Non-speech sounds,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

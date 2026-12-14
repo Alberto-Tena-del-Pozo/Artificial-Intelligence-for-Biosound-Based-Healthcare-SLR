@@ -1,0 +1,208 @@
+﻿Study ID,Infrastructure RAW,Infrastructure component RAW,Infrastructure descriptor RAW,Capability RAW,Infrastructure type,Computational capability
+2,Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+9,Mobile device; Loca workstation (GPU-accelerated); Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+9,Mobile device; Loca workstation (GPU-accelerated); Cloud server.,Loca workstation (GPU-accelerated),Loca workstation,GPU-accelerated,Local workstation,GPU-accelerated
+9,Mobile device; Loca workstation (GPU-accelerated); Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+10,Audio device; Mobile device; Cloud server,Audio device,Audio device,,Audio device,Not reported
+10,Audio device; Mobile device; Cloud server,Mobile device,Mobile device,,Mobile device,Not reported
+10,Audio device; Mobile device; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+11,Mobile device; Cloud server; Local workstation.,Mobile device,Mobile device,,Mobile device,Not reported
+11,Mobile device; Cloud server; Local workstation.,Cloud server,Cloud server,,Cloud server,Not reported
+11,Mobile device; Cloud server; Local workstation.,Local workstation,Local workstation,,Local workstation,Not reported
+13,Local workstation.,Local workstation,Local workstation,,Local workstation,Not reported
+18,Mobile device; Local workstation (GPU-accelerated),Mobile device,Mobile device,,Mobile device,Not reported
+18,Mobile device; Local workstation (GPU-accelerated),Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+19,Mobile device; Cloud server,Mobile device,Mobile device,,Mobile device,Not reported
+19,Mobile device; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+21,Mobile device; Server,Mobile device,Mobile device,,Mobile device,Not reported
+21,Mobile device; Server,Server,Server,,Server,Not reported
+23,Audio device; Mobile device; Cloud server,Audio device,Audio device,,Audio device,Not reported
+23,Audio device; Mobile device; Cloud server,Mobile device,Mobile device,,Mobile device,Not reported
+23,Audio device; Mobile device; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+32,Wearable,Wearable,Wearable,,Wearable device,Not reported
+37,Local workstation; Mobile device; Audio device; Local workstation; Cloud server,Local workstation,Local workstation,,Local workstation,Not reported
+37,Local workstation; Mobile device; Audio device; Local workstation; Cloud server,Mobile device,Mobile device,,Mobile device,Not reported
+37,Local workstation; Mobile device; Audio device; Local workstation; Cloud server,Audio device,Audio device,,Audio device,Not reported
+37,Local workstation; Mobile device; Audio device; Local workstation; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+51,Mobile device; Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+51,Mobile device; Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+52,Audio device; Edge device; Cloud server,Audio device,Audio device,,Audio device,Not reported
+52,Audio device; Edge device; Cloud server,Edge device,Edge device,,Edge device,Not reported
+52,Audio device; Edge device; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+55,Local workstation; Mobile device,Local workstation,Local workstation,,Local workstation,Not reported
+55,Local workstation; Mobile device,Mobile device,Mobile device,,Mobile device,Not reported
+57,Mobile device; Cloud server,Mobile device,Mobile device,,Mobile device,Not reported
+57,Mobile device; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+59,Local workstation; Edge device,Local workstation,Local workstation,,Local workstation,Not reported
+59,Local workstation; Edge device,Edge device,Edge device,,Edge device,Not reported
+60,Mobile device; Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+60,Mobile device; Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+77,Mobile device; Local workstation (GPU-accelerated).,Mobile device,Mobile device,,Mobile device,Not reported
+77,Mobile device; Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+78,Mobile device; Cloud server; Local workstation; Audio device.,Mobile device,Mobile device,,Mobile device,Not reported
+78,Mobile device; Cloud server; Local workstation; Audio device.,Cloud server,Cloud server,,Cloud server,Not reported
+78,Mobile device; Cloud server; Local workstation; Audio device.,Local workstation,Local workstation,,Local workstation,Not reported
+78,Mobile device; Cloud server; Local workstation; Audio device.,Audio device,Audio device,,Audio device,Not reported
+110,Mobile device; Wearable; Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+110,Mobile device; Wearable; Cloud server.,Wearable,Wearable,,Wearable device,Not reported
+110,Mobile device; Wearable; Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+111,Mobile device; Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+111,Mobile device; Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+121,Audio device; Smart sensor; Edge device; Cloud server,Audio device,Audio device,,Audio device,Not reported
+121,Audio device; Smart sensor; Edge device; Cloud server,Smart sensor,Smart sensor,,Smart sensor,Not reported
+121,Audio device; Smart sensor; Edge device; Cloud server,Edge device,Edge device,,Edge device,Not reported
+121,Audio device; Smart sensor; Edge device; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+123,Edge device; Wearable.,Edge device,Edge device,,Edge device,Not reported
+123,Edge device; Wearable.,Wearable,Wearable,,Wearable device,Not reported
+131,Mobile device,Mobile device,Mobile device,,Mobile device,Not reported
+138,Mobile device,Mobile device,Mobile device,,Mobile device,Not reported
+139,Mobile device; Local workstation (GPU-accelerated).,Mobile device,Mobile device,,Mobile device,Not reported
+139,Mobile device; Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+142,Mobile device; Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+142,Mobile device; Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+151,Edge device,Edge device,Edge device,,Edge device,Not reported
+154,Mobile device; Server.,Mobile device,Mobile device,,Mobile device,Not reported
+154,Mobile device; Server.,Server,Server,,Server,Not reported
+157,Mobile device; Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+157,Mobile device; Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+161,Mobile device; Server.,Mobile device,Mobile device,,Mobile device,Not reported
+161,Mobile device; Server.,Server,Server,,Server,Not reported
+162,Smart sensor; Mobile device; Cloud server.,Smart sensor,Smart sensor,,Smart sensor,Not reported
+162,Smart sensor; Mobile device; Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+162,Smart sensor; Mobile device; Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+165,Mobile device; Edge device; Audio device; Smart sensor,Mobile device,Mobile device,,Mobile device,Not reported
+165,Mobile device; Edge device; Audio device; Smart sensor,Edge device,Edge device,,Edge device,Not reported
+165,Mobile device; Edge device; Audio device; Smart sensor,Audio device,Audio device,,Audio device,Not reported
+165,Mobile device; Edge device; Audio device; Smart sensor,Smart sensor,Smart sensor,,Smart sensor,Not reported
+172,Wearable; Server.,Wearable,Wearable,,Wearable device,Not reported
+172,Wearable; Server.,Server,Server,,Server,Not reported
+176,Local workstation (GPU-accelerated); Edge device,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+176,Local workstation (GPU-accelerated); Edge device,Edge device,Edge device,,Edge device,Not reported
+177,Smart sensor; Edge device; Cloud server,Smart sensor,Smart sensor,,Smart sensor,Not reported
+177,Smart sensor; Edge device; Cloud server,Edge device,Edge device,,Edge device,Not reported
+177,Smart sensor; Edge device; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+178,Mobile device; Wearable; Edge device; Server,Mobile device,Mobile device,,Mobile device,Not reported
+178,Mobile device; Wearable; Edge device; Server,Wearable,Wearable,,Wearable device,Not reported
+178,Mobile device; Wearable; Edge device; Server,Edge device,Edge device,,Edge device,Not reported
+178,Mobile device; Wearable; Edge device; Server,Server,Server,,Server,Not reported
+191,Mobile device; Local workstation; Cloud server,Mobile device,Mobile device,,Mobile device,Not reported
+191,Mobile device; Local workstation; Cloud server,Local workstation,Local workstation,,Local workstation,Not reported
+191,Mobile device; Local workstation; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+192,Edge device; Server,Edge device,Edge device,,Edge device,Not reported
+192,Edge device; Server,Server,Server,,Server,Not reported
+194,Desktop workstation (GPU-accelerated).,Desktop workstation (GPU-accelerated),Desktop workstation,GPU-accelerated,Local workstation,GPU-accelerated
+197,Edge device (NPU-accelerated); Audio device,Edge device (NPU-accelerated),Edge device,NPU-accelerated,Edge device,NPU-accelerated
+197,Edge device (NPU-accelerated); Audio device,Audio device,Audio device,,Audio device,Not reported
+211,Edge device; Local workstation (GPU-accelerated),Edge device,Edge device,,Edge device,Not reported
+211,Edge device; Local workstation (GPU-accelerated),Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+222,Edge device; Audio device,Edge device,Edge device,,Edge device,Not reported
+222,Edge device; Audio device,Audio device,Audio device,,Audio device,Not reported
+228,Not reported,,,,Not reported,Not reported
+230,Edge device; Cloud server,Edge device,Edge device,,Edge device,Not reported
+230,Edge device; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+232,Edge device; Local workstation; Mobile device; Audio device;,Edge device,Edge device,,Edge device,Not reported
+232,Edge device; Local workstation; Mobile device; Audio device;,Local workstation,Local workstation,,Local workstation,Not reported
+232,Edge device; Local workstation; Mobile device; Audio device;,Mobile device,Mobile device,,Mobile device,Not reported
+232,Edge device; Local workstation; Mobile device; Audio device;,Audio device,Audio device,,Audio device,Not reported
+234,Local workstation; Mobile device; Cloud Server.,Local workstation,Local workstation,,Local workstation,Not reported
+234,Local workstation; Mobile device; Cloud Server.,Mobile device,Mobile device,,Mobile device,Not reported
+234,Local workstation; Mobile device; Cloud Server.,Cloud Server,Cloud Server,,Cloud server,Not reported
+235,Smart sensor; Edge device,Smart sensor,Smart sensor,,Smart sensor,Not reported
+235,Smart sensor; Edge device,Edge device,Edge device,,Edge device,Not reported
+240,Mobile device; Cloud server,Mobile device,Mobile device,,Mobile device,Not reported
+240,Mobile device; Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+249,Local workstation (GPU-accelerated); Mobile device,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+249,Local workstation (GPU-accelerated); Mobile device,Mobile device,Mobile device,,Mobile device,Not reported
+252,Mobile device; Cloud server; Local workstation (GPU-accelerated).,Mobile device,Mobile device,,Mobile device,Not reported
+252,Mobile device; Cloud server; Local workstation (GPU-accelerated).,Cloud server,Cloud server,,Cloud server,Not reported
+252,Mobile device; Cloud server; Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+257,"Mobile device; Wearable device, Server.",Mobile device,Mobile device,,Mobile device,Not reported
+257,"Mobile device; Wearable device, Server.",Wearable device,Wearable device,,Wearable device,Not reported
+257,"Mobile device; Wearable device, Server.",Server,Server,,Server,Not reported
+260,Mobile device; Wearable; Server; Cloud Server; Local workstation,Mobile device,Mobile device,,Mobile device,Not reported
+260,Mobile device; Wearable; Server; Cloud Server; Local workstation,Wearable,Wearable,,Wearable device,Not reported
+260,Mobile device; Wearable; Server; Cloud Server; Local workstation,Server,Server,,Server,Not reported
+260,Mobile device; Wearable; Server; Cloud Server; Local workstation,Cloud Server,Cloud Server,,Cloud server,Not reported
+260,Mobile device; Wearable; Server; Cloud Server; Local workstation,Local workstation,Local workstation,,Local workstation,Not reported
+264,Mobile device,Mobile device,Mobile device,,Mobile device,Not reported
+266,Wearable; Edge device; Mobile device; Cloud server (GPU-accelerated); Server,Wearable,Wearable,,Wearable device,Not reported
+266,Wearable; Edge device; Mobile device; Cloud server (GPU-accelerated); Server,Edge device,Edge device,,Edge device,Not reported
+266,Wearable; Edge device; Mobile device; Cloud server (GPU-accelerated); Server,Mobile device,Mobile device,,Mobile device,Not reported
+266,Wearable; Edge device; Mobile device; Cloud server (GPU-accelerated); Server,Cloud server (GPU-accelerated),Cloud server,GPU-accelerated,Cloud server,GPU-accelerated
+266,Wearable; Edge device; Mobile device; Cloud server (GPU-accelerated); Server,Server,Server,,Server,Not reported
+270,Mobile device; Wearable; Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+270,Mobile device; Wearable; Cloud server.,Wearable,Wearable,,Wearable device,Not reported
+270,Mobile device; Wearable; Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+271,Not reported,,,,Not reported,Not reported
+278,Mobile device; Cloud Server,Mobile device,Mobile device,,Mobile device,Not reported
+278,Mobile device; Cloud Server,Cloud Server,Cloud Server,,Cloud server,Not reported
+279,Mobile device; Local workstation (GPU-accelerated); Cloud server; Smart sensor,Mobile device,Mobile device,,Mobile device,Not reported
+279,Mobile device; Local workstation (GPU-accelerated); Cloud server; Smart sensor,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+279,Mobile device; Local workstation (GPU-accelerated); Cloud server; Smart sensor,Cloud server,Cloud server,,Cloud server,Not reported
+279,Mobile device; Local workstation (GPU-accelerated); Cloud server; Smart sensor,Smart sensor,Smart sensor,,Smart sensor,Not reported
+281,Local workstation (GPU-accelerated) ; Edge device (NPU-accelerated); Wearable device ,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+281,Local workstation (GPU-accelerated) ; Edge device (NPU-accelerated); Wearable device ,Edge device (NPU-accelerated),Edge device,NPU-accelerated,Edge device,NPU-accelerated
+281,Local workstation (GPU-accelerated) ; Edge device (NPU-accelerated); Wearable device ,Wearable device,Wearable device,,Wearable device,Not reported
+291,Mobile device; Smart Sensor,Mobile device,Mobile device,,Mobile device,Not reported
+291,Mobile device; Smart Sensor,Smart Sensor,Smart Sensor,,Smart sensor,Not reported
+292,Mobile device; Cloud server; Local workstation (CPU-based),Mobile device,Mobile device,,Mobile device,Not reported
+292,Mobile device; Cloud server; Local workstation (CPU-based),Cloud server,Cloud server,,Cloud server,Not reported
+292,Mobile device; Cloud server; Local workstation (CPU-based),Local workstation (CPU-based),Local workstation,CPU-based,Local workstation,CPU-based
+295,Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+304,Cloud server,Cloud server,Cloud server,,Cloud server,Not reported
+305,Local workstation (CPU-based).,Local workstation (CPU-based),Local workstation,CPU-based,Local workstation,CPU-based
+308,Mobile device; Server; Local workstation (GPU-accelerated).,Mobile device,Mobile device,,Mobile device,Not reported
+308,Mobile device; Server; Local workstation (GPU-accelerated).,Server,Server,,Server,Not reported
+308,Mobile device; Server; Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+312,Mobile device; Cloud server; Local workstation (GPU-accelerated).,Mobile device,Mobile device,,Mobile device,Not reported
+312,Mobile device; Cloud server; Local workstation (GPU-accelerated).,Cloud server,Cloud server,,Cloud server,Not reported
+312,Mobile device; Cloud server; Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+320,Edge device; Local workstation (GPU-accelerated).,Edge device,Edge device,,Edge device,Not reported
+320,Edge device; Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+328,Mobile device,Mobile device,Mobile device,,Mobile device,Not reported
+336,Wearable; Local workstation (GPU-accelerated).,Wearable,Wearable,,Wearable device,Not reported
+336,Wearable; Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+359,Mobile device; Cloud server; Local workstation,Mobile device,Mobile device,,Mobile device,Not reported
+359,Mobile device; Cloud server; Local workstation,Cloud server,Cloud server,,Cloud server,Not reported
+359,Mobile device; Cloud server; Local workstation,Local workstation,Local workstation,,Local workstation,Not reported
+363,Mobile device; Cloud server.,Mobile device,Mobile device,,Mobile device,Not reported
+363,Mobile device; Cloud server.,Cloud server,Cloud server,,Cloud server,Not reported
+365,Mobile device; Server.,Mobile device,Mobile device,,Mobile device,Not reported
+365,Mobile device; Server.,Server,Server,,Server,Not reported
+367,Mobile device,Mobile device,Mobile device,,Mobile device,Not reported
+374,Mobile device; Server.,Mobile device,Mobile device,,Mobile device,Not reported
+374,Mobile device; Server.,Server,Server,,Server,Not reported
+380,Edge device,Edge device,Edge device,,Edge device,Not reported
+381,Wearable; Cloud Server; Local Workstation,Wearable,Wearable,,Wearable device,Not reported
+381,Wearable; Cloud Server; Local Workstation,Cloud Server,Cloud Server,,Cloud server,Not reported
+381,Wearable; Cloud Server; Local Workstation,Local Workstation,Local Workstation,,Local workstation,Not reported
+382,Wearable,Wearable,Wearable,,Wearable device,Not reported
+394,Wearable; Mobile device ; Server.,Wearable,Wearable,,Wearable device,Not reported
+394,Wearable; Mobile device ; Server.,Mobile device,Mobile device,,Mobile device,Not reported
+394,Wearable; Mobile device ; Server.,Server,Server,,Server,Not reported
+398,Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+400,Wearable; Local workstation.,Wearable,Wearable,,Wearable device,Not reported
+400,Wearable; Local workstation.,Local workstation,Local workstation,,Local workstation,Not reported
+402,Cloud server (GPU-accelerated); Edge device (GPU-accelerated).,Cloud server (GPU-accelerated),Cloud server,GPU-accelerated,Cloud server,GPU-accelerated
+402,Cloud server (GPU-accelerated); Edge device (GPU-accelerated).,Edge device (GPU-accelerated),Edge device,GPU-accelerated,Edge device,GPU-accelerated
+403,Smart sensor; Local workstation (GPU-accelerated).,Smart sensor,Smart sensor,,Smart sensor,Not reported
+403,Smart sensor; Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+416,Audio device; Edge device (GPU-accelerated); Local workstation.,Audio device,Audio device,,Audio device,Not reported
+416,Audio device; Edge device (GPU-accelerated); Local workstation.,Edge device (GPU-accelerated),Edge device,GPU-accelerated,Edge device,GPU-accelerated
+416,Audio device; Edge device (GPU-accelerated); Local workstation.,Local workstation,Local workstation,,Local workstation,Not reported
+418,Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+430,Mobile device; Wearable device; Smart Sensor,Mobile device,Mobile device,,Mobile device,Not reported
+430,Mobile device; Wearable device; Smart Sensor,Wearable device,Wearable device,,Wearable device,Not reported
+430,Mobile device; Wearable device; Smart Sensor,Smart Sensor,Smart Sensor,,Smart sensor,Not reported
+431,Mobile device,Mobile device,Mobile device,,Mobile device,Not reported
+444,Wearable; Edge device (GPU-accelerated); Local workstation (GPU-accelerated).,Wearable,Wearable,,Wearable device,Not reported
+444,Wearable; Edge device (GPU-accelerated); Local workstation (GPU-accelerated).,Edge device (GPU-accelerated),Edge device,GPU-accelerated,Edge device,GPU-accelerated
+444,Wearable; Edge device (GPU-accelerated); Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+445,Mobile device; Edge device; Cloud server; Local workstation (GPU-accelerated).,Mobile device,Mobile device,,Mobile device,Not reported
+445,Mobile device; Edge device; Cloud server; Local workstation (GPU-accelerated).,Edge device,Edge device,,Edge device,Not reported
+445,Mobile device; Edge device; Cloud server; Local workstation (GPU-accelerated).,Cloud server,Cloud server,,Cloud server,Not reported
+445,Mobile device; Edge device; Cloud server; Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+446,Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+471,Local workstation (GPU-accelerated).,Local workstation (GPU-accelerated),Local workstation,GPU-accelerated,Local workstation,GPU-accelerated
+472,Mobile device; Cloud server (GPU-accelerated).,Mobile device,Mobile device,,Mobile device,Not reported
+472,Mobile device; Cloud server (GPU-accelerated).,Cloud server (GPU-accelerated),Cloud server,GPU-accelerated,Cloud server,GPU-accelerated

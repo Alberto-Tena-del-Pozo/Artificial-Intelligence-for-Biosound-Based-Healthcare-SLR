@@ -1,0 +1,10 @@
+﻿Infrastructure type,GPU-accelerated,CPU-based,NPU-accelerated,Not reported
+Mobile device,0,0,0,54
+Local workstation,23,2,0,14
+Cloud server,3,0,0,35
+Edge device,3,0,2,19
+Wearable device,0,0,0,17
+Server,0,0,0,13
+Audio device,0,0,0,11
+Smart sensor,0,0,0,9
+Not reported,0,0,0,2

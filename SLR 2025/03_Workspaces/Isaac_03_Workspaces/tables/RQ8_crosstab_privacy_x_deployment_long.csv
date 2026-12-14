@@ -1,0 +1,146 @@
+﻿Study ID,Privacy mechanism,Architectural deployment strategy standardized
+2,Not reported,Cloud
+9,Access control and authentication,Cloud
+9,Secure storage,Cloud
+10,Not reported,Edge–Fog–Cloud
+11,Data minimisation and retention,Cloud
+11,De-identification,Cloud
+11,Encryption and secure communication,Cloud
+13,Not reported,Local
+18,Not reported,Edge
+19,Not reported,Cloud
+21,Access control and authentication,Cloud
+23,Not reported,Cloud
+32,De-identification,Edge
+32,Local signal processing and inference,Edge
+37,Not reported,Cloud
+51,Not reported,Cloud
+52,Local signal processing and inference,Edge–Cloud
+55,Not reported,Edge
+57,Not reported,Cloud
+59,Local signal processing and inference,Edge
+60,Not reported,Cloud
+77,Not reported,Edge
+78,Not reported,Cloud
+110,Not reported,Cloud
+111,Not reported,Edge–Cloud
+121,Not reported,Edge–Cloud
+123,Data minimisation and retention,Edge
+123,Local signal processing and inference,Edge
+131,Not reported,Local
+138,Not reported,Edge
+139,Not reported,Edge
+142,Access control and authentication,Cloud
+142,De-identification,Cloud
+151,Local signal processing and inference,Edge
+154,Data minimisation and retention,Edge–Cloud
+154,Local signal processing and inference,Edge–Cloud
+157,Not reported,Cloud
+161,Not reported,Cloud
+162,Not reported,Cloud
+165,Local signal processing and inference,Edge
+172,Not reported,Cloud
+176,Not reported,Edge
+177,Not reported,Edge
+178,Federated privacy mechanisms,Federated Edge
+178,Local model training,Federated Edge
+178,Raw-data avoidance,Federated Edge
+191,Federated privacy mechanisms,Federated Edge
+191,Local model training,Federated Edge
+191,Local signal processing and inference,Federated Edge
+191,Raw-data avoidance,Federated Edge
+192,Federated privacy mechanisms,Federated Edge
+192,Local model training,Federated Edge
+192,Raw-data avoidance,Federated Edge
+194,Federated privacy mechanisms,Federated Edge
+194,Local model training,Federated Edge
+194,Raw-data avoidance,Federated Edge
+197,Local signal processing and inference,Edge
+211,Local signal processing and inference,Edge
+222,Local signal processing and inference,Edge
+222,Raw-data avoidance,Edge
+228,Federated privacy mechanisms,Federated Edge
+228,Local model training,Federated Edge
+228,Raw-data avoidance,Federated Edge
+230,Not reported,Edge–Cloud
+232,Local signal processing and inference,Local
+234,Not reported,Cloud
+235,Access control and authentication,Edge
+240,Data minimisation and retention,Cloud
+249,Not reported,Edge
+252,Not reported,Cloud
+257,Access control and authentication,Edge–Cloud
+260,Data minimisation and retention,Cloud
+264,Not reported,Cloud
+266,Data minimisation and retention,Edge–Cloud
+266,Local signal processing and inference,Edge–Cloud
+270,Not reported,Cloud
+271,Federated privacy mechanisms,Federated Edge
+271,Local model training,Federated Edge
+271,Raw-data avoidance,Federated Edge
+278,Not reported,Cloud
+279,Not reported,Cloud
+281,Local signal processing and inference,Edge
+291,Not reported,Edge
+292,Access control and authentication,Cloud
+292,Data minimisation and retention,Cloud
+292,De-identification,Cloud
+292,Secure storage,Cloud
+295,Federated privacy mechanisms,Federated Edge
+295,Local signal processing and inference,Federated Edge
+295,Raw-data avoidance,Federated Edge
+304,De-identification,Federated Edge
+304,Federated privacy mechanisms,Federated Edge
+304,Local signal processing and inference,Federated Edge
+304,Raw-data avoidance,Federated Edge
+305,Blockchain-based security,Federated Edge
+305,Data minimisation and retention,Federated Edge
+305,De-identification,Federated Edge
+305,Encryption and secure communication,Federated Edge
+305,Federated privacy mechanisms,Federated Edge
+305,Raw-data avoidance,Federated Edge
+308,Data minimisation and retention,Cloud
+312,De-identification,Cloud
+320,Not reported,Edge
+328,Local signal processing and inference,Edge
+328,Raw-data avoidance,Edge
+336,Not reported,Edge
+359,Access control and authentication,Edge–Cloud
+359,Data minimisation and retention,Edge–Cloud
+359,De-identification,Edge–Cloud
+359,Encryption and secure communication,Edge–Cloud
+359,Local signal processing and inference,Edge–Cloud
+359,Secure storage,Edge–Cloud
+363,Not reported,Cloud
+365,Not reported,Cloud
+367,Not reported,Local
+374,Not reported,Cloud
+380,Not reported,Edge
+381,Content filtering,Edge–Cloud
+381,De-identification,Edge–Cloud
+381,Local signal processing and inference,Edge–Cloud
+382,Content filtering,Edge
+382,Local signal processing and inference,Edge
+382,Raw-data avoidance,Edge
+394,Not reported,Edge–Cloud
+398,Federated privacy mechanisms,Federated Edge
+398,Local signal processing and inference,Federated Edge
+398,Raw-data avoidance,Federated Edge
+400,Not reported,Edge
+402,Federated privacy mechanisms,Federated Edge
+402,Local signal processing and inference,Federated Edge
+402,Raw-data avoidance,Federated Edge
+403,Not reported,Local
+416,Not reported,Edge
+418,Not reported,Edge
+430,Not reported,Edge
+431,Local signal processing and inference,Federated Edge
+431,Raw-data avoidance,Federated Edge
+444,Local signal processing and inference,Edge–Cloud
+444,Raw-data avoidance,Edge–Cloud
+445,De-identification,Edge–Cloud
+445,Local signal processing and inference,Edge–Cloud
+445,Secure storage,Edge–Cloud
+446,Not reported,Local
+471,Not reported,Edge
+472,Not reported,Edge

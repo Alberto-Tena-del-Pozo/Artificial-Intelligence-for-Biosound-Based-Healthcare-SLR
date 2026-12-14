@@ -1,0 +1,77 @@
+Study ID,Proposed ML algorithm RAW component,Architectural / modelling characteristic
+2,Multimodal,Multimodal
+2,Fusion-based with tree integration,Fusion-based
+9,Anchor-free,Anchor-free
+9,Variable-length input processing,Variable-length input processing
+10,Multimodal,Multimodal
+10,Fusion-based with probabilistic integration,Fusion-based
+18,Fusion-based,Fusion-based
+21,Benchmarking,Benchmarking
+23,Multimodal,Multimodal
+23,Fusion-based,Fusion-based
+32,Fusion-based,Fusion-based
+51,Fusion-based,Fusion-based
+121,Multimodal,Multimodal
+121,Fusion-based,Fusion-based
+123,Multimodal,Multimodal
+123,Fusion-based,Fusion-based
+131,Fusion-based,Fusion-based
+138,Fusion-based,Fusion-based
+178,Multimodal,Multimodal
+178,Fusion-based,Fusion-based
+191,Few-shot learning architecture,Few-shot learning
+192,Multimodal,Multimodal
+192,Fusion-based,Fusion-based
+228,Multimodal,Multimodal
+228,Fusion-based,Fusion-based
+235,Fusion-based,Fusion-based
+252,Multimodal,Multimodal
+252,Fusion-based,Fusion-based
+252,Attention-based architecture,Attention-based
+270,Multimodal,Multimodal
+270,Fusion-based,Fusion-based
+271,Attention-based architecture,Attention-based
+281,Multimodal,Multimodal
+281,Fusion-based,Fusion-based
+291,Multimodal,Multimodal
+291,Fusion-based,Fusion-based
+295,Attention-based architecture,Attention-based
+305,Residual architecture,Residual architecture
+305,Multimodal,Multimodal
+305,Fusion-based,Fusion-based
+308,Multimodal,Multimodal
+308,Fusion-based,Fusion-based
+312,Multimodal,Multimodal
+312,Fusion-based,Fusion-based
+363,Multimodal,Multimodal
+363,Fusion-based,Fusion-based
+380,Residual architecture,Residual architecture
+381,Multimodal,Multimodal
+381,Fusion-based,Fusion-based
+381,Attention-based architecture,Attention-based
+382,Multimodal,Multimodal
+382,Fusion-based,Fusion-based
+382,Attention-based architecture,Attention-based
+398,Fusion-based,Fusion-based
+402,Multimodal,Multimodal
+402,Fusion-based,Fusion-based
+402,Attention-based architecture,Attention-based
+403,Multimodal,Multimodal
+403,Fusion-based,Fusion-based
+403,Attention-based architecture,Attention-based
+416,Multimodal,Multimodal
+416,Fusion-based,Fusion-based
+416,Attention-based architecture,Attention-based
+418,Multimodal,Multimodal
+418,Fusion-based,Fusion-based
+418,Attention-based architecture,Attention-based
+430,Attention-based architecture,Attention-based
+444,Multimodal,Multimodal
+444,Fusion-based,Fusion-based
+444,Domain-adaptive architecture,Domain adaptation
+445,Multimodal,Multimodal
+445,Fusion-based,Fusion-based
+446,Multimodal,Multimodal
+446,Fusion-based,Fusion-based
+471,Knowledge distillation architecture,Knowledge distillation
+472,Attention-based architecture,Attention-based

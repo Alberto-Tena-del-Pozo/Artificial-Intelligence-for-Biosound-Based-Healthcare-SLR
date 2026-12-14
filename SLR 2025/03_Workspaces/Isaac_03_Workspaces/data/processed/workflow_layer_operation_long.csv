@@ -1,0 +1,538 @@
+﻿Study ID,Architectural layer,Computational operation
+2,Cloud,Model training
+2,Cloud,Model evaluation
+9,On-device,Biosound acquisition
+9,Cloud,Data storage
+9,Local workstation,Feature transformation
+9,Local workstation,Model training
+9,Local workstation,Model evaluation
+9,Local workstation,Model inference
+9,Local workstation,Event counting
+10,On-device,Biosound acquisition
+10,Fog,Data preprocessing
+10,Fog,Feature transformation
+10,Cloud,Model training
+10,Cloud,Model inference
+10,Cloud,Multimodal fusion
+10,Cloud,Decision making
+10,Cloud,Alert generation
+10,Cloud,Data storage
+10,Cloud,Visualisation
+11,On-device,Biosound acquisition
+11,Cloud,Signal processing
+11,Cloud,Feature transformation
+11,Cloud,Model inference
+11,Cloud,Severity assessment
+11,Cloud,Result generation
+11,Cloud,Data storage
+11,Local workstation,Model training
+13,Local workstation,Data preprocessing
+13,Local workstation,Feature selection
+13,Local workstation,Model training
+13,Local workstation,Model evaluation
+18,On-device,Biosound acquisition
+18,On-device,Data storage
+18,Edge,Model inference
+18,Local workstation,Feature extraction
+18,Local workstation,Model training
+18,Local workstation,Model evaluation
+19,On-device,Biosound acquisition
+19,Cloud,Signal preprocessing
+21,On-device,Biosound acquisition
+21,Server,Data storage
+21,Server,Feature extraction
+21,Server,Feature selection
+21,Server,Model inference
+21,Server,Result generation
+23,On-device,Biosound acquisition
+23,Cloud,Data storage
+23,Cloud,Feature extraction
+32,On-device,Biosound acquisition
+32,Edge,Signal preprocessing
+32,Edge,Feature extraction
+32,Edge,Model inference
+32,Edge,Decision making
+37,On-device,Biosound acquisition
+37,Cloud,Feature extraction
+37,Cloud,Feature selection
+37,Cloud,Model inference
+37,Cloud,Result generation
+37,Local workstation,Model training
+37,Local workstation,Model evaluation
+51,On-device,Biosound acquisition
+51,Cloud,Signal processing
+51,Cloud,Feature transformation
+51,Cloud,Feature extraction
+51,Cloud,Model inference
+51,Cloud,Decision making
+51,Cloud,Result generation
+52,On-device,Biosound acquisition
+52,Edge,Signal preprocessing
+52,Edge,Feature extraction
+52,Edge,Model inference
+52,Cloud,Model training
+52,Cloud,Model inference
+55,On-device,Biosound acquisition
+55,Edge,Model inference
+55,Local workstation,Feature extraction
+55,Local workstation,Feature selection
+55,Local workstation,Model training
+55,Local workstation,Model evaluation
+57,On-device,Biosound acquisition
+57,Cloud,Data storage
+57,Cloud,Feature extraction
+57,Cloud,Model inference
+57,Cloud,Decision support
+59,Local workstation,Data preprocessing
+59,Local workstation,Data augmentation
+59,Local workstation,Feature selection
+59,Local workstation,Model training
+59,Local workstation,Model evaluation
+59,Edge,Model inference
+59,Edge,Classification
+60,On-device,Biosound acquisition
+60,Cloud,Data storage
+60,Cloud,Signal preprocessing
+60,Cloud,Feature extraction
+60,Cloud,Model inference
+60,Cloud,Severity assessment
+60,Cloud,Result generation
+77,Local workstation,Signal preprocessing
+77,Local workstation,Feature extraction
+77,Local workstation,Feature selection
+77,Local workstation,Data integration
+77,Local workstation,Model training
+77,Local workstation,Model inference
+77,On-device,Biosound acquisition
+77,Edge,Model inference
+78,On-device,Biosound acquisition
+78,On-device,Visualisation
+78,Cloud,Signal preprocessing
+78,Cloud,Feature extraction
+78,Cloud,Model inference
+78,Cloud,Alert generation
+78,Cloud,Data storage
+78,Cloud,Visualisation
+78,Cloud,Model updating
+78,Cloud,Model compression
+110,On-device,Biosound acquisition
+110,Cloud,Feature extraction
+110,Cloud,Feature selection
+110,Cloud,Model inference
+110,Cloud,Alert generation
+110,Cloud,Result generation
+111,On-device,Biosound acquisition
+111,On-device,Visualisation
+111,Edge,Feature extraction
+111,Cloud,Feature selection
+111,Cloud,Model inference
+121,On-device,Biosound acquisition
+121,On-device,Data acquisition
+121,Edge,Signal preprocessing
+121,Edge,Feature extraction
+121,Cloud,Feature extraction
+121,Cloud,Multimodal fusion
+121,Cloud,Model inference
+121,Cloud,Data storage
+121,Cloud,Result generation
+123,Edge,Signal preprocessing
+123,Edge,Feature extraction
+123,Edge,Model inference
+123,Edge,Event detection
+123,Edge,Data management
+131,On-device,Biosound acquisition
+138,On-device,Biosound acquisition
+139,On-device,Biosound acquisition
+139,Edge,Model inference
+139,Edge,Alert generation
+139,Local workstation,Feature extraction
+139,Local workstation,Model training
+142,On-device,Biosound acquisition
+142,Cloud,Feature extraction
+142,Cloud,Feature transformation
+142,Cloud,Model inference
+151,Edge,Signal preprocessing
+151,Edge,Feature extraction
+151,Edge,Model inference
+154,On-device,Biosound acquisition
+154,Edge,Signal preprocessing
+154,Server,Model inference
+157,On-device,Biosound acquisition
+157,Cloud,Signal processing
+157,Cloud,Feature selection
+157,Cloud,Model training
+157,Cloud,Model inference
+157,Cloud,Decision making
+157,Cloud,Result generation
+161,On-device,Biosound acquisition
+161,Server,Data storage
+162,On-device,Biosound acquisition
+162,Cloud,Signal preprocessing
+162,Cloud,Feature extraction
+162,Cloud,Model inference
+162,Cloud,Result generation
+162,Cloud,Data storage
+165,On-device,Biosound acquisition
+165,Edge,Signal preprocessing
+165,Edge,Feature extraction
+165,Edge,Model inference
+165,Edge,Decision fusion
+165,Edge,Result generation
+165,Edge,Visualisation
+172,On-device,Biosound acquisition
+172,On-device,Data storage
+172,Server,Signal preprocessing
+172,Server,Feature extraction
+172,Server,Model inference
+172,Server,Result generation
+176,On-device,Biosound acquisition
+176,Edge,Feature extraction
+176,Edge,Model inference
+176,Local workstation,Feature extraction
+176,Local workstation,Feature transformation
+176,Local workstation,Model training
+176,Local workstation,Model inference
+177,Edge,Feature extraction
+177,Edge,Model inference
+177,Cloud,Signal segmentation
+177,Cloud,Feature extraction
+177,Cloud,Model training
+177,Cloud,Model compression
+177,Cloud,Performance evaluation
+178,On-device,Biosound acquisition
+178,Federated nodes,Model training
+178,Federated nodes,Model updating
+178,Federated server,Model aggregation
+178,Federated server,Model synchronisation
+191,On-device,Biosound acquisition
+191,Edge,Model inference
+191,Federated nodes,Feature extraction
+191,Federated nodes,Model training
+191,Federated nodes,Model updating
+191,Federated server,Model aggregation
+191,Federated server,Model synchronisation
+192,Federated nodes,Signal preprocessing
+192,Federated nodes,Feature extraction
+192,Federated nodes,Model training
+192,Federated nodes,Model inference
+192,Federated nodes,Multimodal fusion
+192,Federated nodes,Model updating
+192,Federated server,Model aggregation
+192,Federated server,Model synchronisation
+192,Federated server,Decision fusion
+194,Federated nodes,Model training
+194,Federated nodes,Model updating
+194,Federated nodes,Performance evaluation
+194,Federated server,Model aggregation
+194,Federated server,Model optimisation
+194,Federated server,Model synchronisation
+197,On-device,Biosound acquisition
+197,Edge,Feature extraction
+197,Edge,Model inference
+197,Edge,Signal processing
+197,Edge,Alert generation
+211,Edge,Signal preprocessing
+211,Edge,Feature extraction
+211,Edge,Model inference
+211,Local workstation,Model training
+222,On-device,Biosound acquisition
+222,Edge,Signal preprocessing
+222,Edge,Model inference
+222,Edge,Classification
+222,Edge,Result generation
+222,Edge,Visualisation
+228,Federated nodes,Signal preprocessing
+228,Federated nodes,Model training
+228,Federated nodes,Model inference
+228,Federated server,Model aggregation
+228,Federated server,Model training
+228,Federated server,Decision fusion
+228,Federated server,Model synchronisation
+230,On-device,Biosound acquisition
+230,Edge,Signal preprocessing
+230,Edge,Model inference
+230,Edge,Data management
+230,Cloud,Data storage
+230,Cloud,Data analysis
+230,Cloud,Visualisation
+230,Cloud,Monitoring
+232,On-device,Biosound acquisition
+232,On-device,Data acquisition
+232,On-device,Visualisation
+232,Local workstation,Data storage
+232,Local workstation,Signal preprocessing
+232,Local workstation,Model training
+232,Local workstation,Model inference
+232,Local workstation,Classification
+232,Local workstation,Statistical analysis
+232,Local workstation,Result generation
+232,Local workstation,Alert generation
+234,On-device,Biosound acquisition
+234,Cloud,Signal preprocessing
+234,Cloud,Feature extraction
+234,Cloud,Model inference
+234,Local workstation,Feature extraction
+234,Local workstation,Model training
+234,Local workstation,Model inference
+235,On-device,Biosound acquisition
+235,Edge,Signal preprocessing
+235,Edge,Feature extraction
+235,Edge,Feature selection
+235,Edge,Model inference
+240,On-device,Biosound acquisition
+240,On-device,Signal quality assessment
+240,Cloud,Signal preprocessing
+240,Cloud,Feature extraction
+249,On-device,Biosound acquisition
+249,Local workstation,Feature extraction
+249,Local workstation,Model training
+249,Local workstation,Model inference
+249,Local workstation,Performance evaluation
+252,On-device,Biosound acquisition
+252,On-device,Visualisation
+252,Cloud,Model inference
+252,Cloud,Speech-to-text transcription
+252,Local workstation,Model training
+252,Local workstation,Performance evaluation
+257,On-device,Biosound acquisition
+257,On-device,Data acquisition
+257,On-device,Visualisation
+257,Edge,Data storage
+257,Edge,Alert generation
+257,Server,Data storage
+260,On-device,Biosound acquisition
+260,On-device,Data acquisition
+260,Server,Data storage
+260,Server,Signal preprocessing
+260,Server,Feature extraction
+260,Cloud,Model inference
+260,Cloud,Alert generation
+260,Local workstation,Visualisation
+264,On-device,Biosound acquisition
+264,On-device,Data acquisition
+266,On-device,Biosound acquisition
+266,On-device,Data storage
+266,On-device,Visualisation
+266,On-device,Statistical analysis
+266,Edge,Signal preprocessing
+266,Edge,Model inference
+266,Edge,Result generation
+266,Cloud,Model training
+266,Cloud,Model inference
+266,Cloud,Data management
+266,Cloud,Model optimisation
+266,Server,Data storage
+270,On-device,Biosound acquisition
+270,On-device,Data acquisition
+270,Cloud,Feature extraction
+270,Cloud,Speech-to-text transcription
+271,Federated nodes,Data storage
+271,Federated nodes,Model training
+271,Federated nodes,Model inference
+271,Federated nodes,Model updating
+271,Federated server,Model training
+271,Federated server,Model aggregation
+271,Federated server,Model synchronisation
+278,On-device,Biosound acquisition
+278,Cloud,Model inference
+278,Cloud,Data storage
+278,Cloud,Alert generation
+278,Cloud,Result generation
+278,Cloud,Feature extraction
+278,Cloud,Feature selection
+278,Cloud,Model training
+278,Cloud,Performance evaluation
+279,On-device,Biosound acquisition
+279,On-device,Alert generation
+279,On-device,Visualisation
+279,Local workstation,Model training
+279,Cloud,Model training
+281,On-device,Biosound acquisition
+281,On-device,Data acquisition
+281,Edge,Model inference
+281,Edge,Decision fusion
+281,Edge,Classification
+281,Local workstation,Model training
+281,Local workstation,Model compression
+291,On-device,Biosound acquisition
+292,On-device,Biosound acquisition
+292,On-device,Visualisation
+292,On-device,Data management
+292,Cloud,Data storage
+292,Cloud,Signal preprocessing
+292,Cloud,Model training
+292,Cloud,Model inference
+292,Cloud,Result generation
+292,Cloud,Alert generation
+292,Local workstation,Feature selection
+292,Local workstation,Model training
+292,Local workstation,Model inference
+295,Federated nodes,Data storage
+295,Federated nodes,Model training
+295,Federated nodes,Model updating
+295,Federated server,Model aggregation
+295,Federated server,Model synchronisation
+295,Federated server,Decision fusion
+304,Federated nodes,Model training
+304,Federated nodes,Model updating
+304,Federated nodes,Performance evaluation
+304,Federated server,Model optimisation
+304,Federated server,Model aggregation
+304,Federated server,Model synchronisation
+305,Federated nodes,Data storage
+305,Federated nodes,Model training
+305,Blockchain network,Model storage
+305,Blockchain network,Model aggregation
+305,Local workstation,Model training
+305,Local workstation,Model inference
+308,On-device,Biosound acquisition
+308,On-device,Data acquisition
+308,On-device,Visualisation
+308,Server,Data storage
+308,Server,Signal quality assessment
+308,Server,Feature extraction
+308,Server,Model inference
+308,Server,Result generation
+308,Local workstation,Model training
+312,On-device,Biosound acquisition
+312,On-device,Data acquisition
+312,On-device,Visualisation
+312,Cloud,Feature extraction
+312,Cloud,Model inference
+312,Cloud,Result generation
+312,Local workstation,Data augmentation
+312,Local workstation,Model training
+312,Local workstation,Model inference
+312,Local workstation,Performance evaluation
+320,Edge,Model inference
+320,Local workstation,Feature extraction
+320,Local workstation,Model training
+320,Local workstation,Model inference
+320,Local workstation,Performance evaluation
+328,On-device,Biosound acquisition
+328,Edge,Signal preprocessing
+328,Edge,Feature extraction
+328,Edge,Model inference
+328,Edge,Result generation
+328,Edge,Visualisation
+336,On-device,Biosound acquisition
+336,On-device,Data storage
+336,Edge,Model inference
+336,Local workstation,Model training
+336,Local workstation,Model inference
+336,Local workstation,Decision fusion
+336,Local workstation,Performance evaluation
+359,Edge,Signal processing
+359,Edge,Feature extraction
+359,Edge,Alert generation
+359,Cloud,Data storage
+359,Local workstation,Feature extraction
+359,Local workstation,Model training
+359,Local workstation,Performance evaluation
+359,Local workstation,Visualisation
+363,On-device,Biosound acquisition
+363,Cloud,Data storage
+363,Cloud,Model inference
+363,Cloud,Alert generation
+363,Cloud,Model updating
+363,Local workstation,Feature selection
+363,Local workstation,Model training
+363,Local workstation,Model inference
+363,Local workstation,Performance evaluation
+365,On-device,Biosound acquisition
+365,Server,Signal preprocessing
+365,Server,Speech-to-text transcription
+365,Server,Feature extraction
+367,On-device,Biosound acquisition
+367,On-device,Data storage
+374,On-device,Biosound acquisition
+374,Server,Signal preprocessing
+374,Server,Speech-to-text transcription
+374,Server,Feature extraction
+380,Edge,Model inference
+381,On-device,Biosound acquisition
+381,On-device,Data acquisition
+381,Edge,Signal preprocessing
+381,Edge,Model inference
+381,Cloud,Model inference
+381,Cloud,Classification
+381,Local workstation,Model training
+382,On-device,Biosound acquisition
+382,On-device,Data acquisition
+382,Edge,Signal preprocessing
+382,Edge,Model inference
+394,On-device,Data acquisition
+394,On-device,Biosound acquisition
+394,On-device,Visualisation
+394,Edge,Signal processing
+394,Server,Data storage
+394,Server,Model inference
+394,Server,Result generation
+398,Federated nodes,Model training
+398,Federated nodes,Model updating
+398,Federated server,Model aggregation
+398,Federated server,Model synchronisation
+398,Local workstation,Data augmentation
+398,Local workstation,Model training
+400,On-device,Biosound acquisition
+400,Local workstation,Data storage
+400,Edge,Model inference
+402,Federated nodes,Signal preprocessing
+402,Federated nodes,Data augmentation
+402,Federated nodes,Model training
+402,Federated nodes,Model inference
+402,Federated nodes,Model aggregation
+402,Federated nodes,Model synchronisation
+402,Cloud,Model training
+402,Cloud,Performance evaluation
+402,Edge,Model inference
+403,On-device,Biosound acquisition
+403,Local workstation,Data storage
+403,Local workstation,Model training
+403,Local workstation,Model inference
+403,Local workstation,Performance evaluation
+416,On-device,Biosound acquisition
+416,On-device,Data acquisition
+416,Local workstation,Signal preprocessing
+416,Local workstation,Feature extraction
+416,Local workstation,Model training
+416,Local workstation,Model inference
+416,Edge,Model inference
+418,Local workstation,Model training
+418,Local workstation,Performance evaluation
+430,Edge,Model inference
+431,On-device,Biosound acquisition
+431,Federated nodes,Data storage
+431,Federated nodes,Model training
+431,Federated nodes,Model inference
+431,Federated nodes,Performance evaluation
+431,Federated server,Model aggregation
+431,Federated server,Model synchronisation
+444,On-device,Biosound acquisition
+444,On-device,Data acquisition
+444,Edge,Signal preprocessing
+444,Edge,Model inference
+444,Edge,Alert generation
+444,Cloud,Model inference
+444,Cloud,Explainability analysis
+444,Cloud,Model updating
+444,Local workstation,Model training
+445,On-device,Biosound acquisition
+445,Edge,Signal preprocessing
+445,Cloud,Data storage
+445,Cloud,Model inference
+445,Cloud,Decision fusion
+445,Local workstation,Model training
+445,Local workstation,Performance evaluation
+446,Local workstation,Model training
+446,Local workstation,Model inference
+446,Local workstation,Performance evaluation
+471,Local workstation,Model inference
+471,Edge,Model inference
+472,Cloud,Signal preprocessing
+472,Cloud,Feature extraction
+472,Cloud,Model training
+472,Cloud,Model inference
+472,Cloud,Performance evaluation
+472,Edge,Model inference
+472,On-device,Biosound acquisition

@@ -1,0 +1,23 @@
+﻿Statistic,Value
+Included studies,92.0
+Maximum possible score,14.0
+Minimum inclusion threshold,10.5
+Descriptive threshold,13.0
+Mean,13.57
+Standard deviation,0.54
+Median,13.5
+First quartile (Q1),13.5
+Third quartile (Q3),14.0
+Interquartile range (IQR),0.5
+Minimum observed score,11.5
+Maximum observed score,14.0
+Mean score (% of maximum),96.93
+Studies with maximum score,44.0
+Studies with maximum score (%),47.83
+Studies meeting inclusion threshold,92.0
+Studies meeting inclusion threshold (%),100.0
+Studies below inclusion threshold,0.0
+Studies scoring at least 13,83.0
+Studies scoring at least 13 (%),90.22
+Studies scoring below 13,9.0
+Studies scoring below 13 (%),9.78

@@ -1,0 +1,6 @@
+﻿Relationship,Matrix rows,Matrix columns,Matrix cells,Study-category co-reporting memberships,Exact matrix correspondence,Conditional denominators verified,Integrity status
+Validation strategy by deployment maturity,6,3,18,129,True,True,PASS
+Validation strategy by validation independence,6,2,12,129,True,True,PASS
+Validation independence by clinical domain,2,7,14,96,True,True,PASS
+Validation strategy by publication year,6,7,42,129,True,True,PASS
+ML metric by deployment maturity,14,3,42,338,True,True,PASS

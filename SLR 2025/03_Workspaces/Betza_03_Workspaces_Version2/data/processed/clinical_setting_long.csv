@@ -1,0 +1,142 @@
+Study ID,RAW cell,RAW setting,Clinical Setting standardized
+2,Home self-assessment; Remote screening.,Home self-assessment,Home self-assessment
+2,Home self-assessment; Remote screening.,Remote screening,Remote screening
+9,Home monitoring; Home self-assessment; Remote patient monitoring.,Home monitoring,Home monitoring
+9,Home monitoring; Home self-assessment; Remote patient monitoring.,Home self-assessment,Home self-assessment
+9,Home monitoring; Home self-assessment; Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+10,Preventive healthcare.,Preventive healthcare,Preventive healthcare
+11,Hospital-based screening; Point-of-care screening; Home screening.,Hospital-based screening,Hospital-based screening
+11,Hospital-based screening; Point-of-care screening; Home screening.,Point-of-care screening,Point-of-care screening
+11,Hospital-based screening; Point-of-care screening; Home screening.,Home screening,Home screening
+13,Not reported,Not reported,Not reported
+18,Home self-assessment.,Home self-assessment,Home self-assessment
+19,Specialist clinic; Remote Screening,Specialist clinic,Specialist clinic
+19,Specialist clinic; Remote Screening,Remote Screening,Remote screening
+21,Primary care; Specialist clinic; Home self-assessment,Primary care,Primary care
+21,Primary care; Specialist clinic; Home self-assessment,Specialist clinic,Specialist clinic
+21,Primary care; Specialist clinic; Home self-assessment,Home self-assessment,Home self-assessment
+23,Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+32,Home monitoring,Home monitoring,Home monitoring
+37,Home monitoring; Remote patient monitoring.,Home monitoring,Home monitoring
+37,Home monitoring; Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+51,Community screening; Remote screening,Community screening,Community screening
+51,Community screening; Remote screening,Remote screening,Remote screening
+52,Remote screening,Remote screening,Remote screening
+55,Home monitoring,Home monitoring,Home monitoring
+57,Remote patient monitoring,Remote patient monitoring,Remote patient monitoring
+59,Specialist clinic,Specialist clinic,Specialist clinic
+60,Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+77,Home self-assessment; Remote patient monitoring.,Home self-assessment,Home self-assessment
+77,Home self-assessment; Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+78,Remote patient monitoring; Hospital outpatient care.,Remote patient monitoring,Remote patient monitoring
+78,Remote patient monitoring; Hospital outpatient care.,Hospital outpatient care,Hospital outpatient care
+110,Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+111,Remote screening.,Remote screening,Remote screening
+121,Remote screening; Remote patient monitoring.,Remote screening,Remote screening
+121,Remote screening; Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+123,Home monitoring.,Home monitoring,Home monitoring
+131,Point-of-care screening; Remote screening.,Point-of-care screening,Point-of-care screening
+131,Point-of-care screening; Remote screening.,Remote screening,Remote screening
+138,Remote screening; Remote patient monitoring; Community screening.,Remote screening,Remote screening
+138,Remote screening; Remote patient monitoring; Community screening.,Remote patient monitoring,Remote patient monitoring
+138,Remote screening; Remote patient monitoring; Community screening.,Community screening,Community screening
+139,Clinical research environment.,Clinical research environment,Clinical research environment
+142,Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+151,Not reported,Not reported,Not reported
+154,Hospital inpatient care.,Hospital inpatient care,Hospital inpatient care
+157,Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+161,Clinical research environment; Hospital outpatient care; Home monitoring.,Clinical research environment,Clinical research environment
+161,Clinical research environment; Hospital outpatient care; Home monitoring.,Hospital outpatient care,Hospital outpatient care
+161,Clinical research environment; Hospital outpatient care; Home monitoring.,Home monitoring,Home monitoring
+162,Point-of-care screening; Remote patient monitoring.,Point-of-care screening,Point-of-care screening
+162,Point-of-care screening; Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+165,Hospital-based screening; Point-of-care screening,Hospital-based screening,Hospital-based screening
+165,Hospital-based screening; Point-of-care screening,Point-of-care screening,Point-of-care screening
+172,Remote patient monitoring,Remote patient monitoring,Remote patient monitoring
+176,Home monitoring,Home monitoring,Home monitoring
+177,Point-of-care screening;,Point-of-care screening,Point-of-care screening
+178,Remote patient monitoring.,Remote patient monitoring,Remote patient monitoring
+191,Community screening.,Community screening,Community screening
+192,Not reported,Not reported,Not reported
+194,Not reported,Not reported,Not reported
+197,Community screening.,Community screening,Community screening
+211,Not reported,Not reported,Not reported
+222,Home monitoring.,Home monitoring,Home monitoring
+228,Not reported,Not reported,Not reported
+230,Home monitoring; Remote patient monitoring; Hospital inpatient care,Home monitoring,Home monitoring
+230,Home monitoring; Remote patient monitoring; Hospital inpatient care,Remote patient monitoring,Remote patient monitoring
+230,Home monitoring; Remote patient monitoring; Hospital inpatient care,Hospital inpatient care,Hospital inpatient care
+232,Home monitoring; Hospital inpatient care.,Home monitoring,Home monitoring
+232,Home monitoring; Hospital inpatient care.,Hospital inpatient care,Hospital inpatient care
+234,Remote screening,Remote screening,Remote screening
+235,Remote patient monitoring,Remote patient monitoring,Remote patient monitoring
+240,Home monitoring; Home screening; Remote patient monitoring; Clinical research environment,Home monitoring,Home monitoring
+240,Home monitoring; Home screening; Remote patient monitoring; Clinical research environment,Home screening,Home screening
+240,Home monitoring; Home screening; Remote patient monitoring; Clinical research environment,Remote patient monitoring,Remote patient monitoring
+240,Home monitoring; Home screening; Remote patient monitoring; Clinical research environment,Clinical research environment,Clinical research environment
+249,Not reported,Not reported,Not reported
+252,Remote screening.,Remote screening,Remote screening
+257,Remote patient monitoring,Remote patient monitoring,Remote patient monitoring
+260,Remote patient monitoring,Remote patient monitoring,Remote patient monitoring
+264,Remote screening; Community screening; Point-of-care screening.,Remote screening,Remote screening
+264,Remote screening; Community screening; Point-of-care screening.,Community screening,Community screening
+264,Remote screening; Community screening; Point-of-care screening.,Point-of-care screening,Point-of-care screening
+266,Hospital inpatient care; Home monitoring; Remote patient monitoring,Hospital inpatient care,Hospital inpatient care
+266,Hospital inpatient care; Home monitoring; Remote patient monitoring,Home monitoring,Home monitoring
+266,Hospital inpatient care; Home monitoring; Remote patient monitoring,Remote patient monitoring,Remote patient monitoring
+270,Remote patient monitoring; Remote screening,Remote patient monitoring,Remote patient monitoring
+270,Remote patient monitoring; Remote screening,Remote screening,Remote screening
+271,Not reported,Not reported,Not reported
+278,Home monitoring.,Home monitoring,Home monitoring
+279,Home monitoring,Home monitoring,Home monitoring
+281,Consumer digital health.,Consumer digital health,Consumer digital health
+291,Remote screening.,Remote screening,Remote screening
+292,Home monitoring; Remote patient monitoring; Community screening,Home monitoring,Home monitoring
+292,Home monitoring; Remote patient monitoring; Community screening,Remote patient monitoring,Remote patient monitoring
+292,Home monitoring; Remote patient monitoring; Community screening,Community screening,Community screening
+295,Not reported,Not reported,Not reported
+304,Not reported,Not reported,Not reported
+305,Not reported,Not reported,Not reported
+308,Remote screening; Community screening,Remote screening,Remote screening
+308,Remote screening; Community screening,Community screening,Community screening
+312,Home screening; Remote screening; Community screening,Home screening,Home screening
+312,Home screening; Remote screening; Community screening,Remote screening,Remote screening
+312,Home screening; Remote screening; Community screening,Community screening,Community screening
+320,Not reported,Not reported,Not reported
+328,Home screening; Home monitoring; Clinical research environment,Home screening,Home screening
+328,Home screening; Home monitoring; Clinical research environment,Home monitoring,Home monitoring
+328,Home screening; Home monitoring; Clinical research environment,Clinical research environment,Clinical research environment
+336, Home monitoring; Clinical research environment,Home monitoring,Home monitoring
+336, Home monitoring; Clinical research environment,Clinical research environment,Clinical research environment
+359,Remote patient monitoring; Primary care,Remote patient monitoring,Remote patient monitoring
+359,Remote patient monitoring; Primary care,Primary care,Primary care
+363,Remote patient monitoring; Remote screening,Remote patient monitoring,Remote patient monitoring
+363,Remote patient monitoring; Remote screening,Remote screening,Remote screening
+365,Specialist clinic; Clinical research environment,Specialist clinic,Specialist clinic
+365,Specialist clinic; Clinical research environment,Clinical research environment,Clinical research environment
+367,Clinical research environment.,Clinical research environment,Clinical research environment
+374,Specialist clinic; Clinical research environment,Specialist clinic,Specialist clinic
+374,Specialist clinic; Clinical research environment,Clinical research environment,Clinical research environment
+380,Not reported,Not reported,Not reported
+381,Home monitoring; Remote screening.,Home monitoring,Home monitoring
+381,Home monitoring; Remote screening.,Remote screening,Remote screening
+382,Home monitoring; Remote screening.,Home monitoring,Home monitoring
+382,Home monitoring; Remote screening.,Remote screening,Remote screening
+394,Remote screening; Remote patient monitoring,Remote screening,Remote screening
+394,Remote screening; Remote patient monitoring,Remote patient monitoring,Remote patient monitoring
+398,Not reported,Not reported,Not reported
+400,Not reported,Not reported,Not reported
+402,Not reported,Not reported,Not reported
+403,Hospital inpatient care,Hospital inpatient care,Hospital inpatient care
+416,Hospital-based screening,Hospital-based screening,Hospital-based screening
+418,Not reported,Not reported,Not reported
+430,Consumer digital health.,Consumer digital health,Consumer digital health
+431,Specialist clinic,Specialist clinic,Specialist clinic
+444,Primary care; Remote patient monitoring,Primary care,Primary care
+444,Primary care; Remote patient monitoring,Remote patient monitoring,Remote patient monitoring
+445,Remote patient monitoring,Remote patient monitoring,Remote patient monitoring
+446,Assistive communication.,Assistive communication,Assistive communication
+471,Point-of-care screening.,Point-of-care screening,Point-of-care screening
+472,Home monitoring; Remote patient monitoring; Remote screening,Home monitoring,Home monitoring
+472,Home monitoring; Remote patient monitoring; Remote screening,Remote patient monitoring,Remote patient monitoring
+472,Home monitoring; Remote patient monitoring; Remote screening,Remote screening,Remote screening

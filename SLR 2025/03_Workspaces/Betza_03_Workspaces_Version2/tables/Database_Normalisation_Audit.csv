@@ -1,0 +1,137 @@
+﻿Study ID,Database,Database standardized,Normalisation rule
+271,APPLES,APPLES,Original name retained
+431,Ace Alzheimer Center Barcelona Memory Clinic Speech Cohort,Ace Alzheimer Center Barcelona Memory Clinic Speech Cohort,Original name retained
+176,Berlin emotional speech database,Berlin Emotional Speech Database (EMO-DB),Explicit nominal equivalence
+416,Berlin EMO-DB,Berlin Emotional Speech Database (EMO-DB),Explicit nominal equivalence
+365,BioBank Alzheimer Centre Limburg (BBACL),BioBank Alzheimer Centre Limburg (BBACL),Original name retained
+374,BioBank Alzheimer Centre Limburg (BBACL),BioBank Alzheimer Centre Limburg (BBACL),Original name retained
+266,BreathSet,BreathSet,Original name retained
+123,COUGHVID,COUGHVID,Original name retained
+305,COUGHVID,COUGHVID,Original name retained
+308,COUGHVID,COUGHVID,Original name retained
+394,COUGHVID,COUGHVID,Original name retained
+308,COVID-19 Cough Dataset,COVID-19 Cough Dataset,Original name retained
+191,COVID-19 Thermal Face & Cough Dataset,COVID-19 Thermal Face & Cough Dataset,Original name retained
+197,COVID-19 Thermal Face & Cough Dataset,COVID-19 Thermal Face & Cough Dataset,Original name retained
+281,CREMA-D,CREMA-D,Original name retained
+312,Cambridge COVID-19 Sounds Dataset,Cambridge COVID-19 Sounds Dataset,Original name retained
+157,Cerrahpasa Parkinson Voice Dataset,Cerrahpasa Parkinson Voice Dataset,Original name retained
+178,Chest Wall Lung Sound Database,Chest Wall Lung Sound Database,Original name retained
+194,Chinese Parkinson's Speech Dataset,Chinese Parkinson's Speech Dataset,Original name retained
+162,CoronaHack Respiratory Sound Dataset,CoronaHack Respiratory Sound Dataset,Original name retained
+234,CoronaHack Respiratory Sound Dataset,CoronaHack Respiratory Sound Dataset,Original name retained
+2,Coswara,Coswara,Original name retained
+57,Coswara,Coswara,Original name retained
+138,Coswara,Coswara,Original name retained
+264,Coswara,Coswara,Original name retained
+291,Coswara,Coswara,Original name retained
+308,Coswara,Coswara,Original name retained
+444,Coswara,Coswara,Original name retained
+359,Cough sound files from SoundSnap,Cough sound files from SoundSnap,Original name retained
+11,CoughDetect,CoughDetect,Original name retained
+194,Czech Parkinson's Speech Dataset,Czech Parkinson's Speech Dataset,Original name retained
+252,DAIC-WOZ,DAIC-WOZ,Original name retained
+418,DAIC-WOZ,DAIC-WOZ,Original name retained
+252,EATD-Corpus,EATD-Corpus,Original name retained
+418,EATD-Corpus,EATD-Corpus,Original name retained
+51,ESC-50,ESC-50,Original name retained
+222,ESC-50,ESC-50,Original name retained
+328,Firefly Sleep Dataset,Firefly Sleep Dataset,Original name retained
+271,HMC sleep staging dataset,HMC sleep staging dataset,Original name retained
+9,Homely Care dataset,Homely Care dataset,Original name retained
+172,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Original name retained
+178,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Original name retained
+211,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Original name retained
+266,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Original name retained
+320,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Original name retained
+380,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Original name retained
+398,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Original name retained
+402,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Original name retained
+194,Italian Parkinson's Voice and Speech Database,Italian Parkinson's Voice and Speech Database,Original name retained
+228,Italian Parkinson's Voice and Speech Database,Italian Parkinson's Voice and Speech Database,Original name retained
+398,JUT Respiratory Sound Dataset,JUT Respiratory Sound Dataset,Original name retained
+10,Kaggle Speech Emotion Recognition Dataset,Kaggle Speech Emotion Recognition Dataset,Original name retained
+446,KaraOne,KaraOne,Original name retained
+304,Kay Elemetrics Voice Disorders Database,Kay Elemetrics Voice Disorders Database,Original name retained
+177,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,Original name retained
+403,KAUH Respiratory Sound Dataset,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,Explicit nominal equivalence
+249,Korean Parkinson's Speech Dataset,Korean Parkinson's Speech Dataset,Original name retained
+194,MDVR-KCL,MDVR-KCL,Original name retained
+472,MDVR-KCL,MDVR-KCL,Original name retained
+77,MIT Open Voice Dataset,MIT Open Voice Dataset,Original name retained
+192,MPI-Leipzig Mind-Brain-Body Dataset (MPI-LMBB),MPI-Leipzig Mind-Brain-Body Dataset (MPI-LMBB),Original name retained
+18,Neural Impairment Test Suite (NITS),Neural Impairment Test Suite (NITS),Original name retained
+278,Nocturnal Sleep Sound Dataset,Nocturnal Sleep Sound Dataset,Original name retained
+157,Oxford Parkinson Voice Dataset,Oxford Parkinson Voice Dataset,Original name retained
+55,PC-GITA Parkinson's Speech Corpus,PC-GITA Parkinson's Speech Corpus,Original name retained
+194,PC-GITA Parkinson's Speech Corpus,PC-GITA Parkinson's Speech Corpus,Original name retained
+240,Private AcRIS trial dataset,Private AcRIS trial dataset,Original name retained
+367,Private ChAMP dataset,Private ChAMP dataset,Original name retained
+270,Private D-MOMO dataset,Private D-MOMO dataset,Original name retained
+60,Private Dalian Medical University Speech Dataset,Private Dalian Medical University Speech Dataset,Original name retained
+172,Private FESS recordings,Private FESS recordings,Original name retained
+142,Private MDD conversational speech dataset,Private MDD conversational speech dataset,Original name retained
+260,Private MoodMon clinical study dataset,Private MoodMon clinical study dataset,Original name retained
+139,Private NITS speech dataset,Private NITS speech dataset,Original name retained
+55,Private Spanish speech dataset,Private Spanish speech dataset,Original name retained
+381,Private Ubi-AD smartwatch dataset,Private Ubi-AD smartwatch dataset,Original name retained
+161,Private Xuanwu Hospital external validation dataset,Private Xuanwu Hospital external validation dataset,Original name retained
+416,Private bilingual speech emotion corpus,Private bilingual speech emotion corpus,Original name retained
+51,Private clinical cough dataset,Private clinical cough dataset,Original name retained
+78,Private clinical speech dataset,Private clinical speech dataset,Original name retained
+10,Private counselling-session speech dataset,Private counselling-session speech dataset,Original name retained
+232,Private day/night sleep sensor dataset,Private day/night sleep sensor dataset,Original name retained
+154,Private hospital cough dataset,Private hospital cough dataset [study 154],Study-specific generic database label
+308,Private hospital cough dataset,Private hospital cough dataset [study 308],Study-specific generic database label
+444,Private local wearable clinical dataset,Private local wearable clinical dataset,Original name retained
+19,Private mobile speech dataset,Private mobile speech dataset,Original name retained
+131,Private multicentre COVID-19 voice dataset,Private multicentre COVID-19 voice dataset,Original name retained
+161,Private multicentre clinical-trial smartphone dataset,Private multicentre clinical-trial smartphone dataset,Original name retained
+23,Private multimodal speech dataset,Private multimodal speech dataset,Original name retained
+400,Private respiratory activity dataset,Private respiratory activity dataset,Original name retained
+165,Private respiratory sound dataset,Private respiratory sound dataset,Original name retained
+162,Private smart-stethoscope volunteer recordings,Private smart-stethoscope volunteer recordings,Original name retained
+382,Private smartwatch breathing and guttural sound dataset,Private smartwatch breathing and guttural sound dataset,Original name retained
+32,Private snoring dataset,Private snoring dataset,Original name retained
+336,Private tracheal breathing sound dataset,Private tracheal breathing sound dataset,Original name retained
+308,Project Achoo Dataset,Project Achoo Dataset,Original name retained
+110,Public GitHub Parkinson's voice dataset,Public GitHub Parkinson's voice dataset,Original name retained
+123,Public multimodal cough dataset,Public multimodal cough dataset,Original name retained
+257,Public sound effects dataset,Public sound effects dataset,Original name retained
+445,Public voice dataset,Public voice dataset,Original name retained
+312,QU Cough Dataset,QU Cough Dataset,Original name retained
+281,RAVDESS,RAVDESS,Original name retained
+162,Respiratory Sound Database,Respiratory Sound Database,Original name retained
+295,Respiratory Sound Database,Respiratory Sound Database,Original name retained
+178,RespiratoryDatabase@TR,RespiratoryDatabase@TR,Original name retained
+281,SAVEE,SAVEE,Original name retained
+271,SHHS,SHHS,Original name retained
+121,Saarbruecken Voice Database (SVD),Saarbruecken Voice Database (SVD),Original name retained
+279,Snoring Dataset,Snoring Dataset,Original name retained
+281,TEES,TEES,Original name retained
+430,TORGO,TORGO,Original name retained
+13,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Original name retained
+52,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Original name retained
+59,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Original name retained
+60,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Original name retained
+110,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Original name retained
+111,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Original name retained
+151,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Original name retained
+249,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Original name retained
+37,UCI Parkinson's Telemonitoring Dataset,UCI Parkinson's Telemonitoring Dataset,Original name retained
+60,UCI Parkinson's Telemonitoring Dataset,UCI Parkinson's Telemonitoring Dataset,Original name retained
+230,Parkinson's telemonitoring dataset,UCI Parkinson's Telemonitoring Dataset,Explicit nominal equivalence
+292,UCI Parkinson's Telemonitoring Dataset,UCI Parkinson's Telemonitoring Dataset,Original name retained
+363,UCI Parkinson's voice dataset,UCI Parkinson's voice dataset,Original name retained
+21,UEX Database,UEX Database,Original name retained
+446,UNLP-CONICET,UNLP-CONICET,Original name retained
+249,University of Extremadura Speech Dataset,University of Extremadura Speech Dataset,Original name retained
+403,Velcro Crackle Dataset,Velcro Crackle Dataset,Original name retained
+2,Virufy,Virufy,Original name retained
+308,Virufy,Virufy,Original name retained
+291,Virufy Clinical-India-1 dataset,Virufy Clinical-India-1 dataset,Original name retained
+291,Virufy Open Cough dataset,Virufy Open Cough dataset,Original name retained
+228,Vowel Pronunciation Dataset,Vowel Pronunciation Dataset,Original name retained
+471,Vowels of Speakers with Parkinson's Disease and Parkinsonism Dataset,Vowels of Speakers with Parkinson's Disease and Parkinsonism Dataset,Original name retained
+21,mPower,mPower,Original name retained
+235,mPower Voice dataset,mPower Voice dataset,Original name retained

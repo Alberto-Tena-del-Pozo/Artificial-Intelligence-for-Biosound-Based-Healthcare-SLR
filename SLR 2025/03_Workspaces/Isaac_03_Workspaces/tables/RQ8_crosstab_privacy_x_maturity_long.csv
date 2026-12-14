@@ -1,0 +1,146 @@
+﻿Study ID,Privacy mechanism,Deployment maturity standardized
+2,Not reported,Concept validation
+9,Access control and authentication,Pilot deployment
+9,Secure storage,Pilot deployment
+10,Not reported,Concept validation
+11,Data minimisation and retention,Pilot deployment
+11,De-identification,Pilot deployment
+11,Encryption and secure communication,Pilot deployment
+13,Not reported,Concept validation
+18,Not reported,Functional prototype
+19,Not reported,Functional prototype
+21,Access control and authentication,Functional prototype
+23,Not reported,Pilot deployment
+32,De-identification,Pilot deployment
+32,Local signal processing and inference,Pilot deployment
+37,Not reported,Concept validation
+51,Not reported,Functional prototype
+52,Local signal processing and inference,Concept validation
+55,Not reported,Concept validation
+57,Not reported,Concept validation
+59,Local signal processing and inference,Functional prototype
+60,Not reported,Pilot deployment
+77,Not reported,Concept validation
+78,Not reported,Functional prototype
+110,Not reported,Concept validation
+111,Not reported,Functional prototype
+121,Not reported,Concept validation
+123,Data minimisation and retention,Functional prototype
+123,Local signal processing and inference,Functional prototype
+131,Not reported,Concept validation
+138,Not reported,Concept validation
+139,Not reported,Pilot deployment
+142,Access control and authentication,Pilot deployment
+142,De-identification,Pilot deployment
+151,Local signal processing and inference,Functional prototype
+154,Data minimisation and retention,Pilot deployment
+154,Local signal processing and inference,Pilot deployment
+157,Not reported,Concept validation
+161,Not reported,Pilot deployment
+162,Not reported,Functional prototype
+165,Local signal processing and inference,Pilot deployment
+172,Not reported,Functional prototype
+176,Not reported,Concept validation
+177,Not reported,Concept validation
+178,Federated privacy mechanisms,Concept validation
+178,Local model training,Concept validation
+178,Raw-data avoidance,Concept validation
+191,Federated privacy mechanisms,Functional prototype
+191,Local model training,Functional prototype
+191,Local signal processing and inference,Functional prototype
+191,Raw-data avoidance,Functional prototype
+192,Federated privacy mechanisms,Concept validation
+192,Local model training,Concept validation
+192,Raw-data avoidance,Concept validation
+194,Federated privacy mechanisms,Concept validation
+194,Local model training,Concept validation
+194,Raw-data avoidance,Concept validation
+197,Local signal processing and inference,Functional prototype
+211,Local signal processing and inference,Functional prototype
+222,Local signal processing and inference,Functional prototype
+222,Raw-data avoidance,Functional prototype
+228,Federated privacy mechanisms,Concept validation
+228,Local model training,Concept validation
+228,Raw-data avoidance,Concept validation
+230,Not reported,Concept validation
+232,Local signal processing and inference,Functional prototype
+234,Not reported,Concept validation
+235,Access control and authentication,Concept validation
+240,Data minimisation and retention,Pilot deployment
+249,Not reported,Concept validation
+252,Not reported,Functional prototype
+257,Access control and authentication,Functional prototype
+260,Data minimisation and retention,Pilot deployment
+264,Not reported,Concept validation
+266,Data minimisation and retention,Pilot deployment
+266,Local signal processing and inference,Pilot deployment
+270,Not reported,Pilot deployment
+271,Federated privacy mechanisms,Concept validation
+271,Local model training,Concept validation
+271,Raw-data avoidance,Concept validation
+278,Not reported,Concept validation
+279,Not reported,Concept validation
+281,Local signal processing and inference,Functional prototype
+291,Not reported,Concept validation
+292,Access control and authentication,Pilot deployment
+292,Data minimisation and retention,Pilot deployment
+292,De-identification,Pilot deployment
+292,Secure storage,Pilot deployment
+295,Federated privacy mechanisms,Concept validation
+295,Local signal processing and inference,Concept validation
+295,Raw-data avoidance,Concept validation
+304,De-identification,Concept validation
+304,Federated privacy mechanisms,Concept validation
+304,Local signal processing and inference,Concept validation
+304,Raw-data avoidance,Concept validation
+305,Blockchain-based security,Concept validation
+305,Data minimisation and retention,Concept validation
+305,De-identification,Concept validation
+305,Encryption and secure communication,Concept validation
+305,Federated privacy mechanisms,Concept validation
+305,Raw-data avoidance,Concept validation
+308,Data minimisation and retention,Pilot deployment
+312,De-identification,Pilot deployment
+320,Not reported,Functional prototype
+328,Local signal processing and inference,Functional prototype
+328,Raw-data avoidance,Functional prototype
+336,Not reported,Concept validation
+359,Access control and authentication,Functional prototype
+359,Data minimisation and retention,Functional prototype
+359,De-identification,Functional prototype
+359,Encryption and secure communication,Functional prototype
+359,Local signal processing and inference,Functional prototype
+359,Secure storage,Functional prototype
+363,Not reported,Functional prototype
+365,Not reported,Pilot deployment
+367,Not reported,Pilot deployment
+374,Not reported,Pilot deployment
+380,Not reported,Concept validation
+381,Content filtering,Pilot deployment
+381,De-identification,Pilot deployment
+381,Local signal processing and inference,Pilot deployment
+382,Content filtering,Functional prototype
+382,Local signal processing and inference,Functional prototype
+382,Raw-data avoidance,Functional prototype
+394,Not reported,Functional prototype
+398,Federated privacy mechanisms,Concept validation
+398,Local signal processing and inference,Concept validation
+398,Raw-data avoidance,Concept validation
+400,Not reported,Functional prototype
+402,Federated privacy mechanisms,Concept validation
+402,Local signal processing and inference,Concept validation
+402,Raw-data avoidance,Concept validation
+403,Not reported,Functional prototype
+416,Not reported,Functional prototype
+418,Not reported,Concept validation
+430,Not reported,Concept validation
+431,Local signal processing and inference,Concept validation
+431,Raw-data avoidance,Concept validation
+444,Local signal processing and inference,Concept validation
+444,Raw-data avoidance,Concept validation
+445,De-identification,Concept validation
+445,Local signal processing and inference,Concept validation
+445,Secure storage,Concept validation
+446,Not reported,Concept validation
+471,Not reported,Concept validation
+472,Not reported,Concept validation

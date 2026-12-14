@@ -1,0 +1,16 @@
+﻿Deployment maturity,Architectural deployment strategy,Expected studies,Recorded studies,Unique study identifiers,Unique reference labels,Real-time frequency total,Study IDs,Category unions verified,Supporting references verified,Cross-tabulation frequency verified,Integrity status
+Concept validation,Cloud,9,9,9,9,9,"2, 37, 57, 110, 157, 234, 264, 278, 279",True,True,True,PASS
+Concept validation,Edge,14,14,14,14,14,"55, 77, 138, 176, 177, 235, 249, 291, 336, 380, 418, 430, 471, 472",True,True,True,PASS
+Concept validation,Edge–Cloud,5,5,5,5,5,"52, 121, 230, 444, 445",True,True,True,PASS
+Concept validation,Edge–Fog–Cloud,1,1,1,1,1,10,True,True,True,PASS
+Concept validation,Federated Edge,11,11,11,11,11,"178, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431",True,True,True,PASS
+Concept validation,Local,3,3,3,3,3,"13, 131, 446",True,True,True,PASS
+Functional prototype,Cloud,8,8,8,8,8,"19, 21, 51, 78, 162, 172, 252, 363",True,True,True,PASS
+Functional prototype,Edge,13,13,13,13,13,"18, 59, 123, 151, 197, 211, 222, 281, 320, 328, 382, 400, 416",True,True,True,PASS
+Functional prototype,Edge–Cloud,4,4,4,4,4,"111, 257, 359, 394",True,True,True,PASS
+Functional prototype,Federated Edge,1,1,1,1,1,191,True,True,True,PASS
+Functional prototype,Local,2,2,2,2,2,"232, 403",True,True,True,PASS
+Pilot deployment,Cloud,14,14,14,14,14,"9, 11, 23, 60, 142, 161, 240, 260, 270, 292, 308, 312, 365, 374",True,True,True,PASS
+Pilot deployment,Edge,3,3,3,3,3,"32, 139, 165",True,True,True,PASS
+Pilot deployment,Edge–Cloud,3,3,3,3,3,"154, 266, 381",True,True,True,PASS
+Pilot deployment,Local,1,1,1,1,1,367,True,True,True,PASS

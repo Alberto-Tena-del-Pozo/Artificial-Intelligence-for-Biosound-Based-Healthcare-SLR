@@ -1,0 +1,158 @@
+﻿Study ID,Privacy mechanism
+2,Not reported
+9,Secure storage
+9,Authentication
+10,Not reported
+11,De-identification
+11,Secure communication (TLS/SSL)
+11,Data minimisation
+13,Not reported
+18,Not reported
+19,Not reported
+21,Authentication
+21,Access control
+23,Not reported
+32,Local processing
+32,De-identification
+37,Not reported
+51,Not reported
+52,Local processing
+55,Not reported
+57,Not reported
+59,Local processing
+60,Not reported
+77,Not reported
+78,Not reported
+110,Not reported
+111,Not reported
+121,Not reported
+123,Local processing
+123,Data minimisation
+131,Not reported
+138,Not reported
+139,Not reported
+142,Access control
+142,Authentication
+142,De-identification
+151,Local processing
+154,Local processing
+154,Data minimisation
+157,Not reported
+161,Not reported
+162,Not reported
+165,Local processing
+172,Not reported
+176,Not reported
+177,Not reported
+178,Local model training
+178,Federated aggregation
+178,Model parameter exchange
+178,Raw-data avoidance (Zero raw-data sharing)
+191,Local model training
+191,Federated aggregation
+191,Model parameter exchange
+191,Raw-data avoidance (Zero raw-data sharing)
+191,Local processing
+192,Local model training
+192,Federated privacy mechanisms
+192,Raw-data avoidance
+194,Local model training
+194,Model parameter exchange
+194,Raw-data avoidance (Zero raw-data sharing)
+197,Local processing
+211,Local processing
+222,Local processing
+222,Local inference
+222,Raw-data avoidance (Zero raw-data sharing)
+228,Local model training
+228,Federated aggregation
+228,Model parameter exchange
+228,Raw-data avoidance (Zero raw-data sharing)
+230,Not reported
+232,Local processing
+234,Not reported
+235,Authentication
+240,Data minimisation and retention
+249,Not reported
+252,Not reported
+257,Authentication
+257,Access control
+260,Data minimisation and retention
+264,Not reported
+266,Local processing
+266,Data minimisation and retention
+270,Not reported
+271,Local model training
+271,Federated aggregation
+271,Model parameter exchange
+271,Raw-data avoidance (Zero raw-data sharing)
+278,Not reported
+279,Not reported
+281,Local processing
+291,Not reported
+292,Authentication
+292,Access control
+292,De-identification
+292,Local data deletion
+292,Secure storage
+295,Local processing
+295,Raw-data avoidance (Zero raw-data sharing)
+295,Model parameter exchange
+304,Local processing
+304,Model parameter exchange
+304,Raw-data avoidance (Zero raw-data sharing)
+304,De-identification
+305,Model parameter exchange
+305,Raw-data avoidance (Zero raw-data sharing)
+305,Encryption
+305,Blockchain-based security
+305,Data retention management
+305,De-identification
+308,Data minimisation
+312,De-identification
+320,Not reported
+328,Local processing
+328,Raw-data avoidance (Zero raw-data sharing)
+336,Not reported
+359,Authentication
+359,Access control
+359,Encryption
+359,Secure storage
+359,De-identification
+359,Local processing
+359,Data retention management
+363,Not reported
+365,Not reported
+367,Not reported
+374,Not reported
+380,Not reported
+381,Content filtering
+381,De-identification
+381,Local processing
+382,Content filtering
+382,Raw-data avoidance (Zero raw-data sharing)
+382,Local processing
+394,Not reported
+398,Local processing
+398,Federated aggregation
+398,Model parameter exchange
+398,Raw-data avoidance (Zero raw-data sharing)
+400,Not reported
+402,Local processing
+402,Federated aggregation
+402,Model parameter exchange
+402,Raw-data avoidance (Zero raw-data sharing)
+403,Not reported
+416,Not reported
+418,Not reported
+430,Not reported
+431,Local processing
+431,Raw-data avoidance (Zero raw-data sharing)
+444,Local processing
+444,Raw-data avoidance (Zero raw-data sharing)
+445,Local processing
+445,Secure storage
+445,De-identification
+446,Not reported
+471,Not reported
+472,Not reported

@@ -1,0 +1,4 @@
+﻿Analytical relationship,Association type,Representation,Denominator,Unique studies represented,Row categories,Column categories,Total matrix cells,Non-zero matrix cells,Zero matrix cells,Sum of frequencies,Sum of corpus percentages,Conditional denominator,Independent marginal frequencies verified,Individual cell frequencies verified,Conditional percentages verified,Integrity status
+Deployment maturity x architectural deployment strategy,Study-level co-reporting,Single-label x single-label,92,92,3,6,18,15,3,92,100.0,Deployment maturity stage,True,True,True,PASS
+Deployment maturity x real-time capability,Study-level co-reporting,Single-label x single-label,92,92,3,4,12,10,2,92,99.99999999999997,Deployment maturity stage,True,True,True,PASS
+Publication year x deployment maturity,Study-level co-reporting,Single-label x single-label,92,92,7,3,21,20,1,92,100.0,Publication year,True,True,True,PASS

@@ -1,0 +1,265 @@
+﻿Relationship,Privacy mechanism,Computational dimension,Computational category,n,Privacy category studies,Computational category studies,Percentage within privacy category,Percentage within computational category,Percentage of corpus,Corpus denominator,Study IDs
+privacy_deployment,Local signal processing and inference,Deployment strategy,Cloud,0,25,31,0.0,0.0,0.0,92,
+privacy_deployment,Local signal processing and inference,Deployment strategy,Edge,11,25,30,44.0,36.666666666666664,11.956521739130435,92,"32, 59, 123, 151, 165, 197, 211, 222, 281, 328, 382"
+privacy_deployment,Local signal processing and inference,Deployment strategy,Edge–Cloud,7,25,12,28.000000000000004,58.333333333333336,7.608695652173914,92,"52, 154, 266, 359, 381, 444, 445"
+privacy_deployment,Local signal processing and inference,Deployment strategy,Federated Edge,6,25,12,24.0,50.0,6.521739130434782,92,"191, 295, 304, 398, 402, 431"
+privacy_deployment,Local signal processing and inference,Deployment strategy,Local,1,25,6,4.0,16.666666666666664,1.0869565217391304,92,232
+privacy_deployment,Local signal processing and inference,Deployment strategy,Edge–Fog–Cloud,0,25,1,0.0,0.0,0.0,92,
+privacy_deployment,Raw-data avoidance,Deployment strategy,Cloud,0,16,31,0.0,0.0,0.0,92,
+privacy_deployment,Raw-data avoidance,Deployment strategy,Edge,3,16,30,18.75,10.0,3.260869565217391,92,"222, 328, 382"
+privacy_deployment,Raw-data avoidance,Deployment strategy,Edge–Cloud,1,16,12,6.25,8.333333333333332,1.0869565217391304,92,444
+privacy_deployment,Raw-data avoidance,Deployment strategy,Federated Edge,12,16,12,75.0,100.0,13.043478260869565,92,"178, 191, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431"
+privacy_deployment,Raw-data avoidance,Deployment strategy,Local,0,16,6,0.0,0.0,0.0,92,
+privacy_deployment,Raw-data avoidance,Deployment strategy,Edge–Fog–Cloud,0,16,1,0.0,0.0,0.0,92,
+privacy_deployment,Federated privacy mechanisms,Deployment strategy,Cloud,0,11,31,0.0,0.0,0.0,92,
+privacy_deployment,Federated privacy mechanisms,Deployment strategy,Edge,0,11,30,0.0,0.0,0.0,92,
+privacy_deployment,Federated privacy mechanisms,Deployment strategy,Edge–Cloud,0,11,12,0.0,0.0,0.0,92,
+privacy_deployment,Federated privacy mechanisms,Deployment strategy,Federated Edge,11,11,12,100.0,91.66666666666666,11.956521739130435,92,"178, 191, 192, 194, 228, 271, 295, 304, 305, 398, 402"
+privacy_deployment,Federated privacy mechanisms,Deployment strategy,Local,0,11,6,0.0,0.0,0.0,92,
+privacy_deployment,Federated privacy mechanisms,Deployment strategy,Edge–Fog–Cloud,0,11,1,0.0,0.0,0.0,92,
+privacy_deployment,Data minimisation and retention,Deployment strategy,Cloud,5,10,31,50.0,16.129032258064516,5.434782608695652,92,"11, 240, 260, 292, 308"
+privacy_deployment,Data minimisation and retention,Deployment strategy,Edge,1,10,30,10.0,3.3333333333333335,1.0869565217391304,92,123
+privacy_deployment,Data minimisation and retention,Deployment strategy,Edge–Cloud,3,10,12,30.0,25.0,3.260869565217391,92,"154, 266, 359"
+privacy_deployment,Data minimisation and retention,Deployment strategy,Federated Edge,1,10,12,10.0,8.333333333333332,1.0869565217391304,92,305
+privacy_deployment,Data minimisation and retention,Deployment strategy,Local,0,10,6,0.0,0.0,0.0,92,
+privacy_deployment,Data minimisation and retention,Deployment strategy,Edge–Fog–Cloud,0,10,1,0.0,0.0,0.0,92,
+privacy_deployment,De-identification,Deployment strategy,Cloud,4,10,31,40.0,12.903225806451612,4.3478260869565215,92,"11, 142, 292, 312"
+privacy_deployment,De-identification,Deployment strategy,Edge,1,10,30,10.0,3.3333333333333335,1.0869565217391304,92,32
+privacy_deployment,De-identification,Deployment strategy,Edge–Cloud,3,10,12,30.0,25.0,3.260869565217391,92,"359, 381, 445"
+privacy_deployment,De-identification,Deployment strategy,Federated Edge,2,10,12,20.0,16.666666666666664,2.1739130434782608,92,"304, 305"
+privacy_deployment,De-identification,Deployment strategy,Local,0,10,6,0.0,0.0,0.0,92,
+privacy_deployment,De-identification,Deployment strategy,Edge–Fog–Cloud,0,10,1,0.0,0.0,0.0,92,
+privacy_deployment,Access control and authentication,Deployment strategy,Cloud,4,7,31,57.14285714285714,12.903225806451612,4.3478260869565215,92,"9, 21, 142, 292"
+privacy_deployment,Access control and authentication,Deployment strategy,Edge,1,7,30,14.285714285714285,3.3333333333333335,1.0869565217391304,92,235
+privacy_deployment,Access control and authentication,Deployment strategy,Edge–Cloud,2,7,12,28.57142857142857,16.666666666666664,2.1739130434782608,92,"257, 359"
+privacy_deployment,Access control and authentication,Deployment strategy,Federated Edge,0,7,12,0.0,0.0,0.0,92,
+privacy_deployment,Access control and authentication,Deployment strategy,Local,0,7,6,0.0,0.0,0.0,92,
+privacy_deployment,Access control and authentication,Deployment strategy,Edge–Fog–Cloud,0,7,1,0.0,0.0,0.0,92,
+privacy_deployment,Local model training,Deployment strategy,Cloud,0,6,31,0.0,0.0,0.0,92,
+privacy_deployment,Local model training,Deployment strategy,Edge,0,6,30,0.0,0.0,0.0,92,
+privacy_deployment,Local model training,Deployment strategy,Edge–Cloud,0,6,12,0.0,0.0,0.0,92,
+privacy_deployment,Local model training,Deployment strategy,Federated Edge,6,6,12,100.0,50.0,6.521739130434782,92,"178, 191, 192, 194, 228, 271"
+privacy_deployment,Local model training,Deployment strategy,Local,0,6,6,0.0,0.0,0.0,92,
+privacy_deployment,Local model training,Deployment strategy,Edge–Fog–Cloud,0,6,1,0.0,0.0,0.0,92,
+privacy_deployment,Secure storage,Deployment strategy,Cloud,2,4,31,50.0,6.451612903225806,2.1739130434782608,92,"9, 292"
+privacy_deployment,Secure storage,Deployment strategy,Edge,0,4,30,0.0,0.0,0.0,92,
+privacy_deployment,Secure storage,Deployment strategy,Edge–Cloud,2,4,12,50.0,16.666666666666664,2.1739130434782608,92,"359, 445"
+privacy_deployment,Secure storage,Deployment strategy,Federated Edge,0,4,12,0.0,0.0,0.0,92,
+privacy_deployment,Secure storage,Deployment strategy,Local,0,4,6,0.0,0.0,0.0,92,
+privacy_deployment,Secure storage,Deployment strategy,Edge–Fog–Cloud,0,4,1,0.0,0.0,0.0,92,
+privacy_deployment,Encryption and secure communication,Deployment strategy,Cloud,1,3,31,33.33333333333333,3.225806451612903,1.0869565217391304,92,11
+privacy_deployment,Encryption and secure communication,Deployment strategy,Edge,0,3,30,0.0,0.0,0.0,92,
+privacy_deployment,Encryption and secure communication,Deployment strategy,Edge–Cloud,1,3,12,33.33333333333333,8.333333333333332,1.0869565217391304,92,359
+privacy_deployment,Encryption and secure communication,Deployment strategy,Federated Edge,1,3,12,33.33333333333333,8.333333333333332,1.0869565217391304,92,305
+privacy_deployment,Encryption and secure communication,Deployment strategy,Local,0,3,6,0.0,0.0,0.0,92,
+privacy_deployment,Encryption and secure communication,Deployment strategy,Edge–Fog–Cloud,0,3,1,0.0,0.0,0.0,92,
+privacy_deployment,Content filtering,Deployment strategy,Cloud,0,2,31,0.0,0.0,0.0,92,
+privacy_deployment,Content filtering,Deployment strategy,Edge,1,2,30,50.0,3.3333333333333335,1.0869565217391304,92,382
+privacy_deployment,Content filtering,Deployment strategy,Edge–Cloud,1,2,12,50.0,8.333333333333332,1.0869565217391304,92,381
+privacy_deployment,Content filtering,Deployment strategy,Federated Edge,0,2,12,0.0,0.0,0.0,92,
+privacy_deployment,Content filtering,Deployment strategy,Local,0,2,6,0.0,0.0,0.0,92,
+privacy_deployment,Content filtering,Deployment strategy,Edge–Fog–Cloud,0,2,1,0.0,0.0,0.0,92,
+privacy_deployment,Blockchain-based security,Deployment strategy,Cloud,0,1,31,0.0,0.0,0.0,92,
+privacy_deployment,Blockchain-based security,Deployment strategy,Edge,0,1,30,0.0,0.0,0.0,92,
+privacy_deployment,Blockchain-based security,Deployment strategy,Edge–Cloud,0,1,12,0.0,0.0,0.0,92,
+privacy_deployment,Blockchain-based security,Deployment strategy,Federated Edge,1,1,12,100.0,8.333333333333332,1.0869565217391304,92,305
+privacy_deployment,Blockchain-based security,Deployment strategy,Local,0,1,6,0.0,0.0,0.0,92,
+privacy_deployment,Blockchain-based security,Deployment strategy,Edge–Fog–Cloud,0,1,1,0.0,0.0,0.0,92,
+privacy_deployment,Not reported,Deployment strategy,Cloud,22,50,31,44.0,70.96774193548387,23.91304347826087,92,"2, 19, 23, 37, 51, 57, 60, 78, 110, 157, 161, 162, 172, 234, 252, 264, 270, 278, 279, 363, 365, 374"
+privacy_deployment,Not reported,Deployment strategy,Edge,18,50,30,36.0,60.0,19.565217391304348,92,"18, 55, 77, 138, 139, 176, 177, 249, 291, 320, 336, 380, 400, 416, 418, 430, 471, 472"
+privacy_deployment,Not reported,Deployment strategy,Edge–Cloud,4,50,12,8.0,33.33333333333333,4.3478260869565215,92,"111, 121, 230, 394"
+privacy_deployment,Not reported,Deployment strategy,Federated Edge,0,50,12,0.0,0.0,0.0,92,
+privacy_deployment,Not reported,Deployment strategy,Local,5,50,6,10.0,83.33333333333334,5.434782608695652,92,"13, 131, 367, 403, 446"
+privacy_deployment,Not reported,Deployment strategy,Edge–Fog–Cloud,1,50,1,2.0,100.0,1.0869565217391304,92,10
+privacy_infrastructure,Local signal processing and inference,Infrastructure type,Mobile device,9,25,54,36.0,16.666666666666664,9.782608695652174,92,"154, 165, 191, 232, 266, 328, 359, 431, 445"
+privacy_infrastructure,Local signal processing and inference,Infrastructure type,Local workstation,11,25,39,44.0,28.205128205128204,11.956521739130435,92,"59, 191, 211, 232, 281, 295, 359, 381, 398, 444, 445"
+privacy_infrastructure,Local signal processing and inference,Infrastructure type,Cloud server,8,25,38,32.0,21.052631578947366,8.695652173913043,92,"52, 191, 266, 304, 359, 381, 402, 445"
+privacy_infrastructure,Local signal processing and inference,Infrastructure type,Edge device,14,25,24,56.00000000000001,58.333333333333336,15.217391304347828,92,"52, 59, 123, 151, 165, 197, 211, 222, 232, 266, 281, 402, 444, 445"
+privacy_infrastructure,Local signal processing and inference,Infrastructure type,Wearable device,7,25,17,28.000000000000004,41.17647058823529,7.608695652173914,92,"32, 123, 266, 281, 381, 382, 444"
+privacy_infrastructure,Local signal processing and inference,Infrastructure type,Server,2,25,13,8.0,15.384615384615385,2.1739130434782608,92,"154, 266"
+privacy_infrastructure,Local signal processing and inference,Infrastructure type,Audio device,5,25,11,20.0,45.45454545454545,5.434782608695652,92,"52, 165, 197, 222, 232"
+privacy_infrastructure,Local signal processing and inference,Infrastructure type,Smart sensor,1,25,9,4.0,11.11111111111111,1.0869565217391304,92,165
+privacy_infrastructure,Local signal processing and inference,Infrastructure type,Not reported,0,25,2,0.0,0.0,0.0,92,
+privacy_infrastructure,Raw-data avoidance,Infrastructure type,Mobile device,4,16,54,25.0,7.4074074074074066,4.3478260869565215,92,"178, 191, 328, 431"
+privacy_infrastructure,Raw-data avoidance,Infrastructure type,Local workstation,6,16,39,37.5,15.384615384615385,6.521739130434782,92,"191, 194, 295, 305, 398, 444"
+privacy_infrastructure,Raw-data avoidance,Infrastructure type,Cloud server,3,16,38,18.75,7.894736842105263,3.260869565217391,92,"191, 304, 402"
+privacy_infrastructure,Raw-data avoidance,Infrastructure type,Edge device,5,16,24,31.25,20.833333333333336,5.434782608695652,92,"178, 192, 222, 402, 444"
+privacy_infrastructure,Raw-data avoidance,Infrastructure type,Wearable device,3,16,17,18.75,17.647058823529413,3.260869565217391,92,"178, 382, 444"
+privacy_infrastructure,Raw-data avoidance,Infrastructure type,Server,2,16,13,12.5,15.384615384615385,2.1739130434782608,92,"178, 192"
+privacy_infrastructure,Raw-data avoidance,Infrastructure type,Audio device,1,16,11,6.25,9.090909090909092,1.0869565217391304,92,222
+privacy_infrastructure,Raw-data avoidance,Infrastructure type,Smart sensor,0,16,9,0.0,0.0,0.0,92,
+privacy_infrastructure,Raw-data avoidance,Infrastructure type,Not reported,2,16,2,12.5,100.0,2.1739130434782608,92,"228, 271"
+privacy_infrastructure,Federated privacy mechanisms,Infrastructure type,Mobile device,2,11,54,18.181818181818183,3.7037037037037033,2.1739130434782608,92,"178, 191"
+privacy_infrastructure,Federated privacy mechanisms,Infrastructure type,Local workstation,5,11,39,45.45454545454545,12.82051282051282,5.434782608695652,92,"191, 194, 295, 305, 398"
+privacy_infrastructure,Federated privacy mechanisms,Infrastructure type,Cloud server,3,11,38,27.27272727272727,7.894736842105263,3.260869565217391,92,"191, 304, 402"
+privacy_infrastructure,Federated privacy mechanisms,Infrastructure type,Edge device,3,11,24,27.27272727272727,12.5,3.260869565217391,92,"178, 192, 402"
+privacy_infrastructure,Federated privacy mechanisms,Infrastructure type,Wearable device,1,11,17,9.090909090909092,5.88235294117647,1.0869565217391304,92,178
+privacy_infrastructure,Federated privacy mechanisms,Infrastructure type,Server,2,11,13,18.181818181818183,15.384615384615385,2.1739130434782608,92,"178, 192"
+privacy_infrastructure,Federated privacy mechanisms,Infrastructure type,Audio device,0,11,11,0.0,0.0,0.0,92,
+privacy_infrastructure,Federated privacy mechanisms,Infrastructure type,Smart sensor,0,11,9,0.0,0.0,0.0,92,
+privacy_infrastructure,Federated privacy mechanisms,Infrastructure type,Not reported,2,11,2,18.181818181818183,100.0,2.1739130434782608,92,"228, 271"
+privacy_infrastructure,Data minimisation and retention,Infrastructure type,Mobile device,8,10,54,80.0,14.814814814814813,8.695652173913043,92,"11, 154, 240, 260, 266, 292, 308, 359"
+privacy_infrastructure,Data minimisation and retention,Infrastructure type,Local workstation,6,10,39,60.0,15.384615384615385,6.521739130434782,92,"11, 260, 292, 305, 308, 359"
+privacy_infrastructure,Data minimisation and retention,Infrastructure type,Cloud server,6,10,38,60.0,15.789473684210526,6.521739130434782,92,"11, 240, 260, 266, 292, 359"
+privacy_infrastructure,Data minimisation and retention,Infrastructure type,Edge device,2,10,24,20.0,8.333333333333332,2.1739130434782608,92,"123, 266"
+privacy_infrastructure,Data minimisation and retention,Infrastructure type,Wearable device,3,10,17,30.0,17.647058823529413,3.260869565217391,92,"123, 260, 266"
+privacy_infrastructure,Data minimisation and retention,Infrastructure type,Server,4,10,13,40.0,30.76923076923077,4.3478260869565215,92,"154, 260, 266, 308"
+privacy_infrastructure,Data minimisation and retention,Infrastructure type,Audio device,0,10,11,0.0,0.0,0.0,92,
+privacy_infrastructure,Data minimisation and retention,Infrastructure type,Smart sensor,0,10,9,0.0,0.0,0.0,92,
+privacy_infrastructure,Data minimisation and retention,Infrastructure type,Not reported,0,10,2,0.0,0.0,0.0,92,
+privacy_infrastructure,De-identification,Infrastructure type,Mobile device,6,10,54,60.0,11.11111111111111,6.521739130434782,92,"11, 142, 292, 312, 359, 445"
+privacy_infrastructure,De-identification,Infrastructure type,Local workstation,7,10,39,70.0,17.94871794871795,7.608695652173914,92,"11, 292, 305, 312, 359, 381, 445"
+privacy_infrastructure,De-identification,Infrastructure type,Cloud server,8,10,38,80.0,21.052631578947366,8.695652173913043,92,"11, 142, 292, 304, 312, 359, 381, 445"
+privacy_infrastructure,De-identification,Infrastructure type,Edge device,1,10,24,10.0,4.166666666666666,1.0869565217391304,92,445
+privacy_infrastructure,De-identification,Infrastructure type,Wearable device,2,10,17,20.0,11.76470588235294,2.1739130434782608,92,"32, 381"
+privacy_infrastructure,De-identification,Infrastructure type,Server,0,10,13,0.0,0.0,0.0,92,
+privacy_infrastructure,De-identification,Infrastructure type,Audio device,0,10,11,0.0,0.0,0.0,92,
+privacy_infrastructure,De-identification,Infrastructure type,Smart sensor,0,10,9,0.0,0.0,0.0,92,
+privacy_infrastructure,De-identification,Infrastructure type,Not reported,0,10,2,0.0,0.0,0.0,92,
+privacy_infrastructure,Access control and authentication,Infrastructure type,Mobile device,6,7,54,85.71428571428571,11.11111111111111,6.521739130434782,92,"9, 21, 142, 257, 292, 359"
+privacy_infrastructure,Access control and authentication,Infrastructure type,Local workstation,3,7,39,42.857142857142854,7.6923076923076925,3.260869565217391,92,"9, 292, 359"
+privacy_infrastructure,Access control and authentication,Infrastructure type,Cloud server,4,7,38,57.14285714285714,10.526315789473683,4.3478260869565215,92,"9, 142, 292, 359"
+privacy_infrastructure,Access control and authentication,Infrastructure type,Edge device,1,7,24,14.285714285714285,4.166666666666666,1.0869565217391304,92,235
+privacy_infrastructure,Access control and authentication,Infrastructure type,Wearable device,1,7,17,14.285714285714285,5.88235294117647,1.0869565217391304,92,257
+privacy_infrastructure,Access control and authentication,Infrastructure type,Server,2,7,13,28.57142857142857,15.384615384615385,2.1739130434782608,92,"21, 257"
+privacy_infrastructure,Access control and authentication,Infrastructure type,Audio device,0,7,11,0.0,0.0,0.0,92,
+privacy_infrastructure,Access control and authentication,Infrastructure type,Smart sensor,1,7,9,14.285714285714285,11.11111111111111,1.0869565217391304,92,235
+privacy_infrastructure,Access control and authentication,Infrastructure type,Not reported,0,7,2,0.0,0.0,0.0,92,
+privacy_infrastructure,Local model training,Infrastructure type,Mobile device,2,6,54,33.33333333333333,3.7037037037037033,2.1739130434782608,92,"178, 191"
+privacy_infrastructure,Local model training,Infrastructure type,Local workstation,2,6,39,33.33333333333333,5.128205128205128,2.1739130434782608,92,"191, 194"
+privacy_infrastructure,Local model training,Infrastructure type,Cloud server,1,6,38,16.666666666666664,2.631578947368421,1.0869565217391304,92,191
+privacy_infrastructure,Local model training,Infrastructure type,Edge device,2,6,24,33.33333333333333,8.333333333333332,2.1739130434782608,92,"178, 192"
+privacy_infrastructure,Local model training,Infrastructure type,Wearable device,1,6,17,16.666666666666664,5.88235294117647,1.0869565217391304,92,178
+privacy_infrastructure,Local model training,Infrastructure type,Server,2,6,13,33.33333333333333,15.384615384615385,2.1739130434782608,92,"178, 192"
+privacy_infrastructure,Local model training,Infrastructure type,Audio device,0,6,11,0.0,0.0,0.0,92,
+privacy_infrastructure,Local model training,Infrastructure type,Smart sensor,0,6,9,0.0,0.0,0.0,92,
+privacy_infrastructure,Local model training,Infrastructure type,Not reported,2,6,2,33.33333333333333,100.0,2.1739130434782608,92,"228, 271"
+privacy_infrastructure,Secure storage,Infrastructure type,Mobile device,4,4,54,100.0,7.4074074074074066,4.3478260869565215,92,"9, 292, 359, 445"
+privacy_infrastructure,Secure storage,Infrastructure type,Local workstation,4,4,39,100.0,10.256410256410255,4.3478260869565215,92,"9, 292, 359, 445"
+privacy_infrastructure,Secure storage,Infrastructure type,Cloud server,4,4,38,100.0,10.526315789473683,4.3478260869565215,92,"9, 292, 359, 445"
+privacy_infrastructure,Secure storage,Infrastructure type,Edge device,1,4,24,25.0,4.166666666666666,1.0869565217391304,92,445
+privacy_infrastructure,Secure storage,Infrastructure type,Wearable device,0,4,17,0.0,0.0,0.0,92,
+privacy_infrastructure,Secure storage,Infrastructure type,Server,0,4,13,0.0,0.0,0.0,92,
+privacy_infrastructure,Secure storage,Infrastructure type,Audio device,0,4,11,0.0,0.0,0.0,92,
+privacy_infrastructure,Secure storage,Infrastructure type,Smart sensor,0,4,9,0.0,0.0,0.0,92,
+privacy_infrastructure,Secure storage,Infrastructure type,Not reported,0,4,2,0.0,0.0,0.0,92,
+privacy_infrastructure,Encryption and secure communication,Infrastructure type,Mobile device,2,3,54,66.66666666666666,3.7037037037037033,2.1739130434782608,92,"11, 359"
+privacy_infrastructure,Encryption and secure communication,Infrastructure type,Local workstation,3,3,39,100.0,7.6923076923076925,3.260869565217391,92,"11, 305, 359"
+privacy_infrastructure,Encryption and secure communication,Infrastructure type,Cloud server,2,3,38,66.66666666666666,5.263157894736842,2.1739130434782608,92,"11, 359"
+privacy_infrastructure,Encryption and secure communication,Infrastructure type,Edge device,0,3,24,0.0,0.0,0.0,92,
+privacy_infrastructure,Encryption and secure communication,Infrastructure type,Wearable device,0,3,17,0.0,0.0,0.0,92,
+privacy_infrastructure,Encryption and secure communication,Infrastructure type,Server,0,3,13,0.0,0.0,0.0,92,
+privacy_infrastructure,Encryption and secure communication,Infrastructure type,Audio device,0,3,11,0.0,0.0,0.0,92,
+privacy_infrastructure,Encryption and secure communication,Infrastructure type,Smart sensor,0,3,9,0.0,0.0,0.0,92,
+privacy_infrastructure,Encryption and secure communication,Infrastructure type,Not reported,0,3,2,0.0,0.0,0.0,92,
+privacy_infrastructure,Content filtering,Infrastructure type,Mobile device,0,2,54,0.0,0.0,0.0,92,
+privacy_infrastructure,Content filtering,Infrastructure type,Local workstation,1,2,39,50.0,2.564102564102564,1.0869565217391304,92,381
+privacy_infrastructure,Content filtering,Infrastructure type,Cloud server,1,2,38,50.0,2.631578947368421,1.0869565217391304,92,381
+privacy_infrastructure,Content filtering,Infrastructure type,Edge device,0,2,24,0.0,0.0,0.0,92,
+privacy_infrastructure,Content filtering,Infrastructure type,Wearable device,2,2,17,100.0,11.76470588235294,2.1739130434782608,92,"381, 382"
+privacy_infrastructure,Content filtering,Infrastructure type,Server,0,2,13,0.0,0.0,0.0,92,
+privacy_infrastructure,Content filtering,Infrastructure type,Audio device,0,2,11,0.0,0.0,0.0,92,
+privacy_infrastructure,Content filtering,Infrastructure type,Smart sensor,0,2,9,0.0,0.0,0.0,92,
+privacy_infrastructure,Content filtering,Infrastructure type,Not reported,0,2,2,0.0,0.0,0.0,92,
+privacy_infrastructure,Blockchain-based security,Infrastructure type,Mobile device,0,1,54,0.0,0.0,0.0,92,
+privacy_infrastructure,Blockchain-based security,Infrastructure type,Local workstation,1,1,39,100.0,2.564102564102564,1.0869565217391304,92,305
+privacy_infrastructure,Blockchain-based security,Infrastructure type,Cloud server,0,1,38,0.0,0.0,0.0,92,
+privacy_infrastructure,Blockchain-based security,Infrastructure type,Edge device,0,1,24,0.0,0.0,0.0,92,
+privacy_infrastructure,Blockchain-based security,Infrastructure type,Wearable device,0,1,17,0.0,0.0,0.0,92,
+privacy_infrastructure,Blockchain-based security,Infrastructure type,Server,0,1,13,0.0,0.0,0.0,92,
+privacy_infrastructure,Blockchain-based security,Infrastructure type,Audio device,0,1,11,0.0,0.0,0.0,92,
+privacy_infrastructure,Blockchain-based security,Infrastructure type,Smart sensor,0,1,9,0.0,0.0,0.0,92,
+privacy_infrastructure,Blockchain-based security,Infrastructure type,Not reported,0,1,2,0.0,0.0,0.0,92,
+privacy_infrastructure,Not reported,Infrastructure type,Mobile device,34,50,54,68.0,62.96296296296296,36.95652173913043,92,"10, 18, 19, 23, 37, 51, 55, 57, 60, 77, 78, 110, 111, 131, 138, 139, 157, 161, 162, 234, 249, 252, 264, 270, 278, 279, 291, 363, 365, 367, 374, 394, 430, 472"
+privacy_infrastructure,Not reported,Infrastructure type,Local workstation,20,50,39,40.0,51.28205128205128,21.73913043478261,92,"13, 18, 37, 55, 77, 78, 139, 176, 234, 249, 252, 279, 320, 336, 400, 403, 416, 418, 446, 471"
+privacy_infrastructure,Not reported,Infrastructure type,Cloud server,23,50,38,46.0,60.526315789473685,25.0,92,"2, 10, 19, 23, 37, 51, 57, 60, 78, 110, 111, 121, 157, 162, 177, 230, 234, 252, 270, 278, 279, 363, 472"
+privacy_infrastructure,Not reported,Infrastructure type,Edge device,7,50,24,14.000000000000002,29.166666666666668,7.608695652173914,92,"121, 176, 177, 230, 320, 380, 416"
+privacy_infrastructure,Not reported,Infrastructure type,Wearable device,7,50,17,14.000000000000002,41.17647058823529,7.608695652173914,92,"110, 172, 270, 336, 394, 400, 430"
+privacy_infrastructure,Not reported,Infrastructure type,Server,5,50,13,10.0,38.46153846153847,5.434782608695652,92,"161, 172, 365, 374, 394"
+privacy_infrastructure,Not reported,Infrastructure type,Audio device,6,50,11,12.0,54.54545454545454,6.521739130434782,92,"10, 23, 37, 78, 121, 416"
+privacy_infrastructure,Not reported,Infrastructure type,Smart sensor,7,50,9,14.000000000000002,77.77777777777779,7.608695652173914,92,"121, 162, 177, 279, 291, 403, 430"
+privacy_infrastructure,Not reported,Infrastructure type,Not reported,0,50,2,0.0,0.0,0.0,92,
+privacy_maturity,Local signal processing and inference,Deployment maturity,Concept validation,8,25,43,32.0,18.6046511627907,8.695652173913043,92,"52, 295, 304, 398, 402, 431, 444, 445"
+privacy_maturity,Local signal processing and inference,Deployment maturity,Functional prototype,12,25,28,48.0,42.857142857142854,13.043478260869565,92,"59, 123, 151, 191, 197, 211, 222, 232, 281, 328, 359, 382"
+privacy_maturity,Local signal processing and inference,Deployment maturity,Pilot deployment,5,25,21,20.0,23.809523809523807,5.434782608695652,92,"32, 154, 165, 266, 381"
+privacy_maturity,Raw-data avoidance,Deployment maturity,Concept validation,12,16,43,75.0,27.906976744186046,13.043478260869565,92,"178, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431, 444"
+privacy_maturity,Raw-data avoidance,Deployment maturity,Functional prototype,4,16,28,25.0,14.285714285714285,4.3478260869565215,92,"191, 222, 328, 382"
+privacy_maturity,Raw-data avoidance,Deployment maturity,Pilot deployment,0,16,21,0.0,0.0,0.0,92,
+privacy_maturity,Federated privacy mechanisms,Deployment maturity,Concept validation,10,11,43,90.9090909090909,23.25581395348837,10.869565217391305,92,"178, 192, 194, 228, 271, 295, 304, 305, 398, 402"
+privacy_maturity,Federated privacy mechanisms,Deployment maturity,Functional prototype,1,11,28,9.090909090909092,3.571428571428571,1.0869565217391304,92,191
+privacy_maturity,Federated privacy mechanisms,Deployment maturity,Pilot deployment,0,11,21,0.0,0.0,0.0,92,
+privacy_maturity,Data minimisation and retention,Deployment maturity,Concept validation,1,10,43,10.0,2.3255813953488373,1.0869565217391304,92,305
+privacy_maturity,Data minimisation and retention,Deployment maturity,Functional prototype,2,10,28,20.0,7.142857142857142,2.1739130434782608,92,"123, 359"
+privacy_maturity,Data minimisation and retention,Deployment maturity,Pilot deployment,7,10,21,70.0,33.33333333333333,7.608695652173914,92,"11, 154, 240, 260, 266, 292, 308"
+privacy_maturity,De-identification,Deployment maturity,Concept validation,3,10,43,30.0,6.976744186046512,3.260869565217391,92,"304, 305, 445"
+privacy_maturity,De-identification,Deployment maturity,Functional prototype,1,10,28,10.0,3.571428571428571,1.0869565217391304,92,359
+privacy_maturity,De-identification,Deployment maturity,Pilot deployment,6,10,21,60.0,28.57142857142857,6.521739130434782,92,"11, 32, 142, 292, 312, 381"
+privacy_maturity,Access control and authentication,Deployment maturity,Concept validation,1,7,43,14.285714285714285,2.3255813953488373,1.0869565217391304,92,235
+privacy_maturity,Access control and authentication,Deployment maturity,Functional prototype,3,7,28,42.857142857142854,10.714285714285714,3.260869565217391,92,"21, 257, 359"
+privacy_maturity,Access control and authentication,Deployment maturity,Pilot deployment,3,7,21,42.857142857142854,14.285714285714285,3.260869565217391,92,"9, 142, 292"
+privacy_maturity,Local model training,Deployment maturity,Concept validation,5,6,43,83.33333333333334,11.627906976744185,5.434782608695652,92,"178, 192, 194, 228, 271"
+privacy_maturity,Local model training,Deployment maturity,Functional prototype,1,6,28,16.666666666666664,3.571428571428571,1.0869565217391304,92,191
+privacy_maturity,Local model training,Deployment maturity,Pilot deployment,0,6,21,0.0,0.0,0.0,92,
+privacy_maturity,Secure storage,Deployment maturity,Concept validation,1,4,43,25.0,2.3255813953488373,1.0869565217391304,92,445
+privacy_maturity,Secure storage,Deployment maturity,Functional prototype,1,4,28,25.0,3.571428571428571,1.0869565217391304,92,359
+privacy_maturity,Secure storage,Deployment maturity,Pilot deployment,2,4,21,50.0,9.523809523809524,2.1739130434782608,92,"9, 292"
+privacy_maturity,Encryption and secure communication,Deployment maturity,Concept validation,1,3,43,33.33333333333333,2.3255813953488373,1.0869565217391304,92,305
+privacy_maturity,Encryption and secure communication,Deployment maturity,Functional prototype,1,3,28,33.33333333333333,3.571428571428571,1.0869565217391304,92,359
+privacy_maturity,Encryption and secure communication,Deployment maturity,Pilot deployment,1,3,21,33.33333333333333,4.761904761904762,1.0869565217391304,92,11
+privacy_maturity,Content filtering,Deployment maturity,Concept validation,0,2,43,0.0,0.0,0.0,92,
+privacy_maturity,Content filtering,Deployment maturity,Functional prototype,1,2,28,50.0,3.571428571428571,1.0869565217391304,92,382
+privacy_maturity,Content filtering,Deployment maturity,Pilot deployment,1,2,21,50.0,4.761904761904762,1.0869565217391304,92,381
+privacy_maturity,Blockchain-based security,Deployment maturity,Concept validation,1,1,43,100.0,2.3255813953488373,1.0869565217391304,92,305
+privacy_maturity,Blockchain-based security,Deployment maturity,Functional prototype,0,1,28,0.0,0.0,0.0,92,
+privacy_maturity,Blockchain-based security,Deployment maturity,Pilot deployment,0,1,21,0.0,0.0,0.0,92,
+privacy_maturity,Not reported,Deployment maturity,Concept validation,28,50,43,56.00000000000001,65.11627906976744,30.434782608695656,92,"2, 10, 13, 37, 55, 57, 77, 110, 121, 131, 138, 157, 176, 177, 230, 234, 249, 264, 278, 279, 291, 336, 380, 418, 430, 446, 471, 472"
+privacy_maturity,Not reported,Deployment maturity,Functional prototype,14,50,28,28.000000000000004,50.0,15.217391304347828,92,"18, 19, 51, 78, 111, 162, 172, 252, 320, 363, 394, 400, 403, 416"
+privacy_maturity,Not reported,Deployment maturity,Pilot deployment,8,50,21,16.0,38.095238095238095,8.695652173913043,92,"23, 60, 139, 161, 270, 365, 367, 374"
+privacy_realtime,Local signal processing and inference,Real-time capability,"Claimed, not demonstrated",7,25,31,28.000000000000004,22.58064516129032,7.608695652173914,92,"32, 165, 197, 222, 232, 359, 445"
+privacy_realtime,Local signal processing and inference,Real-time capability,Computational real-time demonstrated,11,25,27,44.0,40.74074074074074,11.956521739130435,92,"52, 59, 123, 151, 191, 211, 281, 295, 382, 402, 444"
+privacy_realtime,Local signal processing and inference,Real-time capability,Operational real-time demonstrated,1,25,1,4.0,100.0,1.0869565217391304,92,266
+privacy_realtime,Local signal processing and inference,Real-time capability,Not reported,6,25,33,24.0,18.181818181818183,6.521739130434782,92,"154, 304, 328, 381, 398, 431"
+privacy_realtime,Raw-data avoidance,Real-time capability,"Claimed, not demonstrated",3,16,31,18.75,9.67741935483871,3.260869565217391,92,"192, 222, 271"
+privacy_realtime,Raw-data avoidance,Real-time capability,Computational real-time demonstrated,5,16,27,31.25,18.51851851851852,5.434782608695652,92,"191, 295, 382, 402, 444"
+privacy_realtime,Raw-data avoidance,Real-time capability,Operational real-time demonstrated,0,16,1,0.0,0.0,0.0,92,
+privacy_realtime,Raw-data avoidance,Real-time capability,Not reported,8,16,33,50.0,24.242424242424242,8.695652173913043,92,"178, 194, 228, 304, 305, 328, 398, 431"
+privacy_realtime,Federated privacy mechanisms,Real-time capability,"Claimed, not demonstrated",2,11,31,18.181818181818183,6.451612903225806,2.1739130434782608,92,"192, 271"
+privacy_realtime,Federated privacy mechanisms,Real-time capability,Computational real-time demonstrated,3,11,27,27.27272727272727,11.11111111111111,3.260869565217391,92,"191, 295, 402"
+privacy_realtime,Federated privacy mechanisms,Real-time capability,Operational real-time demonstrated,0,11,1,0.0,0.0,0.0,92,
+privacy_realtime,Federated privacy mechanisms,Real-time capability,Not reported,6,11,33,54.54545454545454,18.181818181818183,6.521739130434782,92,"178, 194, 228, 304, 305, 398"
+privacy_realtime,Data minimisation and retention,Real-time capability,"Claimed, not demonstrated",1,10,31,10.0,3.225806451612903,1.0869565217391304,92,359
+privacy_realtime,Data minimisation and retention,Real-time capability,Computational real-time demonstrated,3,10,27,30.0,11.11111111111111,3.260869565217391,92,"11, 123, 292"
+privacy_realtime,Data minimisation and retention,Real-time capability,Operational real-time demonstrated,1,10,1,10.0,100.0,1.0869565217391304,92,266
+privacy_realtime,Data minimisation and retention,Real-time capability,Not reported,5,10,33,50.0,15.151515151515152,5.434782608695652,92,"154, 240, 260, 305, 308"
+privacy_realtime,De-identification,Real-time capability,"Claimed, not demonstrated",3,10,31,30.0,9.67741935483871,3.260869565217391,92,"32, 359, 445"
+privacy_realtime,De-identification,Real-time capability,Computational real-time demonstrated,3,10,27,30.0,11.11111111111111,3.260869565217391,92,"11, 292, 312"
+privacy_realtime,De-identification,Real-time capability,Operational real-time demonstrated,0,10,1,0.0,0.0,0.0,92,
+privacy_realtime,De-identification,Real-time capability,Not reported,4,10,33,40.0,12.121212121212121,4.3478260869565215,92,"142, 304, 305, 381"
+privacy_realtime,Access control and authentication,Real-time capability,"Claimed, not demonstrated",3,7,31,42.857142857142854,9.67741935483871,3.260869565217391,92,"9, 257, 359"
+privacy_realtime,Access control and authentication,Real-time capability,Computational real-time demonstrated,2,7,27,28.57142857142857,7.4074074074074066,2.1739130434782608,92,"235, 292"
+privacy_realtime,Access control and authentication,Real-time capability,Operational real-time demonstrated,0,7,1,0.0,0.0,0.0,92,
+privacy_realtime,Access control and authentication,Real-time capability,Not reported,2,7,33,28.57142857142857,6.0606060606060606,2.1739130434782608,92,"21, 142"
+privacy_realtime,Local model training,Real-time capability,"Claimed, not demonstrated",2,6,31,33.33333333333333,6.451612903225806,2.1739130434782608,92,"192, 271"
+privacy_realtime,Local model training,Real-time capability,Computational real-time demonstrated,1,6,27,16.666666666666664,3.7037037037037033,1.0869565217391304,92,191
+privacy_realtime,Local model training,Real-time capability,Operational real-time demonstrated,0,6,1,0.0,0.0,0.0,92,
+privacy_realtime,Local model training,Real-time capability,Not reported,3,6,33,50.0,9.090909090909092,3.260869565217391,92,"178, 194, 228"
+privacy_realtime,Secure storage,Real-time capability,"Claimed, not demonstrated",3,4,31,75.0,9.67741935483871,3.260869565217391,92,"9, 359, 445"
+privacy_realtime,Secure storage,Real-time capability,Computational real-time demonstrated,1,4,27,25.0,3.7037037037037033,1.0869565217391304,92,292
+privacy_realtime,Secure storage,Real-time capability,Operational real-time demonstrated,0,4,1,0.0,0.0,0.0,92,
+privacy_realtime,Secure storage,Real-time capability,Not reported,0,4,33,0.0,0.0,0.0,92,
+privacy_realtime,Encryption and secure communication,Real-time capability,"Claimed, not demonstrated",1,3,31,33.33333333333333,3.225806451612903,1.0869565217391304,92,359
+privacy_realtime,Encryption and secure communication,Real-time capability,Computational real-time demonstrated,1,3,27,33.33333333333333,3.7037037037037033,1.0869565217391304,92,11
+privacy_realtime,Encryption and secure communication,Real-time capability,Operational real-time demonstrated,0,3,1,0.0,0.0,0.0,92,
+privacy_realtime,Encryption and secure communication,Real-time capability,Not reported,1,3,33,33.33333333333333,3.0303030303030303,1.0869565217391304,92,305
+privacy_realtime,Content filtering,Real-time capability,"Claimed, not demonstrated",0,2,31,0.0,0.0,0.0,92,
+privacy_realtime,Content filtering,Real-time capability,Computational real-time demonstrated,1,2,27,50.0,3.7037037037037033,1.0869565217391304,92,382
+privacy_realtime,Content filtering,Real-time capability,Operational real-time demonstrated,0,2,1,0.0,0.0,0.0,92,
+privacy_realtime,Content filtering,Real-time capability,Not reported,1,2,33,50.0,3.0303030303030303,1.0869565217391304,92,381
+privacy_realtime,Blockchain-based security,Real-time capability,"Claimed, not demonstrated",0,1,31,0.0,0.0,0.0,92,
+privacy_realtime,Blockchain-based security,Real-time capability,Computational real-time demonstrated,0,1,27,0.0,0.0,0.0,92,
+privacy_realtime,Blockchain-based security,Real-time capability,Operational real-time demonstrated,0,1,1,0.0,0.0,0.0,92,
+privacy_realtime,Blockchain-based security,Real-time capability,Not reported,1,1,33,100.0,3.0303030303030303,1.0869565217391304,92,305
+privacy_realtime,Not reported,Real-time capability,"Claimed, not demonstrated",20,50,31,40.0,64.51612903225806,21.73913043478261,92,"2, 10, 23, 51, 57, 77, 78, 110, 121, 131, 138, 162, 172, 230, 264, 278, 279, 291, 363, 430"
+privacy_realtime,Not reported,Real-time capability,Computational real-time demonstrated,12,50,27,24.0,44.44444444444444,13.043478260869565,92,"13, 37, 55, 60, 157, 176, 177, 320, 416, 418, 446, 471"
+privacy_realtime,Not reported,Real-time capability,Operational real-time demonstrated,0,50,1,0.0,0.0,0.0,92,
+privacy_realtime,Not reported,Real-time capability,Not reported,18,50,33,36.0,54.54545454545454,19.565217391304348,92,"18, 19, 111, 139, 161, 234, 249, 252, 270, 336, 365, 367, 374, 380, 394, 400, 403, 472"

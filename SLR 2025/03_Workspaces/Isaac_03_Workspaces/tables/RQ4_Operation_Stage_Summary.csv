@@ -1,0 +1,13 @@
+﻿Operation stage,Defined operations,Observed operations,Operation categories,Observed operation categories,Studies,Percentage of corpus
+Acquisition,2,2,Biosound acquisition; Data acquisition,Biosound acquisition; Data acquisition,69,75.0
+Preprocessing,6,6,Signal preprocessing; Signal processing; Signal segmentation; Signal quality assessment; Data preprocessing; Data augmentation,Data augmentation; Data preprocessing; Signal preprocessing; Signal processing; Signal quality assessment; Signal segmentation,48,52.17391304347826
+Feature engineering,3,3,Feature extraction; Feature transformation; Feature selection,Feature extraction; Feature selection; Feature transformation,52,56.52173913043478
+Training,3,3,Model training; Model compression; Model optimisation,Model compression; Model optimisation; Model training,52,56.52173913043478
+Evaluation,3,3,Model evaluation; Performance evaluation; Statistical analysis,Model evaluation; Performance evaluation; Statistical analysis,27,29.347826086956523
+Inference,6,6,Model inference; Classification; Severity assessment; Event detection; Event counting; Monitoring,Classification; Event counting; Event detection; Model inference; Monitoring; Severity assessment,69,75.0
+Decision-making,5,5,Decision making; Decision support; Result generation; Alert generation; Visualisation,Alert generation; Decision making; Decision support; Result generation; Visualisation,35,38.04347826086957
+Storage,3,3,Data storage; Data management; Model storage,Data management; Data storage; Model storage,34,36.95652173913043
+Model updating,3,3,Model updating; Model aggregation; Model synchronisation,Model aggregation; Model synchronisation; Model updating,15,16.304347826086957
+Fusion,3,3,Multimodal fusion; Data integration; Decision fusion,Data integration; Decision fusion; Multimodal fusion,10,10.869565217391305
+Explainability,1,1,Explainability analysis,Explainability analysis,1,1.0869565217391304
+Other,2,2,Data analysis; Speech-to-text transcription,Data analysis; Speech-to-text transcription,5,5.434782608695652

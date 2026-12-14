@@ -1,0 +1,5 @@
+﻿Real-time capability,Deployment maturity,Expected studies,Recorded studies,Targeted disorder categories,Total disorder memberships,Percentage of demonstrated studies,Percentage of corpus,Study IDs,Group frequency verified,Disorder-specific frequencies verified,Disorder-specific citation associations verified,Integrity status
+Operational real-time demonstrated,Pilot deployment,1,1,2,2,3.571428571428571,1.0869565217391304,266,True,True,True,PASS
+Computational real-time demonstrated,Concept validation,14,14,8,15,50.0,15.217391304347828,"13, 37, 52, 55, 157, 176, 177, 235, 295, 402, 418, 444, 446, 471",True,True,True,PASS
+Computational real-time demonstrated,Functional prototype,9,9,10,15,32.142857142857146,9.782608695652174,"59, 123, 151, 191, 211, 281, 320, 382, 416",True,True,True,PASS
+Computational real-time demonstrated,Pilot deployment,4,4,2,4,14.285714285714285,4.3478260869565215,"11, 60, 292, 312",True,True,True,PASS

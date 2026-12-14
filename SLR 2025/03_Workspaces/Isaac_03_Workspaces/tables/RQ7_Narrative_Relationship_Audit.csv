@@ -1,0 +1,6 @@
+﻿Relationship,Matrix rows,Matrix columns,Matrix cells,Study-category memberships,Unique studies,Single-label row dimension,Cell-level study correspondence verified,Matrix reconstruction verified,Integrity status
+performance_maturity,6,3,18,126,92,False,True,True,PASS
+performance_realtime,6,4,24,126,92,False,True,True,PASS
+performance_deployment,6,6,36,126,92,False,True,True,PASS
+realtime_maturity,4,3,12,92,92,True,True,True,PASS
+realtime_deployment,4,6,24,92,92,True,True,True,PASS

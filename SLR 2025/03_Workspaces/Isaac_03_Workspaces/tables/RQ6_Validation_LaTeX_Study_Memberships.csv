@@ -1,0 +1,130 @@
+﻿Study ID,Deployment maturity standardized,Validation independence,Reference,Validation strategy,BibTeX key
+2,Concept validation,Not explicitly subject-independent,Jayachitra et al. (2021),Hold-out validation,Jayachitra2021study2
+9,Pilot deployment,Not explicitly subject-independent,Migliorelli et al. (2023),Hold-out validation,Migliorelli2023study9
+10,Concept validation,Not explicitly subject-independent,Singh et al. (2022),Hold-out validation,Singh2022study10
+11,Pilot deployment,Not explicitly subject-independent,Andreu-Perez et al. (2021),Cross-validation,AndreuPerez2021study11
+13,Concept validation,Not explicitly subject-independent,Hamad et al. (2025),Cross-validation,Hamad2025study13
+18,Functional prototype,Subject-independent evaluation,Lauraitis et al. (2020),Cross-validation,Lauraitis2020study18
+18,Functional prototype,Subject-independent evaluation,Lauraitis et al. (2020),Hold-out validation,Lauraitis2020study18
+19,Functional prototype,Subject-independent evaluation,Yamada et al. (2023),Cross-validation,Yamada2023study19
+21,Functional prototype,Subject-independent evaluation,Carrón et al. (2021),External validation,Carron2021study21
+21,Functional prototype,Subject-independent evaluation,Carrón et al. (2021),Hold-out validation,Carron2021study21
+23,Pilot deployment,Subject-independent evaluation,Cohen et al. (2023),Cross-validation,Cohen2023study23
+32,Pilot deployment,Not explicitly subject-independent,He et al. (2022),Hold-out validation,He2022study32
+37,Concept validation,Not explicitly subject-independent,Anter et al. (2023),Cross-validation,Anter2023study37
+37,Concept validation,Not explicitly subject-independent,Anter et al. (2023),Hold-out validation,Anter2023study37
+51,Functional prototype,Not explicitly subject-independent,Imran et al. (2020),Cross-validation,Imran2020study51
+52,Concept validation,Not explicitly subject-independent,Saleh et al. (2024),Cross-validation,Saleh2024study52
+55,Concept validation,Subject-independent evaluation,Amato et al. (2021),Cross-validation,Amato2021study55
+55,Concept validation,Subject-independent evaluation,Amato et al. (2021),External validation,Amato2021study55
+55,Concept validation,Subject-independent evaluation,Amato et al. (2021),Hold-out validation,Amato2021study55
+57,Concept validation,Not explicitly subject-independent,Jiao (2024),Hold-out validation,Jiao2024study57
+59,Functional prototype,Not explicitly subject-independent,Khan et al. (2025),Cross-validation,Khan2025study59
+59,Functional prototype,Not explicitly subject-independent,Khan et al. (2025),Hold-out validation,Khan2025study59
+60,Pilot deployment,Not explicitly subject-independent,Zhang et al. (2020),Cross-validation,Zhang2020study60
+60,Pilot deployment,Not explicitly subject-independent,Zhang et al. (2020),External validation,Zhang2020study60
+60,Pilot deployment,Not explicitly subject-independent,Zhang et al. (2020),Hold-out validation,Zhang2020study60
+77,Concept validation,Not explicitly subject-independent,Gökcen et al. (2021),Not reported,Gokcen2021study77
+78,Functional prototype,Not explicitly subject-independent,Kim et al. (2023),Hold-out validation,Kim2023study78
+110,Concept validation,Not explicitly subject-independent,Harimoorthy and Thangavelu (2021),Hold-out validation,Harimoorthy2021study110
+111,Functional prototype,Not explicitly subject-independent,Nasser and Mahmood (2021),Hold-out validation,Nasser2021study111
+121,Concept validation,Not explicitly subject-independent,Muhammad and Alhussein (2021),Hold-out validation,Muhammad2021study121
+123,Functional prototype,Subject-independent evaluation,Albini et al. (2025),Cross-validation,Albini2025study123
+123,Functional prototype,Subject-independent evaluation,Albini et al. (2025),Hold-out validation,Albini2025study123
+131,Concept validation,Subject-independent evaluation,Costantini et al. (2022),Hold-out validation,Costantini2022study131
+138,Concept validation,Subject-independent evaluation,Alkhodari and Khandoker (2022),Cross-validation,Alkhodari2022study138
+139,Pilot deployment,Not explicitly subject-independent,Lauraitis et al. (2020),Hold-out validation,Lauraitis2020study139
+142,Pilot deployment,Not explicitly subject-independent,Wasserzug et al. (2023),Hold-out validation,Wasserzug2023study142
+151,Functional prototype,Not explicitly subject-independent,Majidinia el al. (2024),Cross-validation,Al2024study151
+154,Pilot deployment,Not explicitly subject-independent,Altshuler et al. (2023),Cross-validation,Altshuler2023study154
+154,Pilot deployment,Not explicitly subject-independent,Altshuler et al. (2023),External validation,Altshuler2023study154
+157,Concept validation,Not explicitly subject-independent,Abirami and Karthikeyan (2023),Cross-validation,Abirami2023study157
+157,Concept validation,Not explicitly subject-independent,Abirami and Karthikeyan (2023),Hold-out validation,Abirami2023study157
+161,Pilot deployment,Not explicitly subject-independent,Guo et al. (2025),Cross-validation,Guo2025study161
+161,Pilot deployment,Not explicitly subject-independent,Guo et al. (2025),External validation,Guo2025study161
+161,Pilot deployment,Not explicitly subject-independent,Guo et al. (2025),Hold-out validation,Guo2025study161
+162,Functional prototype,Not explicitly subject-independent,Sueaseenak et al. (2025),External validation,Sueaseenak2025study162
+162,Functional prototype,Not explicitly subject-independent,Sueaseenak et al. (2025),Hold-out validation,Sueaseenak2025study162
+165,Pilot deployment,Subject-independent evaluation,Rivas-Navarrete et al. (2025),Cross-validation,RivasNavarrete2025study165
+165,Pilot deployment,Subject-independent evaluation,Rivas-Navarrete et al. (2025),External validation,RivasNavarrete2025study165
+165,Pilot deployment,Subject-independent evaluation,Rivas-Navarrete et al. (2025),Hold-out validation,RivasNavarrete2025study165
+172,Functional prototype,Not explicitly subject-independent,Li et al. (2023),Not reported,Li2023study172
+176,Concept validation,Not explicitly subject-independent,Uddin and Nilsson (2020),Cross-validation,Uddin2020study176
+177,Concept validation,Not explicitly subject-independent,Abadade et al. (2024),Hold-out validation,Abadade2024study177
+178,Concept validation,Not explicitly subject-independent,Kumar et al. (2025),Cross-validation,Kumar2025study178
+178,Concept validation,Not explicitly subject-independent,Kumar et al. (2025),Hold-out validation,Kumar2025study178
+191,Functional prototype,Not explicitly subject-independent,Hoang et al. (2023),Cross-validation,Hoang2023study191
+191,Functional prototype,Not explicitly subject-independent,Hoang et al. (2023),Federated or distributed validation,Hoang2023study191
+192,Concept validation,Not explicitly subject-independent,Patil et al. (2024),Not reported,Patil2024study192
+194,Concept validation,Not explicitly subject-independent,Quan et al. (2025),Federated or distributed validation,Quan2025study194
+194,Concept validation,Not explicitly subject-independent,Quan et al. (2025),Hold-out validation,Quan2025study194
+197,Functional prototype,Not explicitly subject-independent,Ward et al. (2021),Hold-out validation,Ward2021study197
+211,Functional prototype,Not explicitly subject-independent,Trong-Thanh et al. (2025),Hold-out validation,TrongThanh2025study211
+222,Functional prototype,Not explicitly subject-independent,Torres et al. (2024),Hold-out validation,Torres2024study222
+228,Concept validation,Not explicitly subject-independent,Pratihar and Sankar (2025),Hold-out validation,Pratihar2025study228
+230,Concept validation,Not explicitly subject-independent,Raza et al. (2021),Cross-validation,Raza2021study230
+232,Functional prototype,Not explicitly subject-independent,Saleem et al. (2020),Cross-validation,Saleem2020study232
+232,Functional prototype,Not explicitly subject-independent,Saleem et al. (2020),Hold-out validation,Saleem2020study232
+234,Concept validation,Not explicitly subject-independent,Al-Khaleefa et al. (2024),Hold-out validation,AlKhaleefa2024study234
+235,Concept validation,Not explicitly subject-independent,Pragadeeswaran and Kannimuthu (2025),Cross-validation,Pragadeeswaran2025study235
+235,Concept validation,Not explicitly subject-independent,Pragadeeswaran and Kannimuthu (2025),Hold-out validation,Pragadeeswaran2025study235
+240,Pilot deployment,Subject-independent evaluation,Santamaria et al. (2025),Cross-validation,Santamaria2025study240
+240,Pilot deployment,Subject-independent evaluation,Santamaria et al. (2025),External validation,Santamaria2025study240
+240,Pilot deployment,Subject-independent evaluation,Santamaria et al. (2025),Hold-out validation,Santamaria2025study240
+249,Concept validation,Not explicitly subject-independent,Jeong et al. (2024),Cross-validation,Jeong2024study249
+252,Functional prototype,Subject-independent evaluation,Zhou et al. (2025),Cross-validation,Zhou2025study252
+257,Functional prototype,Not explicitly subject-independent,Kim et al. (2021),Cross-validation,Kim2021study257
+260,Pilot deployment,Not explicitly subject-independent,Sokół-Szawłowska et al. (2024),Temporal or longitudinal validation,SokoSzawowska2024study260
+264,Concept validation,Subject-independent evaluation,Chetupalli et al. (2023),Cross-validation,Chetupalli2023study264
+264,Concept validation,Subject-independent evaluation,Chetupalli et al. (2023),Hold-out validation,Chetupalli2023study264
+264,Concept validation,Subject-independent evaluation,Chetupalli et al. (2023),Temporal or longitudinal validation,Chetupalli2023study264
+266,Pilot deployment,Subject-independent evaluation,Tran-Anh et al. (2022),Hold-out validation,TranAnh2022study266
+270,Pilot deployment,Not explicitly subject-independent,Chen et al. (2024),Cross-validation,Chen2024study270
+271,Concept validation,Not explicitly subject-independent,Lin et al. (2025),Federated or distributed validation,Lin2025study271
+271,Concept validation,Not explicitly subject-independent,Lin et al. (2025),Hold-out validation,Lin2025study271
+278,Concept validation,Not explicitly subject-independent,Pandey et al. (2024),Cross-validation,Pandey2024study278
+279,Concept validation,Not explicitly subject-independent,Kiruthika and Prakash (2025),Not reported,Kiruthika2025study279
+281,Functional prototype,Not explicitly subject-independent,Kim et al. (2025),Hold-out validation,Kim2025study281
+291,Concept validation,Not explicitly subject-independent,Aly et al. (2022),External validation,Aly2022study291
+291,Concept validation,Not explicitly subject-independent,Aly et al. (2022),Hold-out validation,Aly2022study291
+292,Pilot deployment,Not explicitly subject-independent,Mishra et al. (2024),Hold-out validation,Mishra2024study292
+295,Concept validation,Not explicitly subject-independent,Jabbar et al. (2025),Cross-validation,Jabbar2025study295
+295,Concept validation,Not explicitly subject-independent,Jabbar et al. (2025),Federated or distributed validation,Jabbar2025study295
+304,Concept validation,Not explicitly subject-independent,Altalbe and Javed (2023),Federated or distributed validation,Altalbe2023study304
+304,Concept validation,Not explicitly subject-independent,Altalbe and Javed (2023),Hold-out validation,Altalbe2023study304
+305,Concept validation,Not explicitly subject-independent,Thandu and Gera (2024),Hold-out validation,Thandu2024study305
+308,Pilot deployment,Not explicitly subject-independent,Ponomarchuk et al. (2022),Cross-validation,Ponomarchuk2022study308
+308,Pilot deployment,Not explicitly subject-independent,Ponomarchuk et al. (2022),External validation,Ponomarchuk2022study308
+312,Pilot deployment,Not explicitly subject-independent,Rahman et al. (2022),Cross-validation,Rahman2022study312
+320,Functional prototype,Not explicitly subject-independent,Mahmood et al. (2024),Cross-validation,Mahmood2024study320
+320,Functional prototype,Not explicitly subject-independent,Mahmood et al. (2024),Hold-out validation,Mahmood2024study320
+328,Functional prototype,Not explicitly subject-independent,Tiron et al. (2020),Hold-out validation,Tiron2020study328
+336,Concept validation,Not explicitly subject-independent,Saha et al. (2025),Cross-validation,Saha2025study336
+336,Concept validation,Not explicitly subject-independent,Saha et al. (2025),Hold-out validation,Saha2025study336
+359,Functional prototype,Not explicitly subject-independent,Petrellis and Adam (2021),Not reported,Petrellis2021study359
+363,Functional prototype,Not explicitly subject-independent,Sajal et al. (2020),Cross-validation,Sajal2020study363
+365,Pilot deployment,Not explicitly subject-independent,Huurne et al. (2023),Cross-validation,Huurne2023study365
+367,Pilot deployment,Not explicitly subject-independent,Loftness et al. (2024),Cross-validation,Loftness2024study367
+374,Pilot deployment,Not explicitly subject-independent,Possemis et al. (2024),Cross-validation,Possemis2024study374
+380,Concept validation,Not explicitly subject-independent,Ali et al. (2024),Cross-validation,Ali2024study380
+380,Concept validation,Not explicitly subject-independent,Ali et al. (2024),Hold-out validation,Ali2024study380
+381,Pilot deployment,Not explicitly subject-independent,Wu et al. (2024),Cross-validation,Wu2024study381
+381,Pilot deployment,Not explicitly subject-independent,Wu et al. (2024),Hold-out validation,Wu2024study381
+382,Functional prototype,Not explicitly subject-independent,Wu et al. (2023),Hold-out validation,Wu2023study382
+394,Functional prototype,Not explicitly subject-independent,Ghani et al. (2024),Hold-out validation,Ghani2024study394
+398,Concept validation,Not explicitly subject-independent,Shaikh et al. (2023),Not reported,Shaikh2023study398
+400,Functional prototype,Not explicitly subject-independent,Suo et al. (2022),Hold-out validation,Suo2022study400
+402,Concept validation,Not explicitly subject-independent,Jabbar et al. (2026),Hold-out validation,Jabbar2026study402
+403,Functional prototype,Not explicitly subject-independent,Diao et al. (2026),Cross-validation,Diao2026study403
+416,Functional prototype,Not explicitly subject-independent,Imran et al. (2025),External validation,Imran2025study416
+416,Functional prototype,Not explicitly subject-independent,Imran et al. (2025),Hold-out validation,Imran2025study416
+418,Concept validation,Not explicitly subject-independent,Wang et al. (2026),Hold-out validation,Wang2026study418
+430,Concept validation,Not explicitly subject-independent,Ain et al. (2026),Hold-out validation,Ain2026study430
+431,Concept validation,Not explicitly subject-independent,Blazquez-Folch et al. (2025),Hold-out validation,BlazquezFolch2025study431
+444,Concept validation,Not explicitly subject-independent,Ibam and Oluwagbemi (2026),Cross-validation,Ibam2026study444
+444,Concept validation,Not explicitly subject-independent,Ibam and Oluwagbemi (2026),External validation,Ibam2026study444
+444,Concept validation,Not explicitly subject-independent,Ibam and Oluwagbemi (2026),Hold-out validation,Ibam2026study444
+445,Concept validation,Subject-independent evaluation,Junior et al. (2026),Hold-out validation,Junior2026study445
+446,Concept validation,Subject-independent evaluation,Das et al. (2025),Cross-validation,Das2025study446
+471,Concept validation,Not explicitly subject-independent,Guo and Tao (2026),Hold-out validation,Guo2026study471
+472,Concept validation,Subject-independent evaluation,Torghabeh et al. (2026),Cross-validation,Torghabeh2026study472

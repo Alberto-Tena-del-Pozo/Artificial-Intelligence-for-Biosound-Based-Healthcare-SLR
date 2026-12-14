@@ -1,0 +1,3 @@
+﻿Dimension,Unique studies,Study-category memberships,Reported mechanism memberships,Observed categories,Observed substantive categories,Studies reporting mechanisms,Studies not reporting mechanisms,Corpus denominator,Multi-label dimension,Exact corpus correspondence,Frequency correspondence verified,Reporting correspondence verified,Additional categorisation,Integrity status
+Detailed privacy mechanisms,92,157,107,21,20,42,50,92,True,True,True,True,False,PASS
+Privacy mechanism categories,92,145,95,12,11,42,50,92,True,True,True,True,False,PASS

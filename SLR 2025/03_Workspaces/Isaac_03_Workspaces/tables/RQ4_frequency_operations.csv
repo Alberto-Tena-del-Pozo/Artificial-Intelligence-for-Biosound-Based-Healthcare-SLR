@@ -1,0 +1,41 @@
+﻿Computational operation,n,%
+Biosound acquisition,69,75.0
+Model inference,69,75.0
+Model training,51,55.434782608695656
+Feature extraction,44,47.82608695652174
+Signal preprocessing,35,38.04347826086957
+Data storage,33,35.869565217391305
+Result generation,20,21.73913043478261
+Performance evaluation,18,19.565217391304348
+Visualisation,18,19.565217391304348
+Alert generation,14,15.217391304347828
+Data acquisition,14,15.217391304347828
+Feature selection,13,14.130434782608695
+Model aggregation,12,13.043478260869565
+Model synchronisation,11,11.956521739130435
+Model updating,11,11.956521739130435
+Decision fusion,7,7.608695652173914
+Model evaluation,7,7.608695652173914
+Feature transformation,6,6.521739130434782
+Signal processing,6,6.521739130434782
+Classification,5,5.434782608695652
+Data augmentation,4,4.3478260869565215
+Data management,4,4.3478260869565215
+Decision making,4,4.3478260869565215
+Speech-to-text transcription,4,4.3478260869565215
+Data preprocessing,3,3.260869565217391
+Model compression,3,3.260869565217391
+Model optimisation,3,3.260869565217391
+Multimodal fusion,3,3.260869565217391
+Severity assessment,2,2.1739130434782608
+Signal quality assessment,2,2.1739130434782608
+Statistical analysis,2,2.1739130434782608
+Data analysis,1,1.0869565217391304
+Data integration,1,1.0869565217391304
+Decision support,1,1.0869565217391304
+Event counting,1,1.0869565217391304
+Event detection,1,1.0869565217391304
+Explainability analysis,1,1.0869565217391304
+Model storage,1,1.0869565217391304
+Monitoring,1,1.0869565217391304
+Signal segmentation,1,1.0869565217391304

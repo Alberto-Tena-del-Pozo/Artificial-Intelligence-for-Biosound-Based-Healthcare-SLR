@@ -1,0 +1,183 @@
+﻿ML paradigm,Algorithmic family,Proposed ML algorithm,Primary ML task,Explainability,Architectural deployment strategy,Supporting references
+Deep learning,CNN-based,CNN-based architecture,Binary classification,No explainability,Cloud,Jayachitra et al.~\cite{Jayachitra2021study2}
+Deep learning,CNN-based,CNN-based architecture;,Detection,No explainability,Cloud,Migliorelli et al.~\cite{Migliorelli2023study9}
+Deep learning,CNN-based,CNN-based architecture.,Binary classification; Multiclass classification,No explainability,Cloud,Andreu-Perez et al.~\cite{AndreuPerez2021study11}
+Deep learning,CNN-based,CNN-based architecture;.,Multiclass classification,No explainability,Edge,He et al.~\cite{He2022study32}
+Deep learning,CNN-based,CNN-based architecture; Kernel-based architecture.,Detection; Multiclass classification; Binary classification,Intrinsic interpretability mechanisms,Cloud,Imran et al.~\cite{Imran2020study51}
+Deep learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Cloud,Kim et al.~\cite{Kim2023study78}
+Deep learning,CNN-based,Tree-based architecture; CNN-based architecture,Binary classification,Intrinsic interpretability mechanisms,Local,Costantini et al.~\cite{Costantini2022study131}
+Deep learning,CNN-based,CNN-based architecture,Binary classification,No explainability,Edge,Majidinia et al.~\cite{Majidinia2024study151}
+Deep learning,CNN-based,CNN-based architecture; Linear architecture,Detection; Binary classification,No explainability,Edge–Cloud,Altshuler et al.~\cite{Altshuler2023study154}
+Deep learning,CNN-based,CNN-based architecture.,Binary classification; Multiclass classification,No explainability,Edge,Rivas-Navarrete et al.~\cite{RivasNavarrete2025study165}
+Deep learning,CNN-based,CNN-based architecture.,Multiclass classification,No explainability,Cloud,Li et al.~\cite{Li2023study172}
+Deep learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Edge,Abadade et al.~\cite{Abadade2024study177}
+Deep learning,CNN-based,RNN-based architecture; CNN-based architecture.,Multiclass classification,No explainability,Federated Edge,Kumar et al.~\cite{Kumar2025study178}
+Deep learning,CNN-based,CNN-based architecture; Similarity-based architecture.,Binary classification; Multiclass classification,No explainability,Federated Edge,Hoang et al.~\cite{Hoang2023study191}
+Deep learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Federated Edge,Patil et al.~\cite{Patil2024study192}
+Deep learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Federated Edge,Quan et al.~\cite{Quan2025study194}
+Deep learning,CNN-based,CNN-based architecture.,Detection; Binary classification,No explainability,Edge,Ward et al.~\cite{Ward2021study197}
+Deep learning,CNN-based,Tree-based architecture; CNN-based architecture,Multiclass classification,No explainability,Edge,Trong-Thanh et al.~\cite{TrongThanh2025study211}
+Deep learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Edge,Torres et al.~\cite{Torres2024study222}
+Deep learning,CNN-based,CNN-based architecture,Binary classification,No explainability,Edge,Pragadeeswaran and Kannimuthu~\cite{Pragadeeswaran2025study235}
+Deep learning,CNN-based,CNN-based architecture; RNN-based architecture; Attention-based architecture.,Binary classification,No explainability,Cloud,Zhou et al.~\cite{Zhou2025study252}
+Deep learning,CNN-based,CNN-based architecture; RNN-based architecture.,Detection; Multiclass classification,No explainability,Edge–Cloud,Tran-Anh et al.~\cite{TranAnh2022study266}
+Deep learning,CNN-based,CNN-based architecture,Multiclass classification,No explainability,Edge,Kim et al.~\cite{Kim2025study281}
+Deep learning,CNN-based,CNN-based architecture; Attention-based architecture;,Binary classification,No explainability,Federated Edge,Thandu and Gera~\cite{Thandu2024study305}
+Deep learning,CNN-based,CNN-based architecture; Tree-based architecture;,Binary classification,No explainability,Cloud,Ponomarchuk et al.~\cite{Ponomarchuk2022study308}
+Deep learning,CNN-based,CNN-based architecture; Linear architecture;,Binary classification,No explainability,Cloud,Rahman et al.~\cite{Rahman2022study312}
+Deep learning,CNN-based,Tree-based architecture; CNN-based architecture,Multiclass classification,Intrinsic interpretability mechanisms,Edge,Mahmood et al.~\cite{Mahmood2024study320}
+Deep learning,CNN-based,CNN-based architecture; Linear architecture,Binary classification; Regression,No explainability,Edge,Tiron et al.~\cite{Tiron2020study328}
+Deep learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Edge,Saha et al.~\cite{Saha2025study336}
+Deep learning,CNN-based,CNN-based architecture;,Multiclass classification,No explainability,Edge,Ali et al.~\cite{Ali2024study380}
+Deep learning,CNN-based,CNN-based architecture; Attention-based architecture,Multiclass classification; Binary classification,Dedicated XAI methods,Edge–Cloud,Wu et al.~\cite{Wu2024study381}
+Deep learning,CNN-based,CNN-based architecture; Attention-based architecture; Generative architecture,Binary classification,No explainability,Edge,Wu et al.~\cite{Wu2023study382}
+Deep learning,CNN-based,CNN-based architecture; Generative architecture.,Multiclass classification,No explainability,Federated Edge,Shaikh et al.~\cite{Shaikh2023study398}
+Deep learning,CNN-based,Kernel-based architecture; CNN-based architecture,Multiclass classification,No explainability,Edge,Suo et al.~\cite{Suo2022study400}
+Deep learning,Generative architecture,CNN-based architecture; Attention-based architecture; Generative architecture,Binary classification,No explainability,Edge,Wu et al.~\cite{Wu2023study382}
+Deep learning,Generative architecture,CNN-based architecture; Generative architecture.,Multiclass classification,No explainability,Federated Edge,Shaikh et al.~\cite{Shaikh2023study398}
+Deep learning,Graph / GNN-based,GNN-based architecture,Multiclass classification,No explainability,Edge,Uddin and Nilsson~\cite{Uddin2020study176}
+Deep learning,Hybrid architecture,Hybrid CNN-RNN architecture;,Binary classification,No explainability,Edge–Cloud,Muhammad and Alhussein~\cite{Muhammad2021study121}
+Deep learning,Hybrid architecture,Hybrid CNN-RNN architecture.,Binary classification,Intrinsic interpretability mechanisms,Edge,Alkhodari and Khandoker~\cite{Alkhodari2022study138}
+Deep learning,Hybrid architecture,Hybrid CNN-RNN architecture; Attention-based architecture.,Multiclass classification,No explainability,Federated Edge,Lin et al.~\cite{Lin2025study271}
+Deep learning,Hybrid architecture,Hybrid CNN-RNN architecture,Binary classification,No explainability,Cloud,Kiruthika and Prakash~\cite{Kiruthika2025study279}
+Deep learning,Hybrid architecture,Hybrid CNN-Transformer architecture; Attention-based architecture.,Binary classification,Dedicated XAI methods,Federated Edge,Jabbar et al.~\cite{Jabbar2025study295}
+Deep learning,Hybrid architecture,Hybrid CNN-Transformer architecture; Attention-based architecture,Binary classification,Intrinsic interpretability mechanisms,Federated Edge,Jabbar et al.~\cite{Jabbar2026study402}
+Deep learning,Hybrid architecture,Hybrid CNN-Transformer architecture; Attention-based architecture,Binary classification; Multiclass classification,No explainability,Local,Diao et al.~\cite{Diao2026study403}
+Deep learning,Hybrid architecture,Hybrid CNN-Transformer architecture; Attention-based architecture,Multiclass classification,No explainability,Edge,Imran et al.~\cite{Imran2025study416}
+Deep learning,Hybrid architecture,Transformer-based architecture; Hybrid CNN-RNN architecture; Attention-based architecture.,Binary classification,Dedicated XAI methods,Edge,Ain et al.~\cite{Ain2026study430}
+Deep learning,Hybrid architecture,Hybrid CNN-RNN architecture;,Binary classification,Dedicated XAI methods,Edge–Cloud,Ibam and Oluwagbemi~\cite{Ibam2026study444}
+Deep learning,Hybrid architecture,Hybrid CNN-RNN architecture,Multiclass classification,Dedicated XAI methods,Local,Das et al.~\cite{Das2025study446}
+Deep learning,Kernel / SVM-based,RNN-based architecture; Kernel-based architecture,Binary classification,No explainability,Edge,Lauraitis et al.~\cite{Lauraitis2020study18}
+Deep learning,Kernel / SVM-based,CNN-based architecture; Kernel-based architecture.,Detection; Multiclass classification; Binary classification,Intrinsic interpretability mechanisms,Cloud,Imran et al.~\cite{Imran2020study51}
+Deep learning,Kernel / SVM-based,Kernel-based architecture; RNN-based architecture.,Binary classification,No explainability,Edge,Lauraitis et al.~\cite{Lauraitis2020study139}
+Deep learning,Kernel / SVM-based,Kernel-based architecture; CNN-based architecture,Multiclass classification,No explainability,Edge,Suo et al.~\cite{Suo2022study400}
+Deep learning,Linear model,CNN-based architecture; Linear architecture,Detection; Binary classification,No explainability,Edge–Cloud,Altshuler et al.~\cite{Altshuler2023study154}
+Deep learning,Linear model,CNN-based architecture; Linear architecture;,Binary classification,No explainability,Cloud,Rahman et al.~\cite{Rahman2022study312}
+Deep learning,Linear model,CNN-based architecture; Linear architecture,Binary classification; Regression,No explainability,Edge,Tiron et al.~\cite{Tiron2020study328}
+Deep learning,Linear model,Transformer-based architecture; Linear architecture,Binary classification,Dedicated XAI methods,Edge–Cloud,Junior et al.~\cite{Junior2026study445}
+Deep learning,MLP / DNN-based,MLP-based architecture.,Binary classification,No explainability,Edge,Gökcen et al.~\cite{Gokcen2021study77}
+Deep learning,MLP / DNN-based,RNN-based architecture; MLP-based architecture.,Binary classification,No explainability,Federated Edge,Pratihar and Sankar~\cite{Pratihar2025study228}
+Deep learning,MLP / DNN-based,MLP-based architecture.,Multiclass classification,No explainability,Cloud,Pandey et al.~\cite{Pandey2024study278}
+Deep learning,MLP / DNN-based,MLP-based architecture,Binary classification,No explainability,Edge,Aly et al.~\cite{Aly2022study291}
+Deep learning,MLP / DNN-based,MLP-based architecture.,Binary classification; Regression,No explainability,Cloud,Mishra et al.~\cite{Mishra2024study292}
+Deep learning,MLP / DNN-based,MLP-based architecture.,Binary classification,No explainability,Federated Edge,Altalbe and Javed~\cite{Altalbe2023study304}
+Deep learning,MLP / DNN-based,MLP-based architecture.,Binary classification,No explainability,Federated Edge,Blazquez-Folch et al.~\cite{BlazquezFolch2025study431}
+Deep learning,MLP / DNN-based,MLP-based architecture; Attention-based architecture,Binary classification,Dedicated XAI methods,Edge,Guo and Tao~\cite{Guo2026study471}
+Deep learning,RNN-based,RNN-based architecture,Multiclass classification,No explainability,Edge–Fog–Cloud,Singh et al.~\cite{Singh2022study10}
+Deep learning,RNN-based,RNN-based architecture; Kernel-based architecture,Binary classification,No explainability,Edge,Lauraitis et al.~\cite{Lauraitis2020study18}
+Deep learning,RNN-based,RNN-based architecture.,Binary classification,No explainability,Edge–Cloud,Nasser and Mahmood~\cite{Nasser2021study111}
+Deep learning,RNN-based,Kernel-based architecture; RNN-based architecture.,Binary classification,No explainability,Edge,Lauraitis et al.~\cite{Lauraitis2020study139}
+Deep learning,RNN-based,RNN-based architecture.,Multiclass classification,No explainability,Cloud,Guo et al.~\cite{Guo2025study161}
+Deep learning,RNN-based,RNN-based architecture; CNN-based architecture.,Multiclass classification,No explainability,Federated Edge,Kumar et al.~\cite{Kumar2025study178}
+Deep learning,RNN-based,RNN-based architecture; MLP-based architecture.,Binary classification,No explainability,Federated Edge,Pratihar and Sankar~\cite{Pratihar2025study228}
+Deep learning,RNN-based,CNN-based architecture; RNN-based architecture; Attention-based architecture.,Binary classification,No explainability,Cloud,Zhou et al.~\cite{Zhou2025study252}
+Deep learning,RNN-based,RNN-based architecture; Tree-based architecture,Binary classification,Intrinsic interpretability mechanisms,Cloud,Chetupalli et al.~\cite{Chetupalli2023study264}
+Deep learning,RNN-based,CNN-based architecture; RNN-based architecture.,Detection; Multiclass classification,No explainability,Edge–Cloud,Tran-Anh et al.~\cite{TranAnh2022study266}
+Deep learning,RNN-based,RNN-based architecture; Transformer-based architecture; Attention-based architecture,Binary classification,Dedicated XAI methods,Edge,Wang et al.~\cite{Wang2026study418}
+Deep learning,RNN-based,RNN-based architecture; Attention-based architecture.,Binary classification,No explainability,Edge,Torghabeh et al.~\cite{Torghabeh2026study472}
+Deep learning,Similarity-based,CNN-based architecture; Similarity-based architecture.,Binary classification; Multiclass classification,No explainability,Federated Edge,Hoang et al.~\cite{Hoang2023study191}
+Deep learning,Transformer-based,RNN-based architecture; Transformer-based architecture; Attention-based architecture,Binary classification,Dedicated XAI methods,Edge,Wang et al.~\cite{Wang2026study418}
+Deep learning,Transformer-based,Transformer-based architecture; Hybrid CNN-RNN architecture; Attention-based architecture.,Binary classification,Dedicated XAI methods,Edge,Ain et al.~\cite{Ain2026study430}
+Deep learning,Transformer-based,Transformer-based architecture; Linear architecture,Binary classification,Dedicated XAI methods,Edge–Cloud,Junior et al.~\cite{Junior2026study445}
+Deep learning,Tree-based,Tree-based architecture; CNN-based architecture,Binary classification,Intrinsic interpretability mechanisms,Local,Costantini et al.~\cite{Costantini2022study131}
+Deep learning,Tree-based,Tree-based architecture; CNN-based architecture,Multiclass classification,No explainability,Edge,Trong-Thanh et al.~\cite{TrongThanh2025study211}
+Deep learning,Tree-based,RNN-based architecture; Tree-based architecture,Binary classification,Intrinsic interpretability mechanisms,Cloud,Chetupalli et al.~\cite{Chetupalli2023study264}
+Deep learning,Tree-based,CNN-based architecture; Tree-based architecture;,Binary classification,No explainability,Cloud,Ponomarchuk et al.~\cite{Ponomarchuk2022study308}
+Deep learning,Tree-based,Tree-based architecture; CNN-based architecture,Multiclass classification,Intrinsic interpretability mechanisms,Edge,Mahmood et al.~\cite{Mahmood2024study320}
+Federated learning,CNN-based,RNN-based architecture; CNN-based architecture.,Multiclass classification,No explainability,Federated Edge,Kumar et al.~\cite{Kumar2025study178}
+Federated learning,CNN-based,CNN-based architecture; Similarity-based architecture.,Binary classification; Multiclass classification,No explainability,Federated Edge,Hoang et al.~\cite{Hoang2023study191}
+Federated learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Federated Edge,Patil et al.~\cite{Patil2024study192}
+Federated learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Federated Edge,Quan et al.~\cite{Quan2025study194}
+Federated learning,CNN-based,CNN-based architecture; Attention-based architecture;,Binary classification,No explainability,Federated Edge,Thandu and Gera~\cite{Thandu2024study305}
+Federated learning,CNN-based,CNN-based architecture; Generative architecture.,Multiclass classification,No explainability,Federated Edge,Shaikh et al.~\cite{Shaikh2023study398}
+Federated learning,Generative architecture,CNN-based architecture; Generative architecture.,Multiclass classification,No explainability,Federated Edge,Shaikh et al.~\cite{Shaikh2023study398}
+Federated learning,Hybrid architecture,Hybrid CNN-RNN architecture; Attention-based architecture.,Multiclass classification,No explainability,Federated Edge,Lin et al.~\cite{Lin2025study271}
+Federated learning,Hybrid architecture,Hybrid CNN-Transformer architecture; Attention-based architecture.,Binary classification,Dedicated XAI methods,Federated Edge,Jabbar et al.~\cite{Jabbar2025study295}
+Federated learning,Hybrid architecture,Hybrid CNN-Transformer architecture; Attention-based architecture,Binary classification,Intrinsic interpretability mechanisms,Federated Edge,Jabbar et al.~\cite{Jabbar2026study402}
+Federated learning,MLP / DNN-based,RNN-based architecture; MLP-based architecture.,Binary classification,No explainability,Federated Edge,Pratihar and Sankar~\cite{Pratihar2025study228}
+Federated learning,MLP / DNN-based,MLP-based architecture.,Binary classification,No explainability,Federated Edge,Altalbe and Javed~\cite{Altalbe2023study304}
+Federated learning,MLP / DNN-based,MLP-based architecture.,Binary classification,No explainability,Federated Edge,Blazquez-Folch et al.~\cite{BlazquezFolch2025study431}
+Federated learning,RNN-based,RNN-based architecture; CNN-based architecture.,Multiclass classification,No explainability,Federated Edge,Kumar et al.~\cite{Kumar2025study178}
+Federated learning,RNN-based,RNN-based architecture; MLP-based architecture.,Binary classification,No explainability,Federated Edge,Pratihar and Sankar~\cite{Pratihar2025study228}
+Federated learning,Similarity-based,CNN-based architecture; Similarity-based architecture.,Binary classification; Multiclass classification,No explainability,Federated Edge,Hoang et al.~\cite{Hoang2023study191}
+Generative AI,CNN-based,CNN-based architecture; Attention-based architecture; Generative architecture,Binary classification,No explainability,Edge,Wu et al.~\cite{Wu2023study382}
+Generative AI,CNN-based,CNN-based architecture; Generative architecture.,Multiclass classification,No explainability,Federated Edge,Shaikh et al.~\cite{Shaikh2023study398}
+Generative AI,Generative architecture,CNN-based architecture; Attention-based architecture; Generative architecture,Binary classification,No explainability,Edge,Wu et al.~\cite{Wu2023study382}
+Generative AI,Generative architecture,CNN-based architecture; Generative architecture.,Multiclass classification,No explainability,Federated Edge,Shaikh et al.~\cite{Shaikh2023study398}
+Not reported,Not reported,Not reported,Binary classification,No explainability,Cloud,Sokół-Szawłowska et al.~\cite{SokoSzawowska2024study260}
+Traditional machine learning,CNN-based,CNN-based architecture; Kernel-based architecture.,Detection; Multiclass classification; Binary classification,Intrinsic interpretability mechanisms,Cloud,Imran et al.~\cite{Imran2020study51}
+Traditional machine learning,CNN-based,Tree-based architecture; CNN-based architecture,Binary classification,Intrinsic interpretability mechanisms,Local,Costantini et al.~\cite{Costantini2022study131}
+Traditional machine learning,CNN-based,CNN-based architecture; Linear architecture,Detection; Binary classification,No explainability,Edge–Cloud,Altshuler et al.~\cite{Altshuler2023study154}
+Traditional machine learning,CNN-based,Tree-based architecture; CNN-based architecture,Multiclass classification,No explainability,Edge,Trong-Thanh et al.~\cite{TrongThanh2025study211}
+Traditional machine learning,CNN-based,CNN-based architecture; Tree-based architecture;,Binary classification,No explainability,Cloud,Ponomarchuk et al.~\cite{Ponomarchuk2022study308}
+Traditional machine learning,CNN-based,CNN-based architecture; Linear architecture;,Binary classification,No explainability,Cloud,Rahman et al.~\cite{Rahman2022study312}
+Traditional machine learning,CNN-based,Tree-based architecture; CNN-based architecture,Multiclass classification,Intrinsic interpretability mechanisms,Edge,Mahmood et al.~\cite{Mahmood2024study320}
+Traditional machine learning,CNN-based,CNN-based architecture; Linear architecture,Binary classification; Regression,No explainability,Edge,Tiron et al.~\cite{Tiron2020study328}
+Traditional machine learning,CNN-based,Kernel-based architecture; CNN-based architecture,Multiclass classification,No explainability,Edge,Suo et al.~\cite{Suo2022study400}
+Traditional machine learning,Instance-based,Instance-based architecture.,Binary classification,No explainability,Edge–Cloud,Saleh et al.~\cite{Saleh2024study52}
+Traditional machine learning,Instance-based,Instance-based architecture.,Binary classification,Intrinsic interpretability mechanisms,Edge,Amato et al.~\cite{Amato2021study55}
+Traditional machine learning,Instance-based,Instance-based architecture.,Binary classification,No explainability,Cloud,Abirami and Karthikeyan~\cite{Abirami2023study157}
+Traditional machine learning,Instance-based,Instance-based architecture; Kernel-based architecture; Probabilistic architecture,Binary classification,Intrinsic interpretability mechanisms,Cloud,Sajal et al.~\cite{Sajal2020study363}
+Traditional machine learning,Kernel / SVM-based,RNN-based architecture; Kernel-based architecture,Binary classification,No explainability,Edge,Lauraitis et al.~\cite{Lauraitis2020study18}
+Traditional machine learning,Kernel / SVM-based,SVM-based architecture,Multiclass classification; Binary classification,Dedicated XAI methods,Cloud,Yamada et al.~\cite{Yamada2023study19}
+Traditional machine learning,Kernel / SVM-based,Tree-based architecture; Kernel-based architecture; Linear architecture; Neural-network-based architecture;,Binary classification,Intrinsic interpretability mechanisms,Cloud,Carrón et al.~\cite{Carron2021study21}
+Traditional machine learning,Kernel / SVM-based,Linear architecture; Kernel-based architecture; ,Binary classification,Intrinsic interpretability mechanisms,Cloud,Cohen et al.~\cite{Cohen2023study23}
+Traditional machine learning,Kernel / SVM-based,CNN-based architecture; Kernel-based architecture.,Detection; Multiclass classification; Binary classification,Intrinsic interpretability mechanisms,Cloud,Imran et al.~\cite{Imran2020study51}
+Traditional machine learning,Kernel / SVM-based,Kernel-based architecture.,Binary classification,No explainability,Cloud,Jiao~\cite{Jiao2024study57}
+Traditional machine learning,Kernel / SVM-based,Kernel-based architecture.,Binary classification,No explainability,Edge,Khan et al.~\cite{Khan2025study59}
+Traditional machine learning,Kernel / SVM-based,Kernel-based architecture.,Binary classification; Regression,Intrinsic interpretability mechanisms,Cloud,Zhang et al.~\cite{Zhang2020study60}
+Traditional machine learning,Kernel / SVM-based,Kernel-based architecture.,Binary classification,No explainability,Cloud,Harimoorthy and Thangavelu~\cite{Harimoorthy2021study110}
+Traditional machine learning,Kernel / SVM-based,Kernel-based architecture; RNN-based architecture.,Binary classification,No explainability,Edge,Lauraitis et al.~\cite{Lauraitis2020study139}
+Traditional machine learning,Kernel / SVM-based,Kernel-based architecture.,Binary classification,No explainability,Edge–Cloud,Kim et al.~\cite{Kim2021study257}
+Traditional machine learning,Kernel / SVM-based,Instance-based architecture; Kernel-based architecture; Probabilistic architecture,Binary classification,Intrinsic interpretability mechanisms,Cloud,Sajal et al.~\cite{Sajal2020study363}
+Traditional machine learning,Kernel / SVM-based,Kernel-based architecture; CNN-based architecture,Multiclass classification,No explainability,Edge,Suo et al.~\cite{Suo2022study400}
+Traditional machine learning,Linear model,Tree-based architecture; Kernel-based architecture; Linear architecture; Neural-network-based architecture;,Binary classification,Intrinsic interpretability mechanisms,Cloud,Carrón et al.~\cite{Carron2021study21}
+Traditional machine learning,Linear model,Linear architecture; Kernel-based architecture; ,Binary classification,Intrinsic interpretability mechanisms,Cloud,Cohen et al.~\cite{Cohen2023study23}
+Traditional machine learning,Linear model,CNN-based architecture; Linear architecture,Detection; Binary classification,No explainability,Edge–Cloud,Altshuler et al.~\cite{Altshuler2023study154}
+Traditional machine learning,Linear model,CNN-based architecture; Linear architecture;,Binary classification,No explainability,Cloud,Rahman et al.~\cite{Rahman2022study312}
+Traditional machine learning,Linear model,CNN-based architecture; Linear architecture,Binary classification; Regression,No explainability,Edge,Tiron et al.~\cite{Tiron2020study328}
+Traditional machine learning,Linear model,Transformer-based architecture; Linear architecture,Binary classification,Dedicated XAI methods,Edge–Cloud,Junior et al.~\cite{Junior2026study445}
+Traditional machine learning,MLP / DNN-based,Tree-based architecture; Kernel-based architecture; Linear architecture; Neural-network-based architecture;,Binary classification,Intrinsic interpretability mechanisms,Cloud,Carrón et al.~\cite{Carron2021study21}
+Traditional machine learning,MLP / DNN-based,MLP-based architecture,Regression,Intrinsic interpretability mechanisms,Cloud,Anter et al.~\cite{Anter2023study37}
+Traditional machine learning,MLP / DNN-based,MLP-based architecture.,Multiclass classification,No explainability,Cloud,Sueaseenak et al.~\cite{Sueaseenak2025study162}
+Traditional machine learning,MLP / DNN-based,MLP-based architecture;,Binary classification,No explainability,Cloud,Chen et al.~\cite{Chen2024study270}
+Traditional machine learning,Probabilistic model,Probabilistic architecture.,Binary classification,No explainability,Cloud,Al-Khaleefa et al.~\cite{AlKhaleefa2024study234}
+Traditional machine learning,Probabilistic model,Instance-based architecture; Kernel-based architecture; Probabilistic architecture,Binary classification,Intrinsic interpretability mechanisms,Cloud,Sajal et al.~\cite{Sajal2020study363}
+Traditional machine learning,RNN-based,RNN-based architecture; Kernel-based architecture,Binary classification,No explainability,Edge,Lauraitis et al.~\cite{Lauraitis2020study18}
+Traditional machine learning,RNN-based,Kernel-based architecture; RNN-based architecture.,Binary classification,No explainability,Edge,Lauraitis et al.~\cite{Lauraitis2020study139}
+Traditional machine learning,RNN-based,RNN-based architecture; Tree-based architecture,Binary classification,Intrinsic interpretability mechanisms,Cloud,Chetupalli et al.~\cite{Chetupalli2023study264}
+Traditional machine learning,Similarity-based,Similarity-based architecture.,Multiclass classification,No explainability,Edge–Cloud,Petrellis and Adam~\cite{Petrellis2021study359}
+Traditional machine learning,Transformer-based,Transformer-based architecture; Linear architecture,Binary classification,Dedicated XAI methods,Edge–Cloud,Junior et al.~\cite{Junior2026study445}
+Traditional machine learning,Tree-based,Tree-based architecture.,Binary classification,No explainability,Local,Hamad et al.~\cite{Hamad2025study13}
+Traditional machine learning,Tree-based,Tree-based architecture; Kernel-based architecture; Linear architecture; Neural-network-based architecture;,Binary classification,Intrinsic interpretability mechanisms,Cloud,Carrón et al.~\cite{Carron2021study21}
+Traditional machine learning,Tree-based,Tree-based architecture.,Detection,Intrinsic interpretability mechanisms,Edge,Albini et al.~\cite{Albini2025study123}
+Traditional machine learning,Tree-based,Tree-based architecture; CNN-based architecture,Binary classification,Intrinsic interpretability mechanisms,Local,Costantini et al.~\cite{Costantini2022study131}
+Traditional machine learning,Tree-based,Tree-based architecture; CNN-based architecture,Multiclass classification,No explainability,Edge,Trong-Thanh et al.~\cite{TrongThanh2025study211}
+Traditional machine learning,Tree-based,Tree-based architecture.,Regression,No explainability,Edge–Cloud,Raza et al.~\cite{Raza2021study230}
+Traditional machine learning,Tree-based,Tree-based architecture.,Multiclass classification,No explainability,Local,Saleem et al.~\cite{Saleem2020study232}
+Traditional machine learning,Tree-based,Tree-based architecture.,Binary classification,No explainability,Cloud,Santamaria et al.~\cite{Santamaria2025study240}
+Traditional machine learning,Tree-based,Tree-based architecture.,Binary classification,Intrinsic interpretability mechanisms,Edge,Jeong et al.~\cite{Jeong2024study249}
+Traditional machine learning,Tree-based,RNN-based architecture; Tree-based architecture,Binary classification,Intrinsic interpretability mechanisms,Cloud,Chetupalli et al.~\cite{Chetupalli2023study264}
+Traditional machine learning,Tree-based,CNN-based architecture; Tree-based architecture;,Binary classification,No explainability,Cloud,Ponomarchuk et al.~\cite{Ponomarchuk2022study308}
+Traditional machine learning,Tree-based,Tree-based architecture; CNN-based architecture,Multiclass classification,Intrinsic interpretability mechanisms,Edge,Mahmood et al.~\cite{Mahmood2024study320}
+Traditional machine learning,Tree-based,Tree-based architecture.,Binary classification,No explainability,Cloud,Huurne et al.~\cite{Huurne2023study365}
+Traditional machine learning,Tree-based,Tree-based architecture.,Binary classification,Dedicated XAI methods,Local,Loftness et al.~\cite{Loftness2024study367}
+Traditional machine learning,Tree-based,Tree-based architecture.,Binary classification,No explainability,Cloud,Possemis et al.~\cite{Possemis2024study374}
+Traditional machine learning,Tree-based,Tree-based architecture.,Binary classification,No explainability,Edge–Cloud,Ghani et al.~\cite{Ghani2024study394}
+Traditional machine learning,Weighted feature-based model,Weighted feature-based modelling.,Binary classification,No explainability,Cloud,Wasserzug et al.~\cite{Wasserzug2023study142}
+Transfer learning,CNN-based,CNN-based architecture; Kernel-based architecture.,Detection; Multiclass classification; Binary classification,Intrinsic interpretability mechanisms,Cloud,Imran et al.~\cite{Imran2020study51}
+Transfer learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Edge,Torres et al.~\cite{Torres2024study222}
+Transfer learning,CNN-based,CNN-based architecture; RNN-based architecture; Attention-based architecture.,Binary classification,No explainability,Cloud,Zhou et al.~\cite{Zhou2025study252}
+Transfer learning,CNN-based,CNN-based architecture; Tree-based architecture;,Binary classification,No explainability,Cloud,Ponomarchuk et al.~\cite{Ponomarchuk2022study308}
+Transfer learning,CNN-based,CNN-based architecture; Linear architecture;,Binary classification,No explainability,Cloud,Rahman et al.~\cite{Rahman2022study312}
+Transfer learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Edge,Saha et al.~\cite{Saha2025study336}
+Transfer learning,Hybrid architecture,Hybrid CNN-RNN architecture;,Binary classification,No explainability,Edge–Cloud,Muhammad and Alhussein~\cite{Muhammad2021study121}
+Transfer learning,Hybrid architecture,Hybrid CNN-RNN architecture; Attention-based architecture.,Multiclass classification,No explainability,Federated Edge,Lin et al.~\cite{Lin2025study271}
+Transfer learning,Hybrid architecture,Hybrid CNN-Transformer architecture; Attention-based architecture,Binary classification,Intrinsic interpretability mechanisms,Federated Edge,Jabbar et al.~\cite{Jabbar2026study402}
+Transfer learning,Hybrid architecture,Hybrid CNN-RNN architecture;,Binary classification,Dedicated XAI methods,Edge–Cloud,Ibam and Oluwagbemi~\cite{Ibam2026study444}
+Transfer learning,Kernel / SVM-based,CNN-based architecture; Kernel-based architecture.,Detection; Multiclass classification; Binary classification,Intrinsic interpretability mechanisms,Cloud,Imran et al.~\cite{Imran2020study51}
+Transfer learning,Linear model,CNN-based architecture; Linear architecture;,Binary classification,No explainability,Cloud,Rahman et al.~\cite{Rahman2022study312}
+Transfer learning,Linear model,Transformer-based architecture; Linear architecture,Binary classification,Dedicated XAI methods,Edge–Cloud,Junior et al.~\cite{Junior2026study445}
+Transfer learning,RNN-based,CNN-based architecture; RNN-based architecture; Attention-based architecture.,Binary classification,No explainability,Cloud,Zhou et al.~\cite{Zhou2025study252}
+Transfer learning,Transformer-based,Transformer-based architecture; Linear architecture,Binary classification,Dedicated XAI methods,Edge–Cloud,Junior et al.~\cite{Junior2026study445}
+Transfer learning,Tree-based,CNN-based architecture; Tree-based architecture;,Binary classification,No explainability,Cloud,Ponomarchuk et al.~\cite{Ponomarchuk2022study308}

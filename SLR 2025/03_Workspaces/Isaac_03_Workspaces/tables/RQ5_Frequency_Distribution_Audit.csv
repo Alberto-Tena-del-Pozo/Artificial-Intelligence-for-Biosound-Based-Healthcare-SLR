@@ -1,0 +1,3 @@
+﻿Analytical dimension,Representation,Denominator,Unique studies,Observed categories,Observed substantive categories,Studies reporting information,Studies not reporting information,Reporting completeness (%),Sum of frequencies,Sum of percentages,Output file,Integrity status
+Deployment maturity,Single-label,92,92,3,3,92,0,100.0,92,100.0,RQ5_frequency_deployment_maturity.csv,PASS
+Real-time capability,Single-label,92,92,4,3,59,33,64.13043478260869,92,100.0,RQ5_frequency_realtime_capability.csv,PASS

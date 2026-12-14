@@ -1,0 +1,7 @@
+﻿Architectural deployment strategy,Unique studies,Deployment maturity frequency total,Real-time capability frequency total,Study IDs,Integrity status
+Cloud,31,31,31,"2, 9, 11, 19, 21, 23, 37, 51, 57, 60, 78, 110, 142, 157, 161, 162, 172, 234, 240, 252, 260, 264, 270, 278, 279, 292, 308, 312, 363, 365, 374",PASS
+Edge,30,30,30,"18, 32, 55, 59, 77, 123, 138, 139, 151, 165, 176, 177, 197, 211, 222, 235, 249, 281, 291, 320, 328, 336, 380, 382, 400, 416, 418, 430, 471, 472",PASS
+Edge–Cloud,12,12,12,"52, 111, 121, 154, 230, 257, 266, 359, 381, 394, 444, 445",PASS
+Federated Edge,12,12,12,"178, 191, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431",PASS
+Local,6,6,6,"13, 131, 232, 367, 403, 446",PASS
+Edge–Fog–Cloud,1,1,1,10,PASS

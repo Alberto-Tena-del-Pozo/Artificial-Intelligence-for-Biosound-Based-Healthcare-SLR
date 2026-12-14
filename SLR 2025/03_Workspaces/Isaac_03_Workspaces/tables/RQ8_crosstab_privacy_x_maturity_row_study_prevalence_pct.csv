@@ -1,0 +1,13 @@
+﻿Privacy mechanism,Concept validation,Functional prototype,Pilot deployment
+Local signal processing and inference,32.0,48.0,20.0
+Raw-data avoidance,75.0,25.0,0.0
+Federated privacy mechanisms,90.9090909090909,9.090909090909092,0.0
+Data minimisation and retention,10.0,20.0,70.0
+De-identification,30.0,10.0,60.0
+Access control and authentication,14.285714285714285,42.857142857142854,42.857142857142854
+Local model training,83.33333333333334,16.666666666666664,0.0
+Secure storage,25.0,25.0,50.0
+Encryption and secure communication,33.33333333333333,33.33333333333333,33.33333333333333
+Content filtering,0.0,50.0,50.0
+Blockchain-based security,100.0,0.0,0.0
+Not reported,56.00000000000001,28.000000000000004,16.0

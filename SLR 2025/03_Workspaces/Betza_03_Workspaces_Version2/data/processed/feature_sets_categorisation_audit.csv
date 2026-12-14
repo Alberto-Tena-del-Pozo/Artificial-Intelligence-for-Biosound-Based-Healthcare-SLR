@@ -1,0 +1,236 @@
+﻿Study ID,Feature set RAW component,Feature set standardized,Feature set analytical,Categorisation action,Categorisation rationale,Included in analytical synthesis
+2,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+9,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+10,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+11,LPC features,LPC features,Spectral features,Grouped,Assigned to spectral features based on conventional LPC spectral-envelope modelling. The specific LPC implementation is not established by the extraction.,True
+11,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+11,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+13,Acoustic features,Unspecified acoustic features,Unspecified acoustic features,Retained,"Retained as an insufficiently specified acoustic feature category, distinct from Not reported.",True
+18,GTCCs,GTCCs,Other cepstral features,Grouped,Grouped with other cepstral representations.,True
+18,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+18,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+18,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+18,Wavelet Scattering Transform coefficients,Wavelet Scattering Transform coefficients,Wavelet-based representations,Grouped,Grouped with wavelet-based representations while preserving the detailed scattering-transform descriptor.,True
+19,Linguistic features,Linguistic features,Linguistic features,Retained,Existing standardised designation retained.,True
+19,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+19,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+19,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+21,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+21,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+21,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+21,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+23,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+23,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+23,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+32,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+32,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+32,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+37,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+37,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+51,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+51,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+52,Dysphonia-related biomarkers,Dysphonia-related biomarkers,Excluded as redundant,Excluded as redundant,Excluded as an independent analytical category because the underlying features are represented by phonatory and nonlinear acoustic feature categories.,False
+52,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+52,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+55,LPC cepstral coefficients,LPC-derived cepstral coefficients,Other cepstral features,Grouped,Grouped according to their cepstral representation.,True
+55,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+55,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+55,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+55,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+55,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+55,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+57,Acoustic features,Unspecified acoustic features,Unspecified acoustic features,Retained,"Retained as an insufficiently specified acoustic feature category, distinct from Not reported.",True
+59,Dysphonia-related biomarkers,Dysphonia-related biomarkers,Excluded as redundant,Excluded as redundant,Excluded as an independent analytical category because the underlying features are represented by phonatory and nonlinear acoustic feature categories.,False
+59,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+59,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+60,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+60,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+60,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+77,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+78,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+110,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+110,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+110,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+111,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+111,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+111,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+121,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+121,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+123,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+123,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+123,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+131,Cepstral features,Cepstral features,Other cepstral features,Grouped,Generic cepstral descriptors not explicitly identified as MFCCs.,True
+131,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+131,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+131,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+131,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+131,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+131,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+138,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+138,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+138,Raw waveforms,Raw waveforms,Raw waveforms,Retained,Existing standardised designation retained.,True
+138,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+138,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+139,GTCCs,GTCCs,Other cepstral features,Grouped,Grouped with other cepstral representations.,True
+139,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+139,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+139,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+139,Wavelet representations,Wavelet representations,Wavelet-based representations,Grouped,Grouped according to their wavelet-based representation.,True
+142,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+151,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+154,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+154,Acoustic features,Unspecified acoustic features,Unspecified acoustic features,Retained,"Retained as an insufficiently specified acoustic feature category, distinct from Not reported.",True
+157,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+157,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+157,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+161,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+162,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+162,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+162,Wavelet representations,Wavelet representations,Wavelet-based representations,Grouped,Grouped according to their wavelet-based representation.,True
+165,Chroma features,Chroma features,Chroma features,Retained,Existing standardised designation retained.,True
+165,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+172,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+176,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+177,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+178,Fourier–Bessel Series Expansion coefficients,Fourier–Bessel Series Expansion coefficients,Fourier–Bessel Series Expansion coefficients,Retained,Specific designation retained because the extracted information does not establish a more general representation category.,True
+178,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+178,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+178,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+191,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+192,Chroma features,Chroma features,Chroma features,Retained,Existing standardised designation retained.,True
+192,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+192,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+192,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+194,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+197,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+211,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+211,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+211,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+211,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+211,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+211,Wavelet representations,Wavelet representations,Wavelet-based representations,Grouped,Grouped according to their wavelet-based representation.,True
+222,YAMNet embeddings,Deep embeddings,Deep embeddings,Retained,Existing standardised designation retained.,True
+228,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+228,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+228,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+230,Dysphonia-related biomarkers,Dysphonia-related biomarkers,Excluded as redundant,Excluded as redundant,Excluded as an independent analytical category because the underlying features are represented by phonatory and nonlinear acoustic feature categories.,False
+230,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+230,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+232,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+234,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+235,Chroma features,Chroma features,Chroma features,Retained,Existing standardised designation retained.,True
+235,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+235,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+235,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+235,Wavelet representations,Wavelet representations,Wavelet-based representations,Grouped,Grouped according to their wavelet-based representation.,True
+240,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+249,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+249,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+249,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+249,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+249,Formant features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+249,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+249,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+249,Wavelet representations,Wavelet representations,Wavelet-based representations,Grouped,Grouped according to their wavelet-based representation.,True
+252,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+252,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+252,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+257,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+257,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+257,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+260,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+260,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+260,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+264,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+266,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+270,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+270,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+271,Raw waveforms,Raw waveforms,Raw waveforms,Retained,Existing standardised designation retained.,True
+278,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+278,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+278,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+279,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+279,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+279,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+281,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+281,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+291,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+291,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+291,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+292,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+292,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+292,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+295,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+295,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+295,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+295,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+304,Not reported,Not reported,Not reported,Retained,Retained as an exclusive reporting-status category.,True
+305,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+308,Cochleagram representations,Cochleagram representations,Cochleagram representations,Retained,Existing standardised designation retained.,True
+308,VGGish embeddings,Deep embeddings,Deep embeddings,Retained,Existing standardised designation retained.,True
+308,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+312,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+320,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+320,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+320,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+320,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+320,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+328,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+328,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+328,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+336,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+359,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+363,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+363,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+363,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+365,Linguistic features,Linguistic features,Linguistic features,Retained,Existing standardised designation retained.,True
+365,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+367,Chroma features,Chroma features,Chroma features,Retained,Existing standardised designation retained.,True
+367,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+367,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+367,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+374,Linguistic features,Linguistic features,Linguistic features,Retained,Existing standardised designation retained.,True
+380,Raw waveforms,Raw waveforms,Raw waveforms,Retained,Existing standardised designation retained.,True
+381,Raw waveforms,Raw waveforms,Raw waveforms,Retained,Existing standardised designation retained.,True
+381,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+382,Raw waveforms,Raw waveforms,Raw waveforms,Retained,Existing standardised designation retained.,True
+394,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+398,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+400,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+400,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+400,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+400,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+400,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+402,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+402,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+403,BFCCs,BFCCs,Other cepstral features,Grouped,Grouped with other cepstral representations.,True
+403,GFCCs,GFCCs,Other cepstral features,Grouped,Grouped with other cepstral representations.,True
+403,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+403,Raw waveforms,Raw waveforms,Raw waveforms,Retained,Existing standardised designation retained.,True
+416,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+416,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+416,Spectrograms,Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,True
+416,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+418,Chroma features,Chroma features,Chroma features,Retained,Existing standardised designation retained.,True
+418,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+430,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+431,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+431,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+431,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+431,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+444,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+444,Mel-spectrograms,Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,True
+444,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True
+445,Deep embeddings,Deep embeddings,Deep embeddings,Retained,Existing standardised designation retained.,True
+445,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+445,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+446,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+471,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+471,Nonlinear acoustic features,Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,True
+471,Phonatory features,Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,True
+471,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+472,Chroma features,Chroma features,Chroma features,Retained,Existing standardised designation retained.,True
+472,MFCCs,MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,True
+472,Prosodic features,Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,True
+472,Spectral features,Spectral features,Spectral features,Retained,Existing standardised designation retained.,True
+472,Temporal features,Temporal features,Temporal features,Retained,Existing standardised designation retained.,True

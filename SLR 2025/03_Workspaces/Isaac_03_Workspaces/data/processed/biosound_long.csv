@@ -1,0 +1,130 @@
+Study ID,Biosound modality RAW cell,Atomic RAW component,Biosound modality standardized,Acquisition task standardized
+2,Cough (task not reported); Voice (sustained phonation /a/); Breathing sounds (task not reported),Cough (task not reported),Cough,Not reported
+2,Cough (task not reported); Voice (sustained phonation /a/); Breathing sounds (task not reported),Voice (sustained phonation /a/),Voice,Sustained phonation
+2,Cough (task not reported); Voice (sustained phonation /a/); Breathing sounds (task not reported),Breathing sounds (task not reported),Breathing sounds,Not reported
+9,"Speech (oral diadochokinesis: /pa/, /pa-ta-ka/, /oo-ee/)","Speech (oral diadochokinesis: /pa/, /pa-ta-ka/, /oo-ee/)",Speech,Articulation / diadochokinesis
+10,Speech (emotional speech),Speech (emotional speech),Speech,Emotion-related speech task
+11,Cough (voluntary cough),Cough (voluntary cough),Cough,Elicited cough
+13,Voice (task not reported),Voice (task not reported),Voice,Not reported
+18,Speech (read speech: predefined poems),Speech (read speech: predefined poems),Speech,Reading / sentence production
+19,Speech (picture description),Speech (picture description),Speech,Picture description
+21,Voice (sustained phonation /a/),Voice (sustained phonation /a/),Voice,Sustained phonation
+23,Speech (semi-structured conversational interview),Speech (semi-structured conversational interview),Speech,Clinical/conversational interview
+32,Snoring sounds (overnight monitoring),Snoring sounds (overnight monitoring),Snoring sounds,Overnight monitoring
+37,Voice (sustained phonation),Voice (sustained phonation),Voice,Sustained phonation
+51,Cough (voluntary and spontaneous cough),Cough (voluntary and spontaneous cough),Cough,Spontaneous cough
+52,Voice (phonation task not reported),Voice (phonation task not reported),Voice,Not reported
+55,Speech (isolated word repetition: 25 Spanish words),Speech (isolated word repetition: 25 Spanish words),Speech,Word repetition / isolated words
+57,Cough (task not reported); Breathing sounds (task not reported),Cough (task not reported),Cough,Not reported
+57,Cough (task not reported); Breathing sounds (task not reported),Breathing sounds (task not reported),Breathing sounds,Not reported
+59,Voice (sustained phonation),Voice (sustained phonation),Voice,Sustained phonation
+60,"Voice (sustained phonation: /ɑ:/, /ɜ:/, /i:/, /o:/, /u:/)","Voice (sustained phonation: /ɑ:/, /ɜ:/, /i:/, /o:/, /u:/)",Voice,Sustained phonation
+77,Cough (task not reported),Cough (task not reported),Cough,Not reported
+78,Speech (sentence production: predefined sentences),Speech (sentence production: predefined sentences),Speech,Reading / sentence production
+110,Speech (running speech); Voice (phonation task),Speech (running speech),Speech,Spontaneous/conversational speech
+110,Speech (running speech); Voice (phonation task),Voice (phonation task),Voice,Sustained phonation
+111,Voice (sustained phonation /a/); Speech (running speech),Voice (sustained phonation /a/),Voice,Sustained phonation
+111,Voice (sustained phonation /a/); Speech (running speech),Speech (running speech),Speech,Spontaneous/conversational speech
+121,Voice (sustained phonation /a/),Voice (sustained phonation /a/),Voice,Sustained phonation
+123,Cough (continuous monitoring),Cough (continuous monitoring),Cough,Continuous monitoring
+131,Voice (sustained phonation /e/); Speech (read sentence); Cough (voluntary cough),Voice (sustained phonation /e/),Voice,Sustained phonation
+131,Voice (sustained phonation /e/); Speech (read sentence); Cough (voluntary cough),Speech (read sentence),Speech,Reading / sentence production
+131,Voice (sustained phonation /e/); Speech (read sentence); Cough (voluntary cough),Cough (voluntary cough),Cough,Elicited cough
+138,Breathing sounds (shallow breathing); Breathing sounds (deep breathing),Breathing sounds (shallow breathing),Breathing sounds,Breathing manoeuvre
+138,Breathing sounds (shallow breathing); Breathing sounds (deep breathing),Breathing sounds (deep breathing),Breathing sounds,Breathing manoeuvre
+139,Speech (read speech: predefined poems),Speech (read speech: predefined poems),Speech,Reading / sentence production
+142,Speech (natural telephone conversations),Speech (natural telephone conversations),Speech,Spontaneous/conversational speech
+151,Voice (task not reported),Voice (task not reported),Voice,Not reported
+154,Cough (continuous monitoring),Cough (continuous monitoring),Cough,Continuous monitoring
+157,Voice (sustained phonation),Voice (sustained phonation),Voice,Sustained phonation
+161,"Voice (sustained phonation: /a/, /o/, /mm/)","Voice (sustained phonation: /a/, /o/, /mm/)",Voice,Sustained phonation
+162,Respiratory sounds (lung auscultation),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+165,Cough (task not reported); Breathing sounds (task not reported),Cough (task not reported),Cough,Not reported
+165,Cough (task not reported); Breathing sounds (task not reported),Breathing sounds (task not reported),Breathing sounds,Not reported
+172,Respiratory sounds (lung auscultation),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+176,Speech (acted emotional speech),Speech (acted emotional speech),Speech,Emotion-related speech task
+177,Respiratory sounds (lung auscultation),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+178,Respiratory sounds (lung auscultation); Cough (task not reported),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+178,Respiratory sounds (lung auscultation); Cough (task not reported),Cough (task not reported),Cough,Not reported
+191,Cough (task not reported),Cough (task not reported),Cough,Not reported
+192,Speech (task not reported),Speech (task not reported),Speech,Not reported
+194,"Voice (sustained phonation: vowels); Speech (isolated words, sentence reading, spontaneous speech)",Voice (sustained phonation: vowels),Voice,Sustained phonation
+194,"Voice (sustained phonation: vowels); Speech (isolated words, sentence reading, spontaneous speech)","Speech (isolated words, sentence reading, spontaneous speech)",Speech,Spontaneous/conversational speech
+194,"Voice (sustained phonation: vowels); Speech (isolated words, sentence reading, spontaneous speech)","Speech (isolated words, sentence reading, spontaneous speech)",Speech,Reading / sentence production
+194,"Voice (sustained phonation: vowels); Speech (isolated words, sentence reading, spontaneous speech)","Speech (isolated words, sentence reading, spontaneous speech)",Speech,Word repetition / isolated words
+197,Cough (spontaneous cough),Cough (spontaneous cough),Cough,Spontaneous cough
+208,Respiratory sounds (lung auscultation),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+211,Respiratory sounds (lung auscultation),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+222,Breathing sounds (overnight monitoring); Snoring sounds (overnight monitoring),Breathing sounds (overnight monitoring),Breathing sounds,Overnight monitoring
+222,Breathing sounds (overnight monitoring); Snoring sounds (overnight monitoring),Snoring sounds (overnight monitoring),Snoring sounds,Overnight monitoring
+228,Speech (continuous speech); Voice (sustained phonation),Speech (continuous speech),Speech,Spontaneous/conversational speech
+228,Speech (continuous speech); Voice (sustained phonation),Voice (sustained phonation),Voice,Sustained phonation
+230,Voice (sustained phonation),Voice (sustained phonation),Voice,Sustained phonation
+232,Snoring sounds (overnight monitoring),Snoring sounds (overnight monitoring),Snoring sounds,Overnight monitoring
+234,Breathing sounds (task not reported),Breathing sounds (task not reported),Breathing sounds,Not reported
+235,Voice (task not reported),Voice (task not reported),Voice,Not reported
+240,"Voice (sustained phonation: /i/, /m/, /a/); Speech (standard reading passage)","Voice (sustained phonation: /i/, /m/, /a/)",Voice,Sustained phonation
+240,"Voice (sustained phonation: /i/, /m/, /a/); Speech (standard reading passage)",Speech (standard reading passage),Speech,Reading / sentence production
+249,"Voice (sustained phonation: /a/, /e/, /i/, /o/, /u/); Speech (consonant articulation; oral diadochokinesis: /pa-ta-ka/)","Voice (sustained phonation: /a/, /e/, /i/, /o/, /u/)",Voice,Sustained phonation
+249,"Voice (sustained phonation: /a/, /e/, /i/, /o/, /u/); Speech (consonant articulation; oral diadochokinesis: /pa-ta-ka/)",Speech (consonant articulation; oral diadochokinesis: /pa-ta-ka/),Speech,Articulation / diadochokinesis
+252,Speech (clinical interview),Speech (clinical interview),Speech,Clinical/conversational interview
+257,"Non-speech sounds (children vocalisations: crying, laughing, conversation, screaming); Non-speech sounds (environmental sounds: clapping, daily activities)","Non-speech sounds (children vocalisations: crying, laughing, conversation, screaming)",Non-speech sounds,Vocalisation recording
+257,"Non-speech sounds (children vocalisations: crying, laughing, conversation, screaming); Non-speech sounds (environmental sounds: clapping, daily activities)","Non-speech sounds (environmental sounds: clapping, daily activities)",Non-speech sounds,Environmental sound recording
+260,Voice (responses to three emotionally neutral questions),Voice (responses to three emotionally neutral questions),Voice,Question-response task
+264,Cough (heavy cough); Breathing sounds (deep breathing); Speech (counting speech),Cough (heavy cough),Cough,Elicited cough
+264,Cough (heavy cough); Breathing sounds (deep breathing); Speech (counting speech),Breathing sounds (deep breathing),Breathing sounds,Breathing manoeuvre
+264,Cough (heavy cough); Breathing sounds (deep breathing); Speech (counting speech),Speech (counting speech),Speech,Counting task
+266,Breathing sounds (normal breathing; deep breathing; heavy breathing),Breathing sounds (normal breathing; deep breathing; heavy breathing),Breathing sounds,Breathing manoeuvre
+270,Speech (responses to spoken questions),Speech (responses to spoken questions),Speech,Question-response task
+271,Snoring sounds (overnight monitoring),Snoring sounds (overnight monitoring),Snoring sounds,Overnight monitoring
+278,"Non-speech sounds (overnight monitoring: cough, laugh, scream, sneeze, snore, sniffle, farting)","Non-speech sounds (overnight monitoring: cough, laugh, scream, sneeze, snore, sniffle, farting)",Non-speech sounds,Overnight monitoring
+279,Snoring sounds (overnight monitoring),Snoring sounds (overnight monitoring),Snoring sounds,Overnight monitoring
+281,Speech (emotional speech),Speech (emotional speech),Speech,Emotion-related speech task
+291,"Breathing sounds (deep breathing; shallow breathing); Cough (heavy cough; shallow cough); Speech (fast counting; normal counting); Voice (sustained phonation: /A/, /E/, /O/)",Breathing sounds (deep breathing; shallow breathing),Breathing sounds,Breathing manoeuvre
+291,"Breathing sounds (deep breathing; shallow breathing); Cough (heavy cough; shallow cough); Speech (fast counting; normal counting); Voice (sustained phonation: /A/, /E/, /O/)",Cough (heavy cough; shallow cough),Cough,Elicited cough
+291,"Breathing sounds (deep breathing; shallow breathing); Cough (heavy cough; shallow cough); Speech (fast counting; normal counting); Voice (sustained phonation: /A/, /E/, /O/)",Speech (fast counting; normal counting),Speech,Counting task
+291,"Breathing sounds (deep breathing; shallow breathing); Cough (heavy cough; shallow cough); Speech (fast counting; normal counting); Voice (sustained phonation: /A/, /E/, /O/)","Voice (sustained phonation: /A/, /E/, /O/)",Voice,Sustained phonation
+292,Voice (sustained phonation),Voice (sustained phonation),Voice,Sustained phonation
+295,Respiratory sounds (lung auscultation),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+304,Voice (sustained phonation),Voice (sustained phonation),Voice,Sustained phonation
+305,Cough (task not reported); Breathing sounds (task not reported); Voice (task not reported),Cough (task not reported),Cough,Not reported
+305,Cough (task not reported); Breathing sounds (task not reported); Voice (task not reported),Breathing sounds (task not reported),Breathing sounds,Not reported
+305,Cough (task not reported); Breathing sounds (task not reported); Voice (task not reported),Voice (task not reported),Voice,Not reported
+308,Cough (induced coughing); Breathing sounds (breathing cycles); Voice (phrase recitation),Cough (induced coughing),Cough,Elicited cough
+308,Cough (induced coughing); Breathing sounds (breathing cycles); Voice (phrase recitation),Breathing sounds (breathing cycles),Breathing sounds,Breathing manoeuvre
+308,Cough (induced coughing); Breathing sounds (breathing cycles); Voice (phrase recitation),Voice (phrase recitation),Voice,Phrase recitation
+312,Cough (voluntary cough); Breathing sounds (deep breathing),Cough (voluntary cough),Cough,Elicited cough
+312,Cough (voluntary cough); Breathing sounds (deep breathing),Breathing sounds (deep breathing),Breathing sounds,Breathing manoeuvre
+320,Respiratory sounds (lung auscultation),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+328,Breathing sounds (overnight monitoring); Snoring sounds (overnight monitoring),Breathing sounds (overnight monitoring),Breathing sounds,Overnight monitoring
+328,Breathing sounds (overnight monitoring); Snoring sounds (overnight monitoring),Snoring sounds (overnight monitoring),Snoring sounds,Overnight monitoring
+336,Respiratory sounds (tracheal breathing monitoring),Respiratory sounds (tracheal breathing monitoring),Respiratory sounds,Respiratory monitoring
+359,Cough (task not reported),Cough (task not reported),Cough,Not reported
+363,Voice (sustained phonation /a/),Voice (sustained phonation /a/),Voice,Sustained phonation
+365,Speech (Semantic Verbal Fluency task; one-minute animal naming task).,Speech (Semantic Verbal Fluency task; one-minute animal naming task),Speech,Semantic verbal fluency
+367,Speech (mood-induction task),Speech (mood-induction task),Speech,Emotion-related speech task
+374,Speech (verbal learning recall: Dutch 15-Word Verbal Learning Test),Speech (verbal learning recall: Dutch 15-Word Verbal Learning Test),Speech,Verbal recall
+380,Respiratory sounds (lung auscultation),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+381,"Speech (conversational speech: natural conversations and telephone calls; pause words ""em"" and ""ah"")","Speech (conversational speech: natural conversations and telephone calls; pause words ""em"" and ""ah"")",Speech,Spontaneous/conversational speech
+382,Breathing sounds (passive respiratory monitoring); Cough (spontaneous cough); Non-speech sounds (spontaneous throat clearing),Breathing sounds (passive respiratory monitoring),Breathing sounds,Respiratory monitoring
+382,Breathing sounds (passive respiratory monitoring); Cough (spontaneous cough); Non-speech sounds (spontaneous throat clearing),Cough (spontaneous cough),Cough,Spontaneous cough
+382,Breathing sounds (passive respiratory monitoring); Cough (spontaneous cough); Non-speech sounds (spontaneous throat clearing),Non-speech sounds (spontaneous throat clearing),Non-speech sounds,Throat-clearing task
+394,Cough (voluntary cough),Cough (voluntary cough),Cough,Elicited cough
+398,Respiratory sounds (lung auscultation),Respiratory sounds (lung auscultation),Respiratory sounds,Lung auscultation
+400,Breathing sounds (task not reported); Cough (voluntary cough); Speech (task not reported),Breathing sounds (task not reported),Breathing sounds,Not reported
+400,Breathing sounds (task not reported); Cough (voluntary cough); Speech (task not reported),Cough (voluntary cough),Cough,Elicited cough
+400,Breathing sounds (task not reported); Cough (voluntary cough); Speech (task not reported),Speech (task not reported),Speech,Not reported
+402,Respiratory sounds (task not reported),Respiratory sounds (task not reported),Respiratory sounds,Not reported
+403,Respiratory sounds (lung auscultation: Velcro crackles),Respiratory sounds (lung auscultation: Velcro crackles),Respiratory sounds,Lung auscultation
+416,Speech (emotional speech: sentence reading),Speech (emotional speech: sentence reading),Speech,Emotion-related speech task
+416,Speech (emotional speech: sentence reading),Speech (emotional speech: sentence reading),Speech,Reading / sentence production
+418,Speech (clinical interview),Speech (clinical interview),Speech,Clinical/conversational interview
+430,"Speech (articulation tasks: non-word articulation, digit pronunciation, international radio alphabet, sentence reading)","Speech (articulation tasks: non-word articulation, digit pronunciation, international radio alphabet, sentence reading)",Speech,Reading / sentence production
+430,"Speech (articulation tasks: non-word articulation, digit pronunciation, international radio alphabet, sentence reading)","Speech (articulation tasks: non-word articulation, digit pronunciation, international radio alphabet, sentence reading)",Speech,Articulation / diadochokinesis
+431,Speech (picture description: Cookie Theft task); Speech (semantic verbal fluency),Speech (picture description: Cookie Theft task),Speech,Picture description
+431,Speech (picture description: Cookie Theft task); Speech (semantic verbal fluency),Speech (semantic verbal fluency),Speech,Semantic verbal fluency
+444,Cough (continuous monitoring),Cough (continuous monitoring),Cough,Continuous monitoring
+445,Voice (sustained phonation /a/),Voice (sustained phonation /a/),Voice,Sustained phonation
+446,"Speech (overt speech: vowels, command words, phonemes, words)","Speech (overt speech: vowels, command words, phonemes, words)",Speech,Structured speech production
+471,Voice (sustained phonation /a/),Voice (sustained phonation /a/),Voice,Sustained phonation
+472,Speech (read speech),Speech (read speech),Speech,Reading / sentence production

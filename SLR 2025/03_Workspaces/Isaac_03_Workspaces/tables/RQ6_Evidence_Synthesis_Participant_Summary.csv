@@ -1,0 +1,7 @@
+﻿Validation independence,Deployment maturity,Total studies,Studies with participant count,Studies without participant count,Participant count coverage (%),Minimum,Q1,Median,Q3,IQR,Maximum
+Not explicitly subject-independent,Concept validation,36,13,23,36.11111111111111,15,31.0,50.0,126.0,95.0,2239
+Not explicitly subject-independent,Pilot deployment,17,11,6,64.70588235294117,15,37.0,75.0,119.5,82.5,144
+Subject-independent evaluation,Functional prototype,5,2,3,40.0,15,39.75,64.5,89.25,49.5,114
+Subject-independent evaluation,Pilot deployment,4,1,3,25.0,68,68.0,68.0,68.0,0.0,68
+Not explicitly subject-independent,Functional prototype,23,7,16,30.434782608695656,31,31.5,50.0,126.0,94.5,248
+Subject-independent evaluation,Concept validation,7,6,1,85.71428571428571,37,95.0,188.5,292.5,197.5,1411

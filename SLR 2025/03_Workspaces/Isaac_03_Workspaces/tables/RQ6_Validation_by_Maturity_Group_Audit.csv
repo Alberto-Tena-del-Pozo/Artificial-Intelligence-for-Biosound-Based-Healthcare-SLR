@@ -1,0 +1,7 @@
+﻿Deployment maturity,Validation independence,Group studies,Percentage of corpus,Observed validation-strategy categories,Study–strategy memberships,Study IDs,Complete group coverage,Strategy frequencies verified,Reference correspondence verified,Previous synthesis correspondence,Integrity status
+Concept validation,Not explicitly subject-independent,36,39.130434782608695,5,49,"2, 10, 13, 37, 52, 57, 77, 110, 121, 157, 176, 177, 178, 192, 194, 228, 230, 234, 235, 249, 271, 278, 279, 291, 295, 304, 305, 336, 380, 398, 402, 418, 430, 431, 444, 471",True,True,True,True,PASS
+Concept validation,Subject-independent evaluation,7,7.608695652173914,4,11,"55, 131, 138, 264, 445, 446, 472",True,True,True,True,PASS
+Functional prototype,Not explicitly subject-independent,23,25.0,5,29,"51, 59, 78, 111, 151, 162, 172, 191, 197, 211, 222, 232, 257, 281, 320, 328, 359, 363, 382, 394, 400, 403, 416",True,True,True,True,PASS
+Functional prototype,Subject-independent evaluation,5,5.434782608695652,3,8,"18, 19, 21, 123, 252",True,True,True,True,PASS
+Pilot deployment,Not explicitly subject-independent,17,18.478260869565215,4,24,"9, 11, 32, 60, 139, 142, 154, 161, 260, 270, 292, 308, 312, 365, 367, 374, 381",True,True,True,True,PASS
+Pilot deployment,Subject-independent evaluation,4,4.3478260869565215,3,8,"23, 165, 240, 266",True,True,True,True,PASS

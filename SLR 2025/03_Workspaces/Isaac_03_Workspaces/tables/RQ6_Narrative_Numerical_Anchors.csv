@@ -1,0 +1,30 @@
+﻿Analytical dimension,Category,n,Percentage of corpus,Denominator,Representation
+Validation strategy,Hold-out validation,58,63.04347826086957,92,Multi-label
+Validation strategy,Cross-validation,46,50.0,92,Multi-label
+Validation strategy,External validation,12,13.043478260869565,92,Multi-label
+Validation strategy,Federated or distributed validation,5,5.434782608695652,92,Multi-label
+Validation strategy,Temporal or longitudinal validation,2,2.1739130434782608,92,Multi-label
+Validation strategy,Not reported,6,6.521739130434782,92,Multi-label
+Validation independence,Subject-independent evaluation,16,17.391304347826086,92,Single-label
+Validation independence,Not explicitly subject-independent,76,82.6086956521739,92,Single-label
+ML metric,Accuracy,71,77.17391304347827,92,Multi-label
+ML metric,Sensitivity,66,71.73913043478261,92,Multi-label
+ML metric,F-score,54,58.69565217391305,92,Multi-label
+ML metric,Precision,47,51.08695652173913,92,Multi-label
+ML metric,Specificity,37,40.21739130434783,92,Multi-label
+ML metric,AUC,33,35.869565217391305,92,Multi-label
+ML metric,Other classification metrics,9,9.782608695652174,92,Multi-label
+ML metric,Matthews correlation coefficient (MCC),6,6.521739130434782,92,Multi-label
+ML metric,MAE,4,4.3478260869565215,92,Multi-label
+ML metric,RMSE,4,4.3478260869565215,92,Multi-label
+ML metric,Balanced accuracy,3,3.260869565217391,92,Multi-label
+ML metric,MSE,2,2.1739130434782608,92,Multi-label
+ML metric,Correlation coefficient,1,1.0869565217391304,92,Multi-label
+ML metric,R-squared,1,1.0869565217391304,92,Multi-label
+Participant reporting status,Reported — exact,40,43.47826086956522,92,Single-label
+Participant reporting status,Reported — complex,29,31.521739130434785,92,Single-label
+Participant reporting status,Not reported,23,25.0,92,Single-label
+Study design,Experimental study,78,84.78260869565217,92,Multi-label
+Study design,Clinical study,14,15.217391304347828,92,Multi-label
+Study design,Longitudinal,8,8.695652173913043,92,Multi-label
+Study design,Multi-centre,4,4.3478260869565215,92,Multi-label

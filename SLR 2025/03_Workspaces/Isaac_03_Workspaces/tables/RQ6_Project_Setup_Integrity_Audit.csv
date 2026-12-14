@@ -1,0 +1,2 @@
+﻿Expected studies,Analytical corpus,Unique Study IDs,Loaded analytical datasets,Study-level datasets,Multi-label datasets,Data-preparation checks,Data-preparation integrity verified,Exact corpus correspondence verified,Analytical representations verified,Categorised taxonomies verified,Master correspondence verified,Obsolete analytical variables absent,Excluded Study ID 208 absent,Integrity status
+92,92,92,9,4,5,102,True,True,True,True,True,True,True,PASS

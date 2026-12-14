@@ -1,0 +1,11 @@
+﻿Deployment maturity,Real-time capability,Group studies,Percentage of corpus,Computational outcomes reported,Computational outcomes not reported,Computational outcomes reported (%),Computational outcomes not reported (%),Study IDs,Exact group membership verified,Aggregated categories verified,Supporting reference labels verified,Integrity status
+Concept validation,"Claimed, not demonstrated",17,18.478260869565215,5,12,29.411764705882355,70.58823529411765,"2, 10, 57, 77, 110, 121, 131, 138, 192, 230, 264, 271, 278, 279, 291, 430, 445",True,True,True,PASS
+Concept validation,Computational real-time demonstrated,14,15.217391304347828,14,0,100.0,0.0,"13, 37, 52, 55, 157, 176, 177, 235, 295, 402, 418, 444, 446, 471",True,True,True,PASS
+Concept validation,Not reported,12,13.043478260869565,6,6,50.0,50.0,"178, 194, 228, 234, 249, 304, 305, 336, 380, 398, 431, 472",True,True,True,PASS
+Functional prototype,"Claimed, not demonstrated",10,10.869565217391305,1,9,10.0,90.0,"51, 78, 162, 172, 197, 222, 232, 257, 359, 363",True,True,True,PASS
+Functional prototype,Computational real-time demonstrated,9,9.782608695652174,9,0,100.0,0.0,"59, 123, 151, 191, 211, 281, 320, 382, 416",True,True,True,PASS
+Functional prototype,Not reported,9,9.782608695652174,2,7,22.22222222222222,77.77777777777779,"18, 19, 21, 111, 252, 328, 394, 400, 403",True,True,True,PASS
+Pilot deployment,"Claimed, not demonstrated",4,4.3478260869565215,2,2,50.0,50.0,"9, 23, 32, 165",True,True,True,PASS
+Pilot deployment,Computational real-time demonstrated,4,4.3478260869565215,4,0,100.0,0.0,"11, 60, 292, 312",True,True,True,PASS
+Pilot deployment,Operational real-time demonstrated,1,1.0869565217391304,1,0,100.0,0.0,266,True,True,True,PASS
+Pilot deployment,Not reported,12,13.043478260869565,2,10,16.666666666666664,83.33333333333334,"139, 142, 154, 161, 240, 260, 270, 308, 365, 367, 374, 381",True,True,True,PASS

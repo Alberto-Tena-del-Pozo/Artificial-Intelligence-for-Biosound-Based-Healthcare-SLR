@@ -1,0 +1,11 @@
+﻿Deployment maturity,Real-time capability,Expected studies,Recorded studies,Targeted disorder categories,Total disorder memberships,Unique reference labels,Study IDs,Cross-tabulation frequency verified,Disorder frequencies verified,Disorder-specific references verified,Integrity status
+Concept validation,"Claimed, not demonstrated",17,17,10,18,17,"2, 10, 57, 77, 110, 121, 131, 138, 192, 230, 264, 271, 278, 279, 291, 430, 445",True,True,True,PASS
+Concept validation,Computational real-time demonstrated,14,14,8,15,14,"13, 37, 52, 55, 157, 176, 177, 235, 295, 402, 418, 444, 446, 471",True,True,True,PASS
+Concept validation,Not reported,12,12,16,24,12,"178, 194, 228, 234, 249, 304, 305, 336, 380, 398, 431, 472",True,True,True,PASS
+Functional prototype,"Claimed, not demonstrated",10,10,14,16,10,"51, 78, 162, 172, 197, 222, 232, 257, 359, 363",True,True,True,PASS
+Functional prototype,Computational real-time demonstrated,9,9,10,15,9,"59, 123, 151, 191, 211, 281, 320, 382, 416",True,True,True,PASS
+Functional prototype,Not reported,9,9,12,15,9,"18, 19, 21, 111, 252, 328, 394, 400, 403",True,True,True,PASS
+Pilot deployment,"Claimed, not demonstrated",4,4,7,7,4,"9, 23, 32, 165",True,True,True,PASS
+Pilot deployment,Computational real-time demonstrated,4,4,2,4,4,"11, 60, 292, 312",True,True,True,PASS
+Pilot deployment,Operational real-time demonstrated,1,1,2,2,1,266,True,True,True,PASS
+Pilot deployment,Not reported,12,12,12,17,12,"139, 142, 154, 161, 240, 260, 270, 308, 365, 367, 374, 381",True,True,True,PASS

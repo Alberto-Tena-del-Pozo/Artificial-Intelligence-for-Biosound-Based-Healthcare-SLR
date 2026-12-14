@@ -1,0 +1,29 @@
+﻿Feature set standardized,Feature set analytical,Categorisation action,Categorisation rationale,Standardised n,Standardised %,Observed,Included in analytical synthesis,Study_IDs
+BFCCs,Other cepstral features,Grouped,Grouped with other cepstral representations.,1,1.0869565217391304,True,True,403
+Cepstral features,Other cepstral features,Grouped,Generic cepstral descriptors not explicitly identified as MFCCs.,1,1.0869565217391304,True,True,131
+Chroma features,Chroma features,Retained,Existing standardised designation retained.,6,6.521739130434782,True,True,"165, 192, 235, 367, 418, 472"
+Cochleagram representations,Cochleagram representations,Retained,Existing standardised designation retained.,1,1.0869565217391304,True,True,308
+Deep embeddings,Deep embeddings,Retained,Existing standardised designation retained.,3,3.260869565217391,True,True,"222, 308, 445"
+Dysphonia-related biomarkers,Excluded as redundant,Excluded as redundant,Excluded as an independent analytical category because the underlying features are represented by phonatory and nonlinear acoustic feature categories.,3,3.260869565217391,True,False,"52, 59, 230"
+Fourier–Bessel Series Expansion coefficients,Fourier–Bessel Series Expansion coefficients,Retained,Specific designation retained because the extracted information does not establish a more general representation category.,1,1.0869565217391304,True,True,178
+GFCCs,Other cepstral features,Grouped,Grouped with other cepstral representations.,1,1.0869565217391304,True,True,403
+GTCCs,Other cepstral features,Grouped,Grouped with other cepstral representations.,2,2.1739130434782608,True,True,"18, 139"
+Hilbert–Huang Spectrum representations,Hilbert–Huang Spectrum representations,Retained,Existing standardised designation retained.,0,0.0,False,True,
+LPC features,Spectral features,Grouped,Assigned to spectral features based on conventional LPC spectral-envelope modelling. The specific LPC implementation is not established by the extraction.,1,1.0869565217391304,True,True,11
+LPC-derived cepstral coefficients,Other cepstral features,Grouped,Grouped according to their cepstral representation.,1,1.0869565217391304,True,True,55
+Linguistic features,Linguistic features,Retained,Existing standardised designation retained.,3,3.260869565217391,True,True,"19, 365, 374"
+MFCCs,MFCCs,Retained,Retained independently because of its relevance to the characterisation of biosound-processing methods.,48,52.17391304347826,True,True,"2, 11, 18, 19, 21, 32, 51, 55, 77, 78, 131, 138, 139, 161, 165, 172, 176, 177, 178, 191, 192, 211, 234, 235, 240, 249, 252, 257, 260, 266, 278, 279, 281, 291, 295, 305, 320, 328, 367, 394, 400, 402, 403, 430, 444, 446, 471, 472"
+Mel-spectrograms,Mel-spectrograms,Retained,Retained separately because of the explicitly reported Mel-scaled frequency representation.,20,21.73913043478261,True,True,"9, 10, 11, 51, 121, 123, 131, 178, 194, 211, 264, 279, 295, 308, 320, 398, 400, 402, 418, 444"
+Nonlinear acoustic features,Nonlinear acoustic features,Retained,Existing standardised designation retained.,15,16.304347826086957,True,True,"21, 37, 52, 55, 59, 60, 110, 111, 138, 230, 249, 292, 363, 445, 471"
+Not reported,Not reported,Retained,Retained as an exclusive reporting-status category.,1,1.0869565217391304,True,True,304
+Phonatory features,Phonatory features,Retained,Existing standardised designation retained.,22,23.91304347826087,True,True,"19, 21, 23, 37, 52, 55, 59, 60, 110, 111, 131, 157, 228, 230, 249, 292, 363, 400, 416, 431, 445, 471"
+Prosodic features,Prosodic features,Retained,Existing standardised designation retained.,22,23.91304347826087,True,True,"18, 19, 23, 55, 60, 110, 111, 131, 139, 142, 157, 228, 249, 252, 260, 270, 292, 363, 416, 431, 471, 472"
+Raw waveforms,Raw waveforms,Retained,Existing standardised designation retained.,6,6.521739130434782,True,True,"138, 271, 380, 381, 382, 403"
+Spectral features,Spectral features,Retained,Existing standardised designation retained.,25,27.173913043478258,True,True,"18, 32, 55, 123, 131, 138, 139, 157, 162, 192, 211, 228, 235, 249, 257, 278, 291, 295, 320, 328, 359, 367, 400, 431, 472"
+Spectrograms,Spectrograms,Retained,Retained separately from explicitly reported Mel-spectrograms. The generic label does not establish a particular frequency scale.,11,11.956521739130435,True,True,"121, 151, 178, 197, 211, 279, 312, 320, 336, 400, 416"
+Statistical features,Statistical features,Retained,Existing standardised designation retained.,0,0.0,False,True,
+Temporal features,Temporal features,Retained,Existing standardised designation retained.,31,33.69565217391305,True,True,"21, 23, 32, 55, 123, 131, 138, 154, 162, 192, 211, 232, 235, 249, 252, 257, 260, 270, 278, 281, 291, 295, 320, 328, 365, 367, 381, 416, 431, 444, 472"
+Unspecified acoustic feature set (126 features),Unspecified acoustic features,Grouped,The number of features does not establish their mathematical or acoustic nature.,0,0.0,False,True,
+Unspecified acoustic features,Unspecified acoustic features,Retained,"Retained as an insufficiently specified acoustic feature category, distinct from Not reported.",3,3.260869565217391,True,True,"13, 57, 154"
+Wavelet Scattering Transform coefficients,Wavelet-based representations,Grouped,Grouped with wavelet-based representations while preserving the detailed scattering-transform descriptor.,1,1.0869565217391304,True,True,18
+Wavelet representations,Wavelet-based representations,Grouped,Grouped according to their wavelet-based representation.,5,5.434782608695652,True,True,"139, 162, 211, 235, 249"

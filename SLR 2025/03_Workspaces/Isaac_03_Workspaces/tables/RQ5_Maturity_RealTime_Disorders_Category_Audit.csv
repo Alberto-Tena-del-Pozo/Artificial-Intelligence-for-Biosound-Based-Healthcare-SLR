@@ -1,0 +1,94 @@
+﻿Deployment maturity,Real-time capability,Targeted disorder,Group studies,Studies reporting disorder,Percentage within group,Percentage of corpus,Study IDs,Supporting references,Unique reference labels,Integrity status
+Concept validation,"Claimed, not demonstrated",COVID-19,17,7,41.17647058823529,7.608695652173914,"2, 57, 77, 131, 138, 264, 291",Alkhodari and Khandoker (2022); Aly et al. (2022); Chetupalli et al. (2023); Costantini et al. (2022); Gökcen et al. (2021); Jayachitra et al. (2021); Jiao (2024),7,PASS
+Concept validation,"Claimed, not demonstrated",Parkinson’s disease,17,3,17.647058823529413,3.260869565217391,"110, 230, 445",Harimoorthy and Thangavelu (2021); Junior et al. (2026); Raza et al. (2021),3,PASS
+Concept validation,"Claimed, not demonstrated",Depression,17,1,5.88235294117647,1.0869565217391304,192,Patil et al. (2024),1,PASS
+Concept validation,"Claimed, not demonstrated",Dysarthria,17,1,5.88235294117647,1.0869565217391304,430,Ain et al. (2026),1,PASS
+Concept validation,"Claimed, not demonstrated",Nocturnal sleep sounds,17,1,5.88235294117647,1.0869565217391304,278,Pandey et al. (2024),1,PASS
+Concept validation,"Claimed, not demonstrated",Sleep staging,17,1,5.88235294117647,1.0869565217391304,271,Lin et al. (2025),1,PASS
+Concept validation,"Claimed, not demonstrated",Sleep-disordered breathing,17,1,5.88235294117647,1.0869565217391304,271,Lin et al. (2025),1,PASS
+Concept validation,"Claimed, not demonstrated",Snoring,17,1,5.88235294117647,1.0869565217391304,279,Kiruthika and Prakash (2025),1,PASS
+Concept validation,"Claimed, not demonstrated",Stress,17,1,5.88235294117647,1.0869565217391304,10,Singh et al. (2022),1,PASS
+Concept validation,"Claimed, not demonstrated",Voice pathology,17,1,5.88235294117647,1.0869565217391304,121,Muhammad and Alhussein (2021),1,PASS
+Concept validation,Computational real-time demonstrated,Parkinson’s disease,14,7,50.0,7.608695652173914,"13, 37, 52, 55, 157, 235, 471",Abirami and Karthikeyan (2023); Amato et al. (2021); Anter et al. (2023); Guo and Tao (2026); Hamad et al. (2025); Pragadeeswaran and Kannimuthu (2025); Saleh et al. (2024),7,PASS
+Concept validation,Computational real-time demonstrated,Chronic obstructive pulmonary disease,14,2,14.285714285714285,2.1739130434782608,"295, 402",Jabbar et al. (2025); Jabbar et al. (2026),2,PASS
+Concept validation,Computational real-time demonstrated,Assistive communication,14,1,7.142857142857142,1.0869565217391304,446,Das et al. (2025),1,PASS
+Concept validation,Computational real-time demonstrated,Asthma,14,1,7.142857142857142,1.0869565217391304,177,Abadade et al. (2024),1,PASS
+Concept validation,Computational real-time demonstrated,Depression,14,1,7.142857142857142,1.0869565217391304,418,Wang et al. (2026),1,PASS
+Concept validation,Computational real-time demonstrated,Emotion recognition,14,1,7.142857142857142,1.0869565217391304,176,Uddin and Nilsson (2020),1,PASS
+Concept validation,Computational real-time demonstrated,Pneumonia,14,1,7.142857142857142,1.0869565217391304,444,Ibam and Oluwagbemi (2026),1,PASS
+Concept validation,Computational real-time demonstrated,Speech impairment,14,1,7.142857142857142,1.0869565217391304,446,Das et al. (2025),1,PASS
+Concept validation,Not reported,Parkinson’s disease,12,5,41.66666666666667,5.434782608695652,"194, 228, 249, 304, 472",Altalbe and Javed (2023); Jeong et al. (2024); Pratihar and Sankar (2025); Quan et al. (2025); Torghabeh et al. (2026),5,PASS
+Concept validation,Not reported,Asthma,12,2,16.666666666666664,2.1739130434782608,"178, 398",Kumar et al. (2025); Shaikh et al. (2023),2,PASS
+Concept validation,Not reported,COVID-19,12,2,16.666666666666664,2.1739130434782608,"234, 305",Al-Khaleefa et al. (2024); Thandu and Gera (2024),2,PASS
+Concept validation,Not reported,Chronic obstructive pulmonary disease,12,2,16.666666666666664,2.1739130434782608,"178, 398",Kumar et al. (2025); Shaikh et al. (2023),2,PASS
+Concept validation,Not reported,Pneumonia,12,2,16.666666666666664,2.1739130434782608,"178, 398",Kumar et al. (2025); Shaikh et al. (2023),2,PASS
+Concept validation,Not reported,Adventitious respiratory sounds,12,1,8.333333333333332,1.0869565217391304,380,Ali et al. (2024),1,PASS
+Concept validation,Not reported,Alzheimer’s disease,12,1,8.333333333333332,1.0869565217391304,431,Blazquez-Folch et al. (2025),1,PASS
+Concept validation,Not reported,Bronchiectasis,12,1,8.333333333333332,1.0869565217391304,178,Kumar et al. (2025),1,PASS
+Concept validation,Not reported,Bronchiolitis,12,1,8.333333333333332,1.0869565217391304,178,Kumar et al. (2025),1,PASS
+Concept validation,Not reported,Bronchitis,12,1,8.333333333333332,1.0869565217391304,398,Shaikh et al. (2023),1,PASS
+Concept validation,Not reported,Central sleep apnoea,12,1,8.333333333333332,1.0869565217391304,336,Saha et al. (2025),1,PASS
+Concept validation,Not reported,Heart failure,12,1,8.333333333333332,1.0869565217391304,398,Shaikh et al. (2023),1,PASS
+Concept validation,Not reported,Lower respiratory tract infection,12,1,8.333333333333332,1.0869565217391304,178,Kumar et al. (2025),1,PASS
+Concept validation,Not reported,Mild cognitive impairment,12,1,8.333333333333332,1.0869565217391304,431,Blazquez-Folch et al. (2025),1,PASS
+Concept validation,Not reported,Obstructive sleep apnoea,12,1,8.333333333333332,1.0869565217391304,336,Saha et al. (2025),1,PASS
+Concept validation,Not reported,Upper respiratory tract infection,12,1,8.333333333333332,1.0869565217391304,178,Kumar et al. (2025),1,PASS
+Functional prototype,"Claimed, not demonstrated",Chronic obstructive pulmonary disease,10,2,20.0,2.1739130434782608,"162, 172",Li et al. (2023); Sueaseenak et al. (2025),2,PASS
+Functional prototype,"Claimed, not demonstrated",Pneumonia,10,2,20.0,2.1739130434782608,"162, 172",Li et al. (2023); Sueaseenak et al. (2025),2,PASS
+Functional prototype,"Claimed, not demonstrated",Bronchiectasis,10,1,10.0,1.0869565217391304,172,Li et al. (2023),1,PASS
+Functional prototype,"Claimed, not demonstrated",Bronchiolitis,10,1,10.0,1.0869565217391304,172,Li et al. (2023),1,PASS
+Functional prototype,"Claimed, not demonstrated",COVID-19,10,1,10.0,1.0869565217391304,51,Imran et al. (2020),1,PASS
+Functional prototype,"Claimed, not demonstrated",Cough detection,10,1,10.0,1.0869565217391304,197,Ward et al. (2021),1,PASS
+Functional prototype,"Claimed, not demonstrated",Cough type classification,10,1,10.0,1.0869565217391304,359,Petrellis and Adam (2021),1,PASS
+Functional prototype,"Claimed, not demonstrated",Parkinson’s disease,10,1,10.0,1.0869565217391304,363,Sajal et al. (2020),1,PASS
+Functional prototype,"Claimed, not demonstrated",Respiratory disease,10,1,10.0,1.0869565217391304,162,Sueaseenak et al. (2025),1,PASS
+Functional prototype,"Claimed, not demonstrated",Sleep quality,10,1,10.0,1.0869565217391304,232,Saleem et al. (2020),1,PASS
+Functional prototype,"Claimed, not demonstrated",Snoring,10,1,10.0,1.0869565217391304,222,Torres et al. (2024),1,PASS
+Functional prototype,"Claimed, not demonstrated",Stress,10,1,10.0,1.0869565217391304,257,Kim et al. (2021),1,PASS
+Functional prototype,"Claimed, not demonstrated",Stroke,10,1,10.0,1.0869565217391304,78,Kim et al. (2023),1,PASS
+Functional prototype,"Claimed, not demonstrated",Upper respiratory tract infection,10,1,10.0,1.0869565217391304,172,Li et al. (2023),1,PASS
+Functional prototype,Computational real-time demonstrated,Chronic obstructive pulmonary disease,9,2,22.22222222222222,2.1739130434782608,"211, 320",Mahmood et al. (2024); Trong-Thanh et al. (2025),2,PASS
+Functional prototype,Computational real-time demonstrated,Emotion recognition,9,2,22.22222222222222,2.1739130434782608,"281, 416",Imran et al. (2025); Kim et al. (2025),2,PASS
+Functional prototype,Computational real-time demonstrated,Parkinson’s disease,9,2,22.22222222222222,2.1739130434782608,"59, 151",Khan et al. (2025); Majidinia el al. (2024),2,PASS
+Functional prototype,Computational real-time demonstrated,Pneumonia,9,2,22.22222222222222,2.1739130434782608,"211, 320",Mahmood et al. (2024); Trong-Thanh et al. (2025),2,PASS
+Functional prototype,Computational real-time demonstrated,Upper respiratory tract infection,9,2,22.22222222222222,2.1739130434782608,"211, 320",Mahmood et al. (2024); Trong-Thanh et al. (2025),2,PASS
+Functional prototype,Computational real-time demonstrated,Asthma,9,1,11.11111111111111,1.0869565217391304,382,Wu et al. (2023),1,PASS
+Functional prototype,Computational real-time demonstrated,Bronchiectasis,9,1,11.11111111111111,1.0869565217391304,320,Mahmood et al. (2024),1,PASS
+Functional prototype,Computational real-time demonstrated,Bronchitis,9,1,11.11111111111111,1.0869565217391304,211,Trong-Thanh et al. (2025),1,PASS
+Functional prototype,Computational real-time demonstrated,Cough detection,9,1,11.11111111111111,1.0869565217391304,123,Albini et al. (2025),1,PASS
+Functional prototype,Computational real-time demonstrated,Cough type classification,9,1,11.11111111111111,1.0869565217391304,191,Hoang et al. (2023),1,PASS
+Functional prototype,Not reported,Parkinson’s disease,9,3,33.33333333333333,3.260869565217391,"18, 21, 111",Carrón et al. (2021); Lauraitis et al. (2020); Nasser and Mahmood (2021),3,PASS
+Functional prototype,Not reported,Mild cognitive impairment,9,2,22.22222222222222,2.1739130434782608,"18, 19",Lauraitis et al. (2020); Yamada et al. (2023),2,PASS
+Functional prototype,Not reported,Adventitious respiratory sounds,9,1,11.11111111111111,1.0869565217391304,403,Diao et al. (2026),1,PASS
+Functional prototype,Not reported,Alzheimer’s disease,9,1,11.11111111111111,1.0869565217391304,19,Yamada et al. (2023),1,PASS
+Functional prototype,Not reported,COVID-19,9,1,11.11111111111111,1.0869565217391304,394,Ghani et al. (2024),1,PASS
+Functional prototype,Not reported,Cerebral palsy,9,1,11.11111111111111,1.0869565217391304,18,Lauraitis et al. (2020),1,PASS
+Functional prototype,Not reported,Dementia,9,1,11.11111111111111,1.0869565217391304,18,Lauraitis et al. (2020),1,PASS
+Functional prototype,Not reported,Depression,9,1,11.11111111111111,1.0869565217391304,252,Zhou et al. (2025),1,PASS
+Functional prototype,Not reported,Huntington’s disease,9,1,11.11111111111111,1.0869565217391304,18,Lauraitis et al. (2020),1,PASS
+Functional prototype,Not reported,Obstructive sleep apnoea,9,1,11.11111111111111,1.0869565217391304,328,Tiron et al. (2020),1,PASS
+Functional prototype,Not reported,Respiratory activity monitoring,9,1,11.11111111111111,1.0869565217391304,400,Suo et al. (2022),1,PASS
+Functional prototype,Not reported,Stroke-related impairment,9,1,11.11111111111111,1.0869565217391304,18,Lauraitis et al. (2020),1,PASS
+Pilot deployment,"Claimed, not demonstrated",Amyotrophic lateral sclerosis,4,1,25.0,1.0869565217391304,9,Migliorelli et al. (2023),1,PASS
+Pilot deployment,"Claimed, not demonstrated",Anxiety,4,1,25.0,1.0869565217391304,23,Cohen et al. (2023),1,PASS
+Pilot deployment,"Claimed, not demonstrated",Chronic obstructive pulmonary disease,4,1,25.0,1.0869565217391304,165,Rivas-Navarrete et al. (2025),1,PASS
+Pilot deployment,"Claimed, not demonstrated",Chronic respiratory disease,4,1,25.0,1.0869565217391304,165,Rivas-Navarrete et al. (2025),1,PASS
+Pilot deployment,"Claimed, not demonstrated",Depression,4,1,25.0,1.0869565217391304,23,Cohen et al. (2023),1,PASS
+Pilot deployment,"Claimed, not demonstrated",Snoring,4,1,25.0,1.0869565217391304,32,He et al. (2022),1,PASS
+Pilot deployment,"Claimed, not demonstrated",Suicide risk,4,1,25.0,1.0869565217391304,23,Cohen et al. (2023),1,PASS
+Pilot deployment,Computational real-time demonstrated,COVID-19,4,2,50.0,2.1739130434782608,"11, 312",Andreu-Perez et al. (2021); Rahman et al. (2022),2,PASS
+Pilot deployment,Computational real-time demonstrated,Parkinson’s disease,4,2,50.0,2.1739130434782608,"60, 292",Mishra et al. (2024); Zhang et al. (2020),2,PASS
+Pilot deployment,Operational real-time demonstrated,Chronic obstructive pulmonary disease,1,1,100.0,1.0869565217391304,266,Tran-Anh et al. (2022),1,PASS
+Pilot deployment,Operational real-time demonstrated,Respiratory activity monitoring,1,1,100.0,1.0869565217391304,266,Tran-Anh et al. (2022),1,PASS
+Pilot deployment,Not reported,Mild cognitive impairment,12,3,25.0,3.260869565217391,"365, 374, 381",Huurne et al. (2023); Possemis et al. (2024); Wu et al. (2024),3,PASS
+Pilot deployment,Not reported,COVID-19,12,2,16.666666666666664,2.1739130434782608,"154, 308",Altshuler et al. (2023); Ponomarchuk et al. (2022),2,PASS
+Pilot deployment,Not reported,Dementia,12,2,16.666666666666664,2.1739130434782608,"365, 374",Huurne et al. (2023); Possemis et al. (2024),2,PASS
+Pilot deployment,Not reported,Major depressive disorder,12,2,16.666666666666664,2.1739130434782608,"142, 270",Chen et al. (2024); Wasserzug et al. (2023),2,PASS
+Pilot deployment,Not reported,Alzheimer’s disease,12,1,8.333333333333332,1.0869565217391304,381,Wu et al. (2024),1,PASS
+Pilot deployment,Not reported,Anxiety,12,1,8.333333333333332,1.0869565217391304,367,Loftness et al. (2024),1,PASS
+Pilot deployment,Not reported,Attention-deficit/hyperactivity disorder,12,1,8.333333333333332,1.0869565217391304,367,Loftness et al. (2024),1,PASS
+Pilot deployment,Not reported,Bipolar disorder,12,1,8.333333333333332,1.0869565217391304,260,Sokół-Szawłowska et al. (2024),1,PASS
+Pilot deployment,Not reported,Depression,12,1,8.333333333333332,1.0869565217391304,367,Loftness et al. (2024),1,PASS
+Pilot deployment,Not reported,Neurogenic speech impairment,12,1,8.333333333333332,1.0869565217391304,139,Lauraitis et al. (2020),1,PASS
+Pilot deployment,Not reported,Parkinson’s disease,12,1,8.333333333333332,1.0869565217391304,161,Guo et al. (2025),1,PASS
+Pilot deployment,Not reported,Respiratory disease,12,1,8.333333333333332,1.0869565217391304,240,Santamaria et al. (2025),1,PASS

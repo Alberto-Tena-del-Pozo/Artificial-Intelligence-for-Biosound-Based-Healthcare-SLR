@@ -1,0 +1,5 @@
+﻿Evidence reporting pattern,n,%,Denominator,Study IDs
+Privacy mechanisms and real-time demonstration,16,17.391304347826086,92,"11, 52, 59, 123, 151, 191, 211, 235, 266, 281, 292, 295, 312, 382, 402, 444"
+Privacy mechanisms without reported real-time demonstration,26,28.26086956521739,92,"9, 21, 32, 142, 154, 165, 178, 192, 194, 197, 222, 228, 232, 240, 257, 260, 271, 304, 305, 308, 328, 359, 381, 398, 431, 445"
+Real-time demonstration without reported privacy mechanisms,12,13.043478260869565,92,"13, 37, 55, 60, 157, 176, 177, 320, 416, 418, 446, 471"
+Neither reported,38,41.30434782608695,92,"2, 10, 18, 19, 23, 51, 57, 77, 78, 110, 111, 121, 131, 138, 139, 161, 162, 172, 230, 234, 249, 252, 264, 270, 278, 279, 291, 336, 363, 365, 367, 374, 380, 394, 400, 403, 430, 472"

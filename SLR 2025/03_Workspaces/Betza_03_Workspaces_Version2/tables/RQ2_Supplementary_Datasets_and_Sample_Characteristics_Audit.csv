@@ -1,0 +1,93 @@
+﻿Study ID,Targeted disorder / application,Biosound modality,Database,Sample size(s),Additional data modality,Reference
+380,Adventitious respiratory sounds,Respiratory sounds,ICBHI 2017 Respiratory Sound Database,Participants: 128. ,None reported,\cite{Ali2024study380}
+403,Adventitious respiratory sounds,Respiratory sounds,Velcro Crackle Dataset; KAUH Respiratory Sound Dataset,"Participants: Cohort 1 : 166 (IPF); Cohort 2: 112 (35 HC, 77 RDS).",None reported,\cite{Diao2026study403}
+19,Alzheimer’s disease; Mild cognitive impairment,Speech,Private mobile speech dataset,"Participants: 114 (43 HC, 46 MCI, 25 AD).",None reported,\cite{Yamada2023study19}
+381,Alzheimer’s disease; Mild cognitive impairment,Speech,Private Ubi-AD smartwatch dataset,"Participants: 45 (15 HC, 15 MCI, 15 AD). ",Motion / behavioural / device-sensor data; Other physiological / vital-sign data,\cite{Wu2024study381}
+9,Amyotrophic lateral sclerosis,Speech,Homely Care dataset ,"Participants: 43 (11 ALS, 32 HC). ",None reported,\cite{Migliorelli2023study9}
+367,Anxiety; Depression; Attention-deficit/hyperactivity disorder,Speech,Private ChAMP dataset,"Participants: 104: 34 ANX, 14 DPD, 20 ADHD); ",Demographic / contextual / lifestyle data; Motion / behavioural / device-sensor data,\cite{Loftness2024study367}
+446,Assistive communication; Speech impairment,Speech,UNLP-CONICET; KaraOne,Participants: Cohort: 15 HC; Cohort 2: 12 HC.,Physiological / electrophysiological signals,\cite{Das2025study446}
+382,Asthma,Cough; Non-speech sounds,Private smartwatch breathing and guttural sound dataset,"Participants: 50 (25 AS, 25 HC).",Respiratory / sleep physiological data,\cite{Wu2023study382}
+177,Asthma,Respiratory sounds,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,"Participants: 67 (32 AS, 35 HC)",None reported,\cite{Abadade2024study177}
+398,Asthma; Heart failure; Pneumonia; Bronchitis; Chronic obstructive pulmonary disease,Respiratory sounds,ICBHI 2017 Respiratory Sound Database; JUT Respiratory Sound Dataset,Participants: Cohort 1: 126; Cohort 2: 16.,None reported,\cite{Shaikh2023study398}
+260,Bipolar disorder,Speech,Private MoodMon clinical study dataset,Participants: 75 BD.,Demographic / contextual / lifestyle data; Motion / behavioural / device-sensor data; Respiratory / sleep physiological data,\cite{SokoSzawowska2024study260}
+172,Bronchiectasis; Bronchiolitis; Chronic obstructive pulmonary disease; Pneumonia; Upper respiratory tract infection,Respiratory sounds,ICBHI 2017 Respiratory Sound Database; Private FESS recordings,Participants: Cohort 1: NR; Cohort 2: 2 HC.,None reported,\cite{Li2023study172}
+295,Chronic obstructive pulmonary disease,Respiratory sounds,Respiratory Sound Database,Participants: 126. ,None reported,\cite{Jabbar2025study295}
+402,Chronic obstructive pulmonary disease,Respiratory sounds,ICBHI 2017 Respiratory Sound Database,Participants: 126. ,Imaging / video,\cite{Jabbar2026study402}
+178,Chronic obstructive pulmonary disease; Asthma; Bronchiectasis; Bronchiolitis; Pneumonia; Upper respiratory tract infection; Lower respiratory tract infection,Respiratory sounds,ICBHI 2017 Respiratory Sound Database; RespiratoryDatabase@TR; Chest Wall Lung Sound Database,Participants: Cohort 1: 126; Cohort 2: 41 COPD; Cohort 3: NR.,None reported,\cite{Kumar2025study178}
+320,Chronic obstructive pulmonary disease; Pneumonia; Bronchiectasis; Upper respiratory tract infection,Respiratory sounds,ICBHI 2017 Respiratory Sound Database,Participants: 126. ,Demographic / contextual / lifestyle data,\cite{Mahmood2024study320}
+211,Chronic obstructive pulmonary disease; Pneumonia; Bronchitis; Upper respiratory tract infection,Respiratory sounds,ICBHI 2017 Respiratory Sound Database,Participants: 126. ,Demographic / contextual / lifestyle data,\cite{TrongThanh2025study211}
+266,Chronic obstructive pulmonary disease; Respiratory activity monitoring,Breathing sounds; Respiratory sounds,BreathSet; ICBHI 2017 Respiratory Sound Database,Participants: Cohort 1: 27 COPD; Cohort 2: 126.,None reported,\cite{TranAnh2022study266}
+165,Chronic respiratory disease; Chronic obstructive pulmonary disease,Cough; Respiratory sounds,Private respiratory sound dataset,"Participants: Cohort 1: 86 (53 CRD, 33 HC); Cohort 2: 35 (13 COPD, 22 HC). ",None reported,\cite{RivasNavarrete2025study165}
+123,Cough detection,Cough,Public multimodal cough dataset; COUGHVID,Participants: Cohort 1: 20 HC; Cohort 2: NR. ,Demographic / contextual / lifestyle data; Motion / behavioural / device-sensor data,\cite{Albini2025study123}
+197,Cough detection,Cough,COVID-19 Thermal Face & Cough Dataset,Participants: NR. ,None reported,\cite{Ward2021study197}
+191,Cough type classification,Cough,COVID-19 Thermal Face & Cough Dataset,Participants: NR.,None reported,\cite{Hoang2023study191}
+359,Cough type classification,Cough,Cough sound files from SoundSnap,Participants: NR. ,None reported,\cite{Petrellis2021study359}
+138,COVID-19,Breathing sounds,Coswara,"Participants: 240 (120 CD, 120 HC). ",Demographic / contextual / lifestyle data,\cite{Alkhodari2022study138}
+234,COVID-19,Breathing sounds,CoronaHack Respiratory Sound Dataset,Participants: NR. ,None reported,\cite{AlKhaleefa2024study234}
+57,COVID-19,Breathing sounds; Cough,Coswara,Participants: NR.,None reported,\cite{Jiao2024study57}
+312,COVID-19,Breathing sounds; Cough,Cambridge COVID-19 Sounds Dataset; QU Cough Dataset,"Participants: Cohort 1: 723 (582 HC, 141 CD); Cohort 2: 341 (245 HC, 96 CD).",None reported,\cite{Rahman2022study312}
+264,COVID-19,Breathing sounds; Cough; Speech,Coswara,"Participants: 1,411 (135 CD, 1,276 NCD).",Clinical / assessment data,\cite{Chetupalli2023study264}
+308,COVID-19,Breathing sounds; Cough; Speech,COUGHVID; Coswara; COVID-19 Cough Dataset; Private hospital cough dataset; Project Achoo Dataset; Virufy,"Participants: Cohort 1 : 464 (245 CD, 220 HC; Cohort 2: NR; Cohort 3: NR; Cohort 4: NR; Cohort 5: NR ; Cohort 6: NR.",Clinical / assessment data,\cite{Ponomarchuk2022study308}
+291,COVID-19,Breathing sounds; Cough; Speech; Voice,Coswara; Virufy Open Cough dataset; Virufy Clinical-India-1 dataset,"Participants: Cohort 1: 1,299 (1,173 HC, 126 CD); Cohort 2: NR.",None reported,\cite{Aly2022study291}
+2,COVID-19,Breathing sounds; Cough; Voice,Virufy; Coswara,Participants: NR.,Imaging / video,\cite{Jayachitra2021study2}
+11,COVID-19,Cough,CoughDetect,Participants: NR. ,None reported,\cite{AndreuPerez2021study11}
+51,COVID-19,Cough,ESC-50; Private clinical cough dataset,"Participants: Cohort 1: 543 (70 CD, 96 BR, 130 PR, 247 HC). Cohort 2: NR.",None reported,\cite{Imran2020study51}
+77,COVID-19,Cough,MIT Open Voice Dataset,Participants: NR. ,Clinical / assessment data; Demographic / contextual / lifestyle data; Respiratory / sleep physiological data,\cite{Gokcen2021study77}
+154,COVID-19,Cough,Private hospital cough dataset,Participants: Cohort 1: 98; Cohort 2: ,None reported,\cite{Altshuler2023study154}
+305,COVID-19,Cough,COUGHVID,Participants: NR. ,Imaging / video,\cite{Thandu2024study305}
+394,COVID-19,Cough,COUGHVID,Participants: NR. ,Other physiological / vital-sign data; Respiratory / sleep physiological data,\cite{Ghani2024study394}
+131,COVID-19,Cough; Speech; Voice,Private multicentre COVID-19 voice dataset,"Participants: 310 (70 CD, 120 RCD, 120 HC).",None reported,\cite{Costantini2022study131}
+192,Depression,Speech,MPI-Leipzig Mind-Brain-Body Dataset (MPI-LMBB),Participants: NR.,Imaging / video,\cite{Patil2024study192}
+252,Depression,Speech,EATD-Corpus; DAIC-WOZ,"Participants: Cohort 1: 158; Cohort 2: 142 (42 DPD, 100 NDP).",Textual / linguistic data,\cite{Zhou2025study252}
+418,Depression,Speech,EATD-Corpus; DAIC-WOZ,"Participants: Cohort 1 : 162 (30 DPD, 132 NDPD); Cohort 2: 142.",Textual / linguistic data,\cite{Wang2026study418}
+23,Depression; Anxiety; Suicide risk,Speech,Private multimodal speech dataset,Participants: 68.,Behavioural descriptors; Textual / linguistic data,\cite{Cohen2023study23}
+430,Dysarthria,Speech,TORGO,Participants: 15 (8 DS; 7 HC). Recordings: NR.,None reported,\cite{Ain2026study430}
+176,Emotion recognition,Speech,Berlin emotional speech database,Participants: NR.,None reported,\cite{Uddin2020study176}
+281,Emotion recognition,Speech,RAVDESS; CREMA-D; SAVEE; TEES,Participants: NR.,Imaging / video; Other physiological / vital-sign data; Physiological / electrophysiological signals,\cite{Kim2025study281}
+416,Emotion recognition,Speech,Private bilingual speech emotion corpus; Berlin EMO-DB,"Participants: Cohort 1: 30; Cohort 2: 12 (4 DS, 4 ST, 4 SD); Cohort 3: NR.",Motion / behavioural / device-sensor data,\cite{Imran2025study416}
+142,Major depressive disorder,Speech,Private MDD conversational speech dataset,"Participants: 144 (40 MDD, 104 HC). ",None reported,\cite{Wasserzug2023study142}
+270,Major depressive disorder,Speech,Private D-MOMO dataset,"Participants: 95 (54 MDD, 41 HC).",Behavioural descriptors; Clinical / assessment data; Motion / behavioural / device-sensor data; Textual / linguistic data,\cite{Chen2024study270}
+431,Mild cognitive impairment; Alzheimer’s disease,Speech,Ace Alzheimer Center Barcelona Memory Clinic Speech Cohort,"Participants: 2,239 (221 CU, 1,219 MCI, 799 ADD). ",None reported,\cite{BlazquezFolch2025study431}
+365,Mild cognitive impairment; Dementia,Speech,BioBank Alzheimer Centre Limburg (BBACL),"Participants: 135 (69 SCD, 53 MCI, 13 MD). ",Demographic / contextual / lifestyle data,\cite{Huurne2023study365}
+374,Mild cognitive impairment; Dementia,Speech,BioBank Alzheimer Centre Limburg (BBACL),"Participants: 138 (69 SCD, 56 MCI, 13 MD).",Clinical / assessment data; Demographic / contextual / lifestyle data,\cite{Possemis2024study374}
+139,Neurogenic speech impairment,Speech,Private NITS speech dataset,"Participants: 15 (CNS, 8 HC).",None reported,\cite{Lauraitis2020study139}
+278,Nocturnal sleep sounds,Non-speech sounds,Nocturnal Sleep Sound Dataset,Participants: NR. ,None reported,\cite{Pandey2024study278}
+328,Obstructive sleep apnoea,Breathing sounds; Snoring sounds,Firefly Sleep Dataset,Participants: 248. ,Respiratory / sleep physiological data,\cite{Tiron2020study328}
+336,Obstructive sleep apnoea; Central sleep apnoea,Breathing sounds,Private tracheal breathing sound dataset,Participants: 50. ,None reported,\cite{Saha2025study336}
+55,Parkinson’s disease,Speech,PC-GITA Parkinson's Speech Corpus; Private Spanish speech dataset,"Participants: 137 (68 PD, 69 HC).",None reported,\cite{Amato2021study55}
+472,Parkinson’s disease,Speech,MDVR-KCL,"Participants: 37 (16 PD, 21 HC).",None reported,\cite{Torghabeh2026study472}
+110,Parkinson’s disease,Speech; Voice,UCI Parkinson's Disease Dataset; Public GitHub Parkinson's voice dataset,"Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: NR.",None reported,\cite{Harimoorthy2021study110}
+111,Parkinson’s disease,Speech; Voice,UCI Parkinson's Disease Dataset,"Participants: 32 (24 PD, 8 HC). ",None reported,\cite{Nasser2021study111}
+194,Parkinson’s disease,Speech; Voice,PC-GITA Parkinson's Speech Corpus; Italian Parkinson's Voice and Speech Database; Chinese Parkinson's Speech Dataset; Czech Parkinson's Speech Dataset; MDVR-KCL,"Participants: Cohort 1: 100 (50 PD, 50 HC); Cohort 2: 65 (28 PD, 37 HC); Cohort 3: 45 (30 PD, 15 HC); Cohort 4: 44 (22 PD, 22 HC); Cohort 5: 37 (16 PD, 21 HC).",None reported,\cite{Quan2025study194}
+228,Parkinson’s disease,Speech; Voice,Italian Parkinson's Voice and Speech Database; Vowel Pronunciation Dataset,"Participants: Cohort 1: 65 (28 PD, 37 HC); Cohort 2: 181 (93 PD, 88 HC). ",None reported,\cite{Pratihar2025study228}
+249,Parkinson’s disease,Speech; Voice,Korean Parkinson's Speech Dataset; UCI Parkinson's Disease Dataset; University of Extremadura Speech Dataset,"Participants: Cohort 1: 200 (100 PD, 100 HC); Cohort 2: 188 PD, HC NR; Cohort 3: 80 (40 PD, 40 HC).",Demographic / contextual / lifestyle data,\cite{Jeong2024study249}
+13,Parkinson’s disease,Voice,UCI Parkinson's Disease Dataset,"Participants: 31 (23 PD, 8 HC).",None reported,\cite{Hamad2025study13}
+21,Parkinson’s disease,Voice,UEX Database; mPower,"Participants: Cohort 1: 60 (30 PD, 30 HC); Cohort 2: 60 (30 PD, 30 HC). ",Demographic / contextual / lifestyle data,\cite{Carron2021study21}
+37,Parkinson’s disease,Voice,UCI Parkinson's Telemonitoring Dataset,Participants: 42 PD.,None reported,\cite{Anter2023study37}
+52,Parkinson’s disease,Voice,UCI Parkinson's Disease Dataset,"Participants: 31 (23 PD, 8 HC).",None reported,\cite{Saleh2024study52}
+59,Parkinson’s disease,Voice,UCI Parkinson's Disease Dataset,"Participants: 31 (23 PD, 8 HC).",None reported,\cite{Khan2025study59}
+60,Parkinson’s disease,Voice,UCI Parkinson's Disease Dataset; UCI Parkinson's Telemonitoring Dataset; Private Dalian Medical University Speech Dataset,"Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: 42 PD; Cohort 3: 44 (14 PD, 30 HC).",Demographic / contextual / lifestyle data,\cite{Zhang2020study60}
+151,Parkinson’s disease,Voice,UCI Parkinson's Disease Dataset,Participants: NR.,None reported,\cite{Al2024study151}
+157,Parkinson’s disease,Voice,Cerrahpasa Parkinson Voice Dataset; Oxford Parkinson Voice Dataset,"Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: 195 (147 PD, 48 HC). ",None reported,\cite{Abirami2023study157}
+161,Parkinson’s disease,Voice,Private multicentre clinical-trial smartphone dataset; Private Xuanwu Hospital external validation dataset,"Participants: Cohort 1 : 392 (282 PD, 110 HC); Cohort 2: 178 (96 PD, 82 HC).",None reported,\cite{Guo2025study161}
+230,Parkinson’s disease,Voice,Parkinson's telemonitoring dataset,Participants: 42. ,None reported,\cite{Raza2021study230}
+235,Parkinson’s disease,Voice,mPower Voice dataset,"Participants: 31 (23 PD, 8 HC).",None reported,\cite{Pragadeeswaran2025study235}
+292,Parkinson’s disease,Voice,UCI Parkinson's Telemonitoring Dataset,"Participants: 31 (23 PD, 8 HC).",None reported,\cite{Mishra2024study292}
+304,Parkinson’s disease,Voice,Kay Elemetrics Voice Disorders Database,Participants: NR. ,None reported,\cite{Altalbe2023study304}
+363,Parkinson’s disease,Voice,UCI Parkinson's voice dataset,Participants: NR. ,None reported,\cite{Sajal2020study363}
+445,Parkinson’s disease,Voice,Public voice dataset,"Participants: 81 (40 PD, 41 HC).",None reported,\cite{Junior2026study445}
+471,Parkinson’s disease,Voice,Vowels of Speakers with Parkinson's Disease and Parkinsonism Dataset,"Participants: 60 (30 PD, 30 HC).",None reported,\cite{Guo2026study471}
+18,Parkinson’s disease; Huntington’s disease; Mild cognitive impairment; Dementia; Cerebral palsy; Stroke-related impairment,Speech,Neural Impairment Test Suite (NITS),"Participants: 15 (7 NP, 8 HC). ",Clinical / assessment data; Demographic / contextual / lifestyle data; Motion / behavioural / device-sensor data,\cite{Lauraitis2020study18}
+444,Pneumonia,Cough,Coswara; Private local wearable clinical dataset,"Participants: Cohort 1: NR; Cohort 2: 52 (16 HP, 36 LMP). ",Clinical / assessment data; Demographic / contextual / lifestyle data; Other physiological / vital-sign data; Respiratory / sleep physiological data,\cite{Ibam2026study444}
+162,Pneumonia; Chronic obstructive pulmonary disease; Respiratory disease,Respiratory sounds,Respiratory Sound Database; CoronaHack Respiratory Sound Dataset; Private smart-stethoscope volunteer recordings,Participants: Cohort 1: NR; Cohort 2: 3 HC. ,None reported,\cite{Sueaseenak2025study162}
+400,Respiratory activity monitoring,Breathing sounds; Cough; Speech,Private respiratory activity dataset,Participants: 31. ,None reported,\cite{Suo2022study400}
+240,Respiratory disease,Speech; Voice,Private AcRIS trial dataset,"Participants: Cohort 1: 126 ; Cohort 2: 127; Cohort 3: 1,970 . ",None reported,\cite{Santamaria2025study240}
+232,Sleep quality,Snoring sounds,Private day/night sleep sensor dataset,Participants: NR. ,Motion / behavioural / device-sensor data; Other physiological / vital-sign data,\cite{Saleem2020study232}
+271,Sleep-disordered breathing; Sleep staging,Snoring sounds,APPLES; SHHS; HMC sleep staging dataset,"Participants: Cohort 1: 382; Cohort 2: 5,463; Cohort 3: 151. ",Physiological / electrophysiological signals; Respiratory / sleep physiological data,\cite{Lin2025study271}
+222,Snoring,Breathing sounds; Snoring sounds,ESC-50,Participants: NR. ,None reported,\cite{Torres2024study222}
+32,Snoring,Snoring sounds,Private snoring dataset,"Participants: 25 (15 SN, 10 HC). ",None reported,\cite{He2022study32}
+279,Snoring,Snoring sounds,Snoring Dataset,Participants: NR.,None reported,\cite{Kiruthika2025study279}
+257,Stress,Non-speech sounds; Speech,Public sound effects dataset,Participants: NR.,Other physiological / vital-sign data,\cite{Kim2021study257}
+10,Stress,Speech,Kaggle Speech Emotion Recognition Dataset; Private counselling-session speech dataset,Participants: NR. Recordings: NR.,None reported,\cite{Singh2022study10}
+78,Stroke,Speech,Private clinical speech dataset,"Participants: Cohort 1: 400 (200 MSI, 200 HC); Cohort 2: NR. ",None reported,\cite{Kim2023study78}
+121,Voice pathology,Voice,Saarbruecken Voice Database (SVD),Participants: NR. Recordings: NR. ,Physiological / electrophysiological signals,\cite{Muhammad2021study121}

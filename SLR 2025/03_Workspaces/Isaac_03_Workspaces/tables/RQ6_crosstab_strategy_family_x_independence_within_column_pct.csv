@@ -1,0 +1,7 @@
+﻿Validation strategy family,Subject-independent evaluation,Not explicitly subject-independent
+Hold-out validation,37.03703703703704,47.05882352941176
+Cross-validation,44.44444444444444,33.33333333333333
+External validation,14.814814814814813,7.8431372549019605
+Federated or distributed validation,0.0,4.901960784313726
+Temporal or longitudinal validation,3.7037037037037033,0.9803921568627451
+Not reported,0.0,5.88235294117647

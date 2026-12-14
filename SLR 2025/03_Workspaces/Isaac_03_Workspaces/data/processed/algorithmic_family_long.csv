@@ -1,0 +1,115 @@
+Study ID,Proposed ML algorithm RAW component,Algorithmic family
+2,Hybrid CNN-tree architecture,Hybrid architecture
+9,CNN-based architecture,CNN-based
+10,Hybrid CNN-RNN-classical architecture,Hybrid architecture
+11,CNN-based architecture,CNN-based
+13,Tree-based architecture,Tree-based
+18,Hybrid BiLSTM-kernel architecture,Hybrid architecture
+18,Ensemble architecture,Ensemble architecture
+19,SVM-based architecture,Kernel / SVM-based
+21,Tree-based architecture,Tree-based
+21,Kernel-based architecture,Kernel / SVM-based
+21,Linear architecture,Linear model
+21,Neural-network-based architecture,MLP / DNN-based
+23,Linear architecture,Linear model
+23,Kernel-based architecture,Kernel / SVM-based
+32,CNN architecture,CNN-based
+37,Differential Evolution-optimised Extreme Learning Machine (DEELM),Extreme Learning Machine
+51,Hybrid CNN-kernel architecture,Hybrid architecture
+51,Ensemble architecture,Ensemble architecture
+52,Instance-based architecture,Instance-based
+55,Instance-based architecture,Instance-based
+57,Kernel-based architecture,Kernel / SVM-based
+59,Kernel-based architecture,Kernel / SVM-based
+60,Hybrid kernel-regression architecture,Hybrid architecture
+77,MLP-based architecture,MLP / DNN-based
+78,CNN-based architecture,CNN-based
+110,Kernel-based architecture,Kernel / SVM-based
+111,RNN-based architecture,RNN-based
+121,Hybrid CNN-RNN architecture,Hybrid architecture
+123,Tree-based architecture,Tree-based
+131,Hybrid tree-CNN architecture,Hybrid architecture
+131,Ensemble architecture,Ensemble architecture
+138,Hybrid CNN-RNN architecture,Hybrid architecture
+139,Kernel-based architecture,Kernel / SVM-based
+139,RNN-based architecture,RNN-based
+142,Weighted feature-based modelling,Weighted feature-based model
+151,CNN-based architecture,CNN-based
+154,Hybrid CNN-linear architecture,Hybrid architecture
+157,Instance-based architecture,Instance-based
+161,RNN-based architecture,RNN-based
+162,MLP-based architecture,MLP / DNN-based
+165,CNN-based architecture,CNN-based
+172,CNN-based architecture,CNN-based
+176,GNN-based architecture,Graph / GNN-based
+177,CNN-based architecture,CNN-based
+178,RNN-based architecture,RNN-based
+191,CNN-based architecture,CNN-based
+192,CNN-based architecture,CNN-based
+194,CNN-based architecture,CNN-based
+197,CNN-based architecture,CNN-based
+208,Instance-based architecture,Instance-based
+211,Hybrid tree-CNN architecture,Hybrid architecture
+211,Ensemble architecture,Ensemble architecture
+222,CNN-based architecture,CNN-based
+228,Hybrid CNN-RNN-GNN architecture,Hybrid architecture
+230,Tree-based architecture,Tree-based
+232,Tree-based architecture,Tree-based
+234,Probabilistic classifier,Probabilistic model
+235,Hybrid CNN-similarity architecture,Hybrid architecture
+240,Tree-based architecture,Tree-based
+249,Tree-based ensemble architecture,Tree-based ensemble
+252,Hybrid CNN-RNN architecture,Hybrid architecture
+257,Kernel-based architecture,Kernel / SVM-based
+260,Not reported,Not reported
+264,RNN-based architecture,RNN-based
+264,Tree-based architecture,Tree-based
+266,CNN-based architecture,CNN-based
+266,RNN-based architecture,RNN-based
+270,MLP-based architecture,MLP / DNN-based
+271,Hybrid CNN-RNN architecture,Hybrid architecture
+278,MLP-based architecture,MLP / DNN-based
+279,Hybrid CNN-RNN architecture,Hybrid architecture
+281,CNN-based architecture,CNN-based
+291,DNN-based architecture,MLP / DNN-based
+291,Ensemble architecture,Ensemble architecture
+292,MLP-based architecture,MLP / DNN-based
+295,Hybrid CNN-Transformer architecture,Hybrid architecture
+295,Ensemble architecture,Ensemble architecture
+304,MLP-based architecture,MLP / DNN-based
+305,CNN-based architecture,CNN-based
+305,Graph-based architecture,Graph / GNN-based
+308,Hybrid CNN-tree architecture,Hybrid architecture
+308,Ensemble architecture,Ensemble architecture
+312,Hybrid CNN-linear architecture,Hybrid architecture
+312,Ensemble architecture,Ensemble architecture
+320,Hybrid tree-CNN architecture,Hybrid architecture
+328,Hybrid CNN-linear architecture,Hybrid architecture
+336,CNN-based architecture,CNN-based
+336,Ensemble architecture,Ensemble architecture
+359,Similarity-based architecture,Similarity-based
+363,Hybrid kernel-instance-probabilistic architecture,Hybrid architecture
+363,Ensemble architecture,Ensemble architecture
+365,Tree-based architecture,Tree-based
+367,Tree-based architecture,Tree-based
+374,Tree-based architecture,Tree-based
+380,CNN-based architecture,CNN-based
+381,Hybrid CNN-based architecture,Hybrid architecture
+382,Hybrid CNN-Transformer architecture,Hybrid architecture
+382,Generative architecture,Generative architecture
+394,Tree-based architecture,Tree-based
+398,CNN-based architecture,CNN-based
+398,Generative architecture,Generative architecture
+400,CNN-based architecture,CNN-based
+402,Hybrid CNN-Transformer architecture,Hybrid architecture
+403,Hybrid CNN-Transformer architecture,Hybrid architecture
+416,Hybrid CNN-Transformer architecture,Hybrid architecture
+418,Transformer-based architecture,Transformer-based
+430,Transformer-based architecture,Transformer-based
+430,Hybrid CNN-RNN architecture,Hybrid architecture
+431,MLP-based architecture,MLP / DNN-based
+444,Hybrid CNN-RNN architecture,Hybrid architecture
+445,Transformer-based architecture,Transformer-based
+446,Hybrid CNN-RNN architecture,Hybrid architecture
+471,MLP-based architecture,MLP / DNN-based
+472,RNN-based architecture,RNN-based

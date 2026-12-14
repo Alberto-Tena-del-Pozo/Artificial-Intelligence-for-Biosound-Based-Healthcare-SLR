@@ -1,0 +1,8 @@
+﻿ML metric reported,Detailed ML metric,n,pct
+Other classification metrics,NPV,4,4.3
+Other classification metrics,Cohen's kappa,1,1.1
+Other classification metrics,EER,1,1.1
+Other classification metrics,False positive rate,1,1.1
+Other classification metrics,False positives per hour,1,1.1
+Other classification metrics,Geometric mean (G-mean),1,1.1
+Other classification metrics,d-prime (d′),1,1.1

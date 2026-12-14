@@ -1,0 +1,208 @@
+﻿Study ID,Architectural deployment strategy standardized,Infrastructure type
+2,Cloud,Cloud server
+9,Cloud,Mobile device
+9,Cloud,Local workstation
+9,Cloud,Cloud server
+10,Edge–Fog–Cloud,Audio device
+10,Edge–Fog–Cloud,Mobile device
+10,Edge–Fog–Cloud,Cloud server
+11,Cloud,Mobile device
+11,Cloud,Cloud server
+11,Cloud,Local workstation
+13,Local,Local workstation
+18,Edge,Mobile device
+18,Edge,Local workstation
+19,Cloud,Mobile device
+19,Cloud,Cloud server
+21,Cloud,Mobile device
+21,Cloud,Server
+23,Cloud,Audio device
+23,Cloud,Mobile device
+23,Cloud,Cloud server
+32,Edge,Wearable device
+37,Cloud,Local workstation
+37,Cloud,Mobile device
+37,Cloud,Audio device
+37,Cloud,Cloud server
+51,Cloud,Mobile device
+51,Cloud,Cloud server
+52,Edge–Cloud,Audio device
+52,Edge–Cloud,Edge device
+52,Edge–Cloud,Cloud server
+55,Edge,Local workstation
+55,Edge,Mobile device
+57,Cloud,Mobile device
+57,Cloud,Cloud server
+59,Edge,Local workstation
+59,Edge,Edge device
+60,Cloud,Mobile device
+60,Cloud,Cloud server
+77,Edge,Mobile device
+77,Edge,Local workstation
+78,Cloud,Mobile device
+78,Cloud,Cloud server
+78,Cloud,Local workstation
+78,Cloud,Audio device
+110,Cloud,Mobile device
+110,Cloud,Wearable device
+110,Cloud,Cloud server
+111,Edge–Cloud,Mobile device
+111,Edge–Cloud,Cloud server
+121,Edge–Cloud,Audio device
+121,Edge–Cloud,Smart sensor
+121,Edge–Cloud,Edge device
+121,Edge–Cloud,Cloud server
+123,Edge,Edge device
+123,Edge,Wearable device
+131,Local,Mobile device
+138,Edge,Mobile device
+139,Edge,Mobile device
+139,Edge,Local workstation
+142,Cloud,Mobile device
+142,Cloud,Cloud server
+151,Edge,Edge device
+154,Edge–Cloud,Mobile device
+154,Edge–Cloud,Server
+157,Cloud,Mobile device
+157,Cloud,Cloud server
+161,Cloud,Mobile device
+161,Cloud,Server
+162,Cloud,Smart sensor
+162,Cloud,Mobile device
+162,Cloud,Cloud server
+165,Edge,Mobile device
+165,Edge,Edge device
+165,Edge,Audio device
+165,Edge,Smart sensor
+172,Cloud,Wearable device
+172,Cloud,Server
+176,Edge,Local workstation
+176,Edge,Edge device
+177,Edge,Smart sensor
+177,Edge,Edge device
+177,Edge,Cloud server
+178,Federated Edge,Mobile device
+178,Federated Edge,Wearable device
+178,Federated Edge,Edge device
+178,Federated Edge,Server
+191,Federated Edge,Mobile device
+191,Federated Edge,Local workstation
+191,Federated Edge,Cloud server
+192,Federated Edge,Edge device
+192,Federated Edge,Server
+194,Federated Edge,Local workstation
+197,Edge,Edge device
+197,Edge,Audio device
+211,Edge,Edge device
+211,Edge,Local workstation
+222,Edge,Edge device
+222,Edge,Audio device
+228,Federated Edge,Not reported
+230,Edge–Cloud,Edge device
+230,Edge–Cloud,Cloud server
+232,Local,Edge device
+232,Local,Local workstation
+232,Local,Mobile device
+232,Local,Audio device
+234,Cloud,Local workstation
+234,Cloud,Mobile device
+234,Cloud,Cloud server
+235,Edge,Smart sensor
+235,Edge,Edge device
+240,Cloud,Mobile device
+240,Cloud,Cloud server
+249,Edge,Local workstation
+249,Edge,Mobile device
+252,Cloud,Mobile device
+252,Cloud,Cloud server
+252,Cloud,Local workstation
+257,Edge–Cloud,Mobile device
+257,Edge–Cloud,Wearable device
+257,Edge–Cloud,Server
+260,Cloud,Mobile device
+260,Cloud,Wearable device
+260,Cloud,Server
+260,Cloud,Cloud server
+260,Cloud,Local workstation
+264,Cloud,Mobile device
+266,Edge–Cloud,Wearable device
+266,Edge–Cloud,Edge device
+266,Edge–Cloud,Mobile device
+266,Edge–Cloud,Cloud server
+266,Edge–Cloud,Server
+270,Cloud,Mobile device
+270,Cloud,Wearable device
+270,Cloud,Cloud server
+271,Federated Edge,Not reported
+278,Cloud,Mobile device
+278,Cloud,Cloud server
+279,Cloud,Mobile device
+279,Cloud,Local workstation
+279,Cloud,Cloud server
+279,Cloud,Smart sensor
+281,Edge,Local workstation
+281,Edge,Edge device
+281,Edge,Wearable device
+291,Edge,Mobile device
+291,Edge,Smart sensor
+292,Cloud,Mobile device
+292,Cloud,Cloud server
+292,Cloud,Local workstation
+295,Federated Edge,Local workstation
+304,Federated Edge,Cloud server
+305,Federated Edge,Local workstation
+308,Cloud,Mobile device
+308,Cloud,Server
+308,Cloud,Local workstation
+312,Cloud,Mobile device
+312,Cloud,Cloud server
+312,Cloud,Local workstation
+320,Edge,Edge device
+320,Edge,Local workstation
+328,Edge,Mobile device
+336,Edge,Wearable device
+336,Edge,Local workstation
+359,Edge–Cloud,Mobile device
+359,Edge–Cloud,Cloud server
+359,Edge–Cloud,Local workstation
+363,Cloud,Mobile device
+363,Cloud,Cloud server
+365,Cloud,Mobile device
+365,Cloud,Server
+367,Local,Mobile device
+374,Cloud,Mobile device
+374,Cloud,Server
+380,Edge,Edge device
+381,Edge–Cloud,Wearable device
+381,Edge–Cloud,Cloud server
+381,Edge–Cloud,Local workstation
+382,Edge,Wearable device
+394,Edge–Cloud,Wearable device
+394,Edge–Cloud,Mobile device
+394,Edge–Cloud,Server
+398,Federated Edge,Local workstation
+400,Edge,Wearable device
+400,Edge,Local workstation
+402,Federated Edge,Cloud server
+402,Federated Edge,Edge device
+403,Local,Smart sensor
+403,Local,Local workstation
+416,Edge,Audio device
+416,Edge,Edge device
+416,Edge,Local workstation
+418,Edge,Local workstation
+430,Edge,Mobile device
+430,Edge,Wearable device
+430,Edge,Smart sensor
+431,Federated Edge,Mobile device
+444,Edge–Cloud,Wearable device
+444,Edge–Cloud,Edge device
+444,Edge–Cloud,Local workstation
+445,Edge–Cloud,Mobile device
+445,Edge–Cloud,Edge device
+445,Edge–Cloud,Cloud server
+445,Edge–Cloud,Local workstation
+446,Local,Local workstation
+471,Edge,Local workstation
+472,Edge,Mobile device
+472,Edge,Cloud server

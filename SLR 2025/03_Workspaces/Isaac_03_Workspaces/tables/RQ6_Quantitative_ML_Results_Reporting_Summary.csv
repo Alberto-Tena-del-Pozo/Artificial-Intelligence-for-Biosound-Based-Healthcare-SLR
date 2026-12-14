@@ -1,0 +1,9 @@
+﻿Indicator,n,%,Denominator
+Included studies,92,100.0,92
+Studies with quantitative results,92,100.0,92
+Quantitative results not reported,0,0.0,92
+Empty original result fields,0,0.0,92
+Unmarked decimals requiring scale review,43,46.73913043478261,92
+Explicit percentage formatting applied,67,72.82608695652173,92
+Numerical precision modified,42,45.65217391304348,92
+Studies included in quantitative-result audit,83,90.21739130434783,92

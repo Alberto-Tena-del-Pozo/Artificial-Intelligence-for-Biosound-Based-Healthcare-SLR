@@ -1,0 +1,81 @@
+﻿Study ID,Deployment maturity standardized,Architectural deployment strategy standardized,BibTeX key,Citation key origin,Computational performance category
+9,Pilot deployment,Cloud,Migliorelli2023study9,Established bibliographic mapping,Model complexity
+11,Pilot deployment,Cloud,AndreuPerez2021study11,Established bibliographic mapping,Runtime performance
+11,Pilot deployment,Cloud,AndreuPerez2021study11,Established bibliographic mapping,Training efficiency
+13,Concept validation,Local,Hamad2025study13,Established bibliographic mapping,Runtime performance
+18,Functional prototype,Edge,Lauraitis2020study18,Established bibliographic mapping,Training efficiency
+21,Functional prototype,Cloud,Carron2021study21,Established bibliographic mapping,Training efficiency
+32,Pilot deployment,Edge,He2022study32,Established bibliographic mapping,Resource footprint
+37,Concept validation,Cloud,Anter2023study37,Established bibliographic mapping,Runtime performance
+37,Concept validation,Cloud,Anter2023study37,Established bibliographic mapping,Training efficiency
+51,Functional prototype,Cloud,Imran2020study51,Established bibliographic mapping,Runtime performance
+52,Concept validation,Edge–Cloud,Saleh2024study52,Established bibliographic mapping,Runtime performance
+52,Concept validation,Edge–Cloud,Saleh2024study52,Established bibliographic mapping,Training efficiency
+55,Concept validation,Edge,Amato2021study55,Established bibliographic mapping,Model complexity
+55,Concept validation,Edge,Amato2021study55,Established bibliographic mapping,Runtime performance
+59,Functional prototype,Edge,Khan2025study59,Established bibliographic mapping,Resource footprint
+59,Functional prototype,Edge,Khan2025study59,Established bibliographic mapping,Runtime performance
+60,Pilot deployment,Cloud,Zhang2020study60,Established bibliographic mapping,Runtime performance
+110,Concept validation,Cloud,Harimoorthy2021study110,Established bibliographic mapping,Runtime performance
+123,Functional prototype,Edge,Albini2025study123,Established bibliographic mapping,Resource footprint
+123,Functional prototype,Edge,Albini2025study123,Established bibliographic mapping,Runtime performance
+139,Pilot deployment,Edge,Lauraitis2020study139,Established bibliographic mapping,Training efficiency
+151,Functional prototype,Edge,Al2024study151,Established bibliographic mapping,Resource footprint
+151,Functional prototype,Edge,Al2024study151,Established bibliographic mapping,Runtime performance
+157,Concept validation,Cloud,Abirami2023study157,Established bibliographic mapping,Runtime performance
+176,Concept validation,Edge,Uddin2020study176,Established bibliographic mapping,Runtime performance
+176,Concept validation,Edge,Uddin2020study176,Established bibliographic mapping,Training efficiency
+177,Concept validation,Edge,Abadade2024study177,Established bibliographic mapping,Resource footprint
+177,Concept validation,Edge,Abadade2024study177,Established bibliographic mapping,Runtime performance
+178,Concept validation,Federated Edge,Kumar2025study178,Established bibliographic mapping,Communication efficiency
+178,Concept validation,Federated Edge,Kumar2025study178,Established bibliographic mapping,Resource footprint
+191,Functional prototype,Federated Edge,Hoang2023study191,Established bibliographic mapping,Runtime performance
+211,Functional prototype,Edge,TrongThanh2025study211,Established bibliographic mapping,Resource footprint
+211,Functional prototype,Edge,TrongThanh2025study211,Established bibliographic mapping,Runtime performance
+228,Concept validation,Federated Edge,Pratihar2025study228,Established bibliographic mapping,Communication efficiency
+228,Concept validation,Federated Edge,Pratihar2025study228,Established bibliographic mapping,Training efficiency
+230,Concept validation,Edge–Cloud,Raza2021study230,Established bibliographic mapping,Communication efficiency
+235,Concept validation,Edge,Pragadeeswaran2025study235,Established bibliographic mapping,Communication efficiency
+235,Concept validation,Edge,Pragadeeswaran2025study235,Established bibliographic mapping,Resource footprint
+235,Concept validation,Edge,Pragadeeswaran2025study235,Established bibliographic mapping,Runtime performance
+266,Pilot deployment,Edge–Cloud,TranAnh2022study266,Established bibliographic mapping,Resource footprint
+266,Pilot deployment,Edge–Cloud,TranAnh2022study266,Established bibliographic mapping,Runtime performance
+278,Concept validation,Cloud,Pandey2024study278,Established bibliographic mapping,Model complexity
+279,Concept validation,Cloud,Kiruthika2025study279,Established bibliographic mapping,Model complexity
+281,Functional prototype,Edge,Kim2025study281,Established bibliographic mapping,Resource footprint
+281,Functional prototype,Edge,Kim2025study281,Established bibliographic mapping,Runtime performance
+292,Pilot deployment,Cloud,Mishra2024study292,Established bibliographic mapping,Runtime performance
+295,Concept validation,Federated Edge,Jabbar2025study295,Established bibliographic mapping,Model complexity
+295,Concept validation,Federated Edge,Jabbar2025study295,Established bibliographic mapping,Resource footprint
+295,Concept validation,Federated Edge,Jabbar2025study295,Established bibliographic mapping,Runtime performance
+295,Concept validation,Federated Edge,Jabbar2025study295,Established bibliographic mapping,Training efficiency
+305,Concept validation,Federated Edge,Thandu2024study305,Established bibliographic mapping,Communication efficiency
+312,Pilot deployment,Cloud,Rahman2022study312,Established bibliographic mapping,Runtime performance
+320,Functional prototype,Edge,Mahmood2024study320,Established bibliographic mapping,Resource footprint
+320,Functional prototype,Edge,Mahmood2024study320,Established bibliographic mapping,Runtime performance
+336,Concept validation,Edge,Saha2025study336,Established bibliographic mapping,Model complexity
+380,Concept validation,Edge,Ali2024study380,Established bibliographic mapping,Model complexity
+381,Pilot deployment,Edge–Cloud,Wu2024study381,Established bibliographic mapping,Resource footprint
+382,Functional prototype,Edge,Wu2023study382,Established bibliographic mapping,Model complexity
+382,Functional prototype,Edge,Wu2023study382,Established bibliographic mapping,Resource footprint
+382,Functional prototype,Edge,Wu2023study382,Established bibliographic mapping,Runtime performance
+398,Concept validation,Federated Edge,Shaikh2023study398,Established bibliographic mapping,Communication efficiency
+398,Concept validation,Federated Edge,Shaikh2023study398,Established bibliographic mapping,Training efficiency
+402,Concept validation,Federated Edge,Jabbar2026study402,Established bibliographic mapping,Model complexity
+402,Concept validation,Federated Edge,Jabbar2026study402,Established bibliographic mapping,Runtime performance
+416,Functional prototype,Edge,Imran2025study416,Established bibliographic mapping,Model complexity
+416,Functional prototype,Edge,Imran2025study416,Established bibliographic mapping,Resource footprint
+416,Functional prototype,Edge,Imran2025study416,Established bibliographic mapping,Runtime performance
+418,Concept validation,Edge,Wang2026study418,Established bibliographic mapping,Model complexity
+418,Concept validation,Edge,Wang2026study418,Established bibliographic mapping,Resource footprint
+418,Concept validation,Edge,Wang2026study418,Established bibliographic mapping,Runtime performance
+430,Concept validation,Edge,Ain2026study430,Established bibliographic mapping,Model complexity
+444,Concept validation,Edge–Cloud,Ibam2026study444,Established bibliographic mapping,Communication efficiency
+444,Concept validation,Edge–Cloud,Ibam2026study444,Established bibliographic mapping,Model complexity
+444,Concept validation,Edge–Cloud,Ibam2026study444,Established bibliographic mapping,Resource footprint
+444,Concept validation,Edge–Cloud,Ibam2026study444,Established bibliographic mapping,Runtime performance
+446,Concept validation,Local,Das2025study446,Established bibliographic mapping,Model complexity
+446,Concept validation,Local,Das2025study446,Established bibliographic mapping,Resource footprint
+446,Concept validation,Local,Das2025study446,Established bibliographic mapping,Runtime performance
+471,Concept validation,Edge,Guo2026study471,Established bibliographic mapping,Model complexity
+471,Concept validation,Edge,Guo2026study471,Established bibliographic mapping,Runtime performance

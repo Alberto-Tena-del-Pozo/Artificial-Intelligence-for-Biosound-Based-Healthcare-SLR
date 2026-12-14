@@ -1,0 +1,7 @@
+﻿Dataset,Input file,Workspace,Representation,Rows,Columns,Unique studies,Expected studies,Missing studies,Unexpected studies,Exact corpus correspondence,Integrity status
+df,data_extraction_processed_RQ4_RQ8.csv,Local analytical workspace,Single-label,92,60,92,92,0,0,True,PASS
+comp_perf,computational_performance_long.csv,Local analytical workspace,Multi-label,126,2,92,92,0,0,True,PASS
+realtime,realtime_capability_prepared.csv,Local analytical workspace,Single-label,92,3,92,92,0,0,True,PASS
+deployment,architectural_deployment_strategy_prepared.csv,Shared data workspace,Single-label,92,3,92,92,0,0,True,PASS
+maturity,deployment_maturity_prepared.csv,Local analytical workspace,Single-label,92,3,92,92,0,0,True,PASS
+disorder,targeted_disorder_long.csv,Shared data workspace,Multi-label,133,5,92,92,0,0,True,PASS

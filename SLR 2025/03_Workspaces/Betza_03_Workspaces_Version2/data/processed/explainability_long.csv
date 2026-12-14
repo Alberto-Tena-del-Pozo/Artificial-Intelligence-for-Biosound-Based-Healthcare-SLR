@@ -1,0 +1,93 @@
+Study ID,Explainability RAW component,Explainability standardized
+2,No explainability,No explainability
+9,No explainability,No explainability
+10,No explainability,No explainability
+11,No explainability,No explainability
+13,No explainability,No explainability
+18,No explainability,No explainability
+19,Dedicated XAI methods (SHAP),Dedicated XAI methods
+21,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+23,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+32,No explainability,No explainability
+37,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+51,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+52,No explainability,No explainability
+55,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+57,No explainability,No explainability
+59,No explainability,No explainability
+60,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+77,No explainability,No explainability
+78,No explainability,No explainability
+110,No explainability,No explainability
+111,No explainability,No explainability
+121,No explainability,No explainability
+123,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+131,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+138,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+139,No explainability,No explainability
+142,No explainability,No explainability
+151,No explainability,No explainability
+154,No explainability,No explainability
+157,No explainability,No explainability
+161,No explainability,No explainability
+162,No explainability,No explainability
+165,No explainability,No explainability
+172,No explainability,No explainability
+176,No explainability,No explainability
+177,No explainability,No explainability
+178,No explainability,No explainability
+191,No explainability,No explainability
+192,No explainability,No explainability
+194,No explainability,No explainability
+197,No explainability,No explainability
+211,No explainability,No explainability
+222,No explainability,No explainability
+228,No explainability,No explainability
+230,No explainability,No explainability
+232,No explainability,No explainability
+234,No explainability,No explainability
+235,No explainability,No explainability
+240,No explainability,No explainability
+249,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+252,No explainability,No explainability
+257,No explainability,No explainability
+260,No explainability,No explainability
+264,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+266,No explainability,No explainability
+270,No explainability,No explainability
+271,No explainability,No explainability
+278,No explainability,No explainability
+279,No explainability,No explainability
+281,No explainability,No explainability
+291,No explainability,No explainability
+292,No explainability,No explainability
+295,Dedicated XAI methdods (SHAP),Dedicated XAI methods
+304,No explainability,No explainability
+305,No explainability,No explainability
+308,No explainability,No explainability
+312,No explainability,No explainability
+320,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+328,No explainability,No explainability
+336,No explainability,No explainability
+359,No explainability,No explainability
+363,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+365,No explainability,No explainability
+367,Dedicated XAI methdods (SHAP),Dedicated XAI methods
+374,No explainability,No explainability
+380,No explainability,No explainability
+381,Dedicated XAI methdods (SHAP),Dedicated XAI methods
+382,No explainability,No explainability
+394,No explainability,No explainability
+398,No explainability,No explainability
+400,No explainability,No explainability
+402,Intrinsic interpretability mechanisms,Intrinsic interpretability mechanisms
+403,No explainability,No explainability
+416,No explainability,No explainability
+418,Dedicated XAI methdods (LIME),Dedicated XAI methods
+430,Dedicated XAI methdods (SHAP; LIME; LRP),Dedicated XAI methods
+431,No explainability,No explainability
+444,Dedicated XAI methdods (SHAP),Dedicated XAI methods
+445,Dedicated XAI methdods (SHAP; PDP; ICE),Dedicated XAI methods
+446,Dedicated XAI methdods (SHAP),Dedicated XAI methods
+471,Dedicated XAI methdods (SHAP),Dedicated XAI methods
+472,No explainability,No explainability

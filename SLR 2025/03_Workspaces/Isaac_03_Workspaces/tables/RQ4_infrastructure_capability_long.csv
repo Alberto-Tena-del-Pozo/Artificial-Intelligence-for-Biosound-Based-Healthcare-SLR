@@ -1,0 +1,208 @@
+﻿Study ID,Infrastructure type,Computational capability
+2,Cloud server,Not reported
+9,Mobile device,Not reported
+9,Local workstation,GPU-accelerated
+9,Cloud server,Not reported
+10,Audio device,Not reported
+10,Mobile device,Not reported
+10,Cloud server,Not reported
+11,Mobile device,Not reported
+11,Cloud server,Not reported
+11,Local workstation,Not reported
+13,Local workstation,Not reported
+18,Mobile device,Not reported
+18,Local workstation,GPU-accelerated
+19,Mobile device,Not reported
+19,Cloud server,Not reported
+21,Mobile device,Not reported
+21,Server,Not reported
+23,Audio device,Not reported
+23,Mobile device,Not reported
+23,Cloud server,Not reported
+32,Wearable device,Not reported
+37,Local workstation,Not reported
+37,Mobile device,Not reported
+37,Audio device,Not reported
+37,Cloud server,Not reported
+51,Mobile device,Not reported
+51,Cloud server,Not reported
+52,Audio device,Not reported
+52,Edge device,Not reported
+52,Cloud server,Not reported
+55,Local workstation,Not reported
+55,Mobile device,Not reported
+57,Mobile device,Not reported
+57,Cloud server,Not reported
+59,Local workstation,Not reported
+59,Edge device,Not reported
+60,Mobile device,Not reported
+60,Cloud server,Not reported
+77,Mobile device,Not reported
+77,Local workstation,GPU-accelerated
+78,Mobile device,Not reported
+78,Cloud server,Not reported
+78,Local workstation,Not reported
+78,Audio device,Not reported
+110,Mobile device,Not reported
+110,Wearable device,Not reported
+110,Cloud server,Not reported
+111,Mobile device,Not reported
+111,Cloud server,Not reported
+121,Audio device,Not reported
+121,Smart sensor,Not reported
+121,Edge device,Not reported
+121,Cloud server,Not reported
+123,Edge device,Not reported
+123,Wearable device,Not reported
+131,Mobile device,Not reported
+138,Mobile device,Not reported
+139,Mobile device,Not reported
+139,Local workstation,GPU-accelerated
+142,Mobile device,Not reported
+142,Cloud server,Not reported
+151,Edge device,Not reported
+154,Mobile device,Not reported
+154,Server,Not reported
+157,Mobile device,Not reported
+157,Cloud server,Not reported
+161,Mobile device,Not reported
+161,Server,Not reported
+162,Smart sensor,Not reported
+162,Mobile device,Not reported
+162,Cloud server,Not reported
+165,Mobile device,Not reported
+165,Edge device,Not reported
+165,Audio device,Not reported
+165,Smart sensor,Not reported
+172,Wearable device,Not reported
+172,Server,Not reported
+176,Local workstation,GPU-accelerated
+176,Edge device,Not reported
+177,Smart sensor,Not reported
+177,Edge device,Not reported
+177,Cloud server,Not reported
+178,Mobile device,Not reported
+178,Wearable device,Not reported
+178,Edge device,Not reported
+178,Server,Not reported
+191,Mobile device,Not reported
+191,Local workstation,Not reported
+191,Cloud server,Not reported
+192,Edge device,Not reported
+192,Server,Not reported
+194,Local workstation,GPU-accelerated
+197,Edge device,NPU-accelerated
+197,Audio device,Not reported
+211,Edge device,Not reported
+211,Local workstation,GPU-accelerated
+222,Edge device,Not reported
+222,Audio device,Not reported
+228,Not reported,Not reported
+230,Edge device,Not reported
+230,Cloud server,Not reported
+232,Edge device,Not reported
+232,Local workstation,Not reported
+232,Mobile device,Not reported
+232,Audio device,Not reported
+234,Local workstation,Not reported
+234,Mobile device,Not reported
+234,Cloud server,Not reported
+235,Smart sensor,Not reported
+235,Edge device,Not reported
+240,Mobile device,Not reported
+240,Cloud server,Not reported
+249,Local workstation,GPU-accelerated
+249,Mobile device,Not reported
+252,Mobile device,Not reported
+252,Cloud server,Not reported
+252,Local workstation,GPU-accelerated
+257,Mobile device,Not reported
+257,Wearable device,Not reported
+257,Server,Not reported
+260,Mobile device,Not reported
+260,Wearable device,Not reported
+260,Server,Not reported
+260,Cloud server,Not reported
+260,Local workstation,Not reported
+264,Mobile device,Not reported
+266,Wearable device,Not reported
+266,Edge device,Not reported
+266,Mobile device,Not reported
+266,Cloud server,GPU-accelerated
+266,Server,Not reported
+270,Mobile device,Not reported
+270,Wearable device,Not reported
+270,Cloud server,Not reported
+271,Not reported,Not reported
+278,Mobile device,Not reported
+278,Cloud server,Not reported
+279,Mobile device,Not reported
+279,Local workstation,GPU-accelerated
+279,Cloud server,Not reported
+279,Smart sensor,Not reported
+281,Local workstation,GPU-accelerated
+281,Edge device,NPU-accelerated
+281,Wearable device,Not reported
+291,Mobile device,Not reported
+291,Smart sensor,Not reported
+292,Mobile device,Not reported
+292,Cloud server,Not reported
+292,Local workstation,CPU-based
+295,Local workstation,GPU-accelerated
+304,Cloud server,Not reported
+305,Local workstation,CPU-based
+308,Mobile device,Not reported
+308,Server,Not reported
+308,Local workstation,GPU-accelerated
+312,Mobile device,Not reported
+312,Cloud server,Not reported
+312,Local workstation,GPU-accelerated
+320,Edge device,Not reported
+320,Local workstation,GPU-accelerated
+328,Mobile device,Not reported
+336,Wearable device,Not reported
+336,Local workstation,GPU-accelerated
+359,Mobile device,Not reported
+359,Cloud server,Not reported
+359,Local workstation,Not reported
+363,Mobile device,Not reported
+363,Cloud server,Not reported
+365,Mobile device,Not reported
+365,Server,Not reported
+367,Mobile device,Not reported
+374,Mobile device,Not reported
+374,Server,Not reported
+380,Edge device,Not reported
+381,Wearable device,Not reported
+381,Cloud server,Not reported
+381,Local workstation,Not reported
+382,Wearable device,Not reported
+394,Wearable device,Not reported
+394,Mobile device,Not reported
+394,Server,Not reported
+398,Local workstation,GPU-accelerated
+400,Wearable device,Not reported
+400,Local workstation,Not reported
+402,Cloud server,GPU-accelerated
+402,Edge device,GPU-accelerated
+403,Smart sensor,Not reported
+403,Local workstation,GPU-accelerated
+416,Audio device,Not reported
+416,Edge device,GPU-accelerated
+416,Local workstation,Not reported
+418,Local workstation,GPU-accelerated
+430,Mobile device,Not reported
+430,Wearable device,Not reported
+430,Smart sensor,Not reported
+431,Mobile device,Not reported
+444,Wearable device,Not reported
+444,Edge device,GPU-accelerated
+444,Local workstation,GPU-accelerated
+445,Mobile device,Not reported
+445,Edge device,Not reported
+445,Cloud server,Not reported
+445,Local workstation,GPU-accelerated
+446,Local workstation,GPU-accelerated
+471,Local workstation,GPU-accelerated
+472,Mobile device,Not reported
+472,Cloud server,GPU-accelerated

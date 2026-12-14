@@ -1,0 +1,36 @@
+﻿Deployment maturity,Deployment strategy,Computational performance category,Studies reporting computational outcomes,Total studies in maturity–strategy group,Studies reporting category,Percentage among reporting studies,Percentage within full group,Percentage of corpus,Study IDs,BibTeX keys,Integrity status
+Pilot deployment,Cloud,Runtime performance,5,14,4,80.0,28.57142857142857,4.3478260869565215,"11, 60, 292, 312","AndreuPerez2021study11, Mishra2024study292, Rahman2022study312, Zhang2020study60",PASS
+Pilot deployment,Cloud,Model complexity,5,14,1,20.0,7.142857142857142,1.0869565217391304,9,Migliorelli2023study9,PASS
+Pilot deployment,Cloud,Training efficiency,5,14,1,20.0,7.142857142857142,1.0869565217391304,11,AndreuPerez2021study11,PASS
+Concept validation,Local,Runtime performance,2,3,2,100.0,66.66666666666666,2.1739130434782608,"13, 446","Das2025study446, Hamad2025study13",PASS
+Concept validation,Local,Model complexity,2,3,1,50.0,33.33333333333333,1.0869565217391304,446,Das2025study446,PASS
+Concept validation,Local,Resource footprint,2,3,1,50.0,33.33333333333333,1.0869565217391304,446,Das2025study446,PASS
+Functional prototype,Edge,Resource footprint,9,13,8,88.88888888888889,61.53846153846154,8.695652173913043,"59, 123, 151, 211, 281, 320, 382, 416","Al2024study151, Albini2025study123, Imran2025study416, Khan2025study59, Kim2025study281, Mahmood2024study320, TrongThanh2025study211, Wu2023study382",PASS
+Functional prototype,Edge,Runtime performance,9,13,8,88.88888888888889,61.53846153846154,8.695652173913043,"59, 123, 151, 211, 281, 320, 382, 416","Al2024study151, Albini2025study123, Imran2025study416, Khan2025study59, Kim2025study281, Mahmood2024study320, TrongThanh2025study211, Wu2023study382",PASS
+Functional prototype,Edge,Model complexity,9,13,2,22.22222222222222,15.384615384615385,2.1739130434782608,"382, 416","Imran2025study416, Wu2023study382",PASS
+Functional prototype,Edge,Training efficiency,9,13,1,11.11111111111111,7.6923076923076925,1.0869565217391304,18,Lauraitis2020study18,PASS
+Functional prototype,Cloud,Runtime performance,2,8,1,50.0,12.5,1.0869565217391304,51,Imran2020study51,PASS
+Functional prototype,Cloud,Training efficiency,2,8,1,50.0,12.5,1.0869565217391304,21,Carron2021study21,PASS
+Pilot deployment,Edge,Resource footprint,2,3,1,50.0,33.33333333333333,1.0869565217391304,32,He2022study32,PASS
+Pilot deployment,Edge,Training efficiency,2,3,1,50.0,33.33333333333333,1.0869565217391304,139,Lauraitis2020study139,PASS
+Concept validation,Cloud,Runtime performance,5,9,3,60.0,33.33333333333333,3.260869565217391,"37, 110, 157","Abirami2023study157, Anter2023study37, Harimoorthy2021study110",PASS
+Concept validation,Cloud,Model complexity,5,9,2,40.0,22.22222222222222,2.1739130434782608,"278, 279","Kiruthika2025study279, Pandey2024study278",PASS
+Concept validation,Cloud,Training efficiency,5,9,1,20.0,11.11111111111111,1.0869565217391304,37,Anter2023study37,PASS
+Concept validation,Edge–Cloud,Communication efficiency,3,5,2,66.66666666666666,40.0,2.1739130434782608,"230, 444","Ibam2026study444, Raza2021study230",PASS
+Concept validation,Edge–Cloud,Runtime performance,3,5,2,66.66666666666666,40.0,2.1739130434782608,"52, 444","Ibam2026study444, Saleh2024study52",PASS
+Concept validation,Edge–Cloud,Model complexity,3,5,1,33.33333333333333,20.0,1.0869565217391304,444,Ibam2026study444,PASS
+Concept validation,Edge–Cloud,Resource footprint,3,5,1,33.33333333333333,20.0,1.0869565217391304,444,Ibam2026study444,PASS
+Concept validation,Edge–Cloud,Training efficiency,3,5,1,33.33333333333333,20.0,1.0869565217391304,52,Saleh2024study52,PASS
+Concept validation,Edge,Model complexity,9,14,6,66.66666666666666,42.857142857142854,6.521739130434782,"55, 336, 380, 418, 430, 471","Ain2026study430, Ali2024study380, Amato2021study55, Guo2026study471, Saha2025study336, Wang2026study418",PASS
+Concept validation,Edge,Runtime performance,9,14,6,66.66666666666666,42.857142857142854,6.521739130434782,"55, 176, 177, 235, 418, 471","Abadade2024study177, Amato2021study55, Guo2026study471, Pragadeeswaran2025study235, Uddin2020study176, Wang2026study418",PASS
+Concept validation,Edge,Resource footprint,9,14,3,33.33333333333333,21.428571428571427,3.260869565217391,"177, 235, 418","Abadade2024study177, Pragadeeswaran2025study235, Wang2026study418",PASS
+Concept validation,Edge,Communication efficiency,9,14,1,11.11111111111111,7.142857142857142,1.0869565217391304,235,Pragadeeswaran2025study235,PASS
+Concept validation,Edge,Training efficiency,9,14,1,11.11111111111111,7.142857142857142,1.0869565217391304,176,Uddin2020study176,PASS
+Concept validation,Federated Edge,Communication efficiency,6,11,4,66.66666666666666,36.36363636363637,4.3478260869565215,"178, 228, 305, 398","Kumar2025study178, Pratihar2025study228, Shaikh2023study398, Thandu2024study305",PASS
+Concept validation,Federated Edge,Training efficiency,6,11,3,50.0,27.27272727272727,3.260869565217391,"228, 295, 398","Jabbar2025study295, Pratihar2025study228, Shaikh2023study398",PASS
+Concept validation,Federated Edge,Model complexity,6,11,2,33.33333333333333,18.181818181818183,2.1739130434782608,"295, 402","Jabbar2025study295, Jabbar2026study402",PASS
+Concept validation,Federated Edge,Resource footprint,6,11,2,33.33333333333333,18.181818181818183,2.1739130434782608,"178, 295","Jabbar2025study295, Kumar2025study178",PASS
+Concept validation,Federated Edge,Runtime performance,6,11,2,33.33333333333333,18.181818181818183,2.1739130434782608,"295, 402","Jabbar2025study295, Jabbar2026study402",PASS
+Functional prototype,Federated Edge,Runtime performance,1,1,1,100.0,100.0,1.0869565217391304,191,Hoang2023study191,PASS
+Pilot deployment,Edge–Cloud,Resource footprint,2,3,2,100.0,66.66666666666666,2.1739130434782608,"266, 381","TranAnh2022study266, Wu2024study381",PASS
+Pilot deployment,Edge–Cloud,Runtime performance,2,3,1,50.0,33.33333333333333,1.0869565217391304,266,TranAnh2022study266,PASS

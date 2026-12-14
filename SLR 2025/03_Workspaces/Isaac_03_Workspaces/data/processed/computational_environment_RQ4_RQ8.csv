@@ -1,0 +1,10 @@
+﻿Component,Version,Status
+Python,3.11.15,Available
+Python implementation,CPython,Available
+Platform,Windows-10-10.0.26300-SP0,Available
+Architecture,AMD64,Available
+pandas,3.0.3,Available
+numpy,2.4.6,Available
+matplotlib,3.11.0,Available
+scipy,1.17.1,Available
+openpyxl,3.1.5,Available

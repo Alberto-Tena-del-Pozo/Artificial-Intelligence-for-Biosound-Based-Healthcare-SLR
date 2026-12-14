@@ -1,0 +1,129 @@
+﻿Relationship,Row dimension,Row category,Column dimension,Column category,n,Category studies,Percentage within category,Percentage of corpus,Corpus denominator
+Validation strategy by deployment maturity,Validation strategy,Hold-out validation,Deployment maturity,Concept validation,29,43,67.44186046511628,31.521739130434785,92
+Validation strategy by deployment maturity,Validation strategy,Cross-validation,Deployment maturity,Concept validation,19,43,44.18604651162791,20.652173913043477,92
+Validation strategy by deployment maturity,Validation strategy,External validation,Deployment maturity,Concept validation,3,43,6.976744186046512,3.260869565217391,92
+Validation strategy by deployment maturity,Validation strategy,Federated or distributed validation,Deployment maturity,Concept validation,4,43,9.30232558139535,4.3478260869565215,92
+Validation strategy by deployment maturity,Validation strategy,Temporal or longitudinal validation,Deployment maturity,Concept validation,1,43,2.3255813953488373,1.0869565217391304,92
+Validation strategy by deployment maturity,Validation strategy,Not reported,Deployment maturity,Concept validation,4,43,9.30232558139535,4.3478260869565215,92
+Validation strategy by deployment maturity,Validation strategy,Hold-out validation,Deployment maturity,Functional prototype,18,28,64.28571428571429,19.565217391304348,92
+Validation strategy by deployment maturity,Validation strategy,Cross-validation,Deployment maturity,Functional prototype,13,28,46.42857142857143,14.130434782608695,92
+Validation strategy by deployment maturity,Validation strategy,External validation,Deployment maturity,Functional prototype,3,28,10.714285714285714,3.260869565217391,92
+Validation strategy by deployment maturity,Validation strategy,Federated or distributed validation,Deployment maturity,Functional prototype,1,28,3.571428571428571,1.0869565217391304,92
+Validation strategy by deployment maturity,Validation strategy,Temporal or longitudinal validation,Deployment maturity,Functional prototype,0,28,0.0,0.0,92
+Validation strategy by deployment maturity,Validation strategy,Not reported,Deployment maturity,Functional prototype,2,28,7.142857142857142,2.1739130434782608,92
+Validation strategy by deployment maturity,Validation strategy,Hold-out validation,Deployment maturity,Pilot deployment,11,21,52.38095238095239,11.956521739130435,92
+Validation strategy by deployment maturity,Validation strategy,Cross-validation,Deployment maturity,Pilot deployment,14,21,66.66666666666666,15.217391304347828,92
+Validation strategy by deployment maturity,Validation strategy,External validation,Deployment maturity,Pilot deployment,6,21,28.57142857142857,6.521739130434782,92
+Validation strategy by deployment maturity,Validation strategy,Federated or distributed validation,Deployment maturity,Pilot deployment,0,21,0.0,0.0,92
+Validation strategy by deployment maturity,Validation strategy,Temporal or longitudinal validation,Deployment maturity,Pilot deployment,1,21,4.761904761904762,1.0869565217391304,92
+Validation strategy by deployment maturity,Validation strategy,Not reported,Deployment maturity,Pilot deployment,0,21,0.0,0.0,92
+Validation strategy by validation independence,Validation strategy,Hold-out validation,Validation independence,Subject-independent evaluation,10,16,62.5,10.869565217391305,92
+Validation strategy by validation independence,Validation strategy,Cross-validation,Validation independence,Subject-independent evaluation,12,16,75.0,13.043478260869565,92
+Validation strategy by validation independence,Validation strategy,External validation,Validation independence,Subject-independent evaluation,4,16,25.0,4.3478260869565215,92
+Validation strategy by validation independence,Validation strategy,Federated or distributed validation,Validation independence,Subject-independent evaluation,0,16,0.0,0.0,92
+Validation strategy by validation independence,Validation strategy,Temporal or longitudinal validation,Validation independence,Subject-independent evaluation,1,16,6.25,1.0869565217391304,92
+Validation strategy by validation independence,Validation strategy,Not reported,Validation independence,Subject-independent evaluation,0,16,0.0,0.0,92
+Validation strategy by validation independence,Validation strategy,Hold-out validation,Validation independence,Not explicitly subject-independent,48,76,63.1578947368421,52.17391304347826,92
+Validation strategy by validation independence,Validation strategy,Cross-validation,Validation independence,Not explicitly subject-independent,34,76,44.73684210526316,36.95652173913043,92
+Validation strategy by validation independence,Validation strategy,External validation,Validation independence,Not explicitly subject-independent,8,76,10.526315789473683,8.695652173913043,92
+Validation strategy by validation independence,Validation strategy,Federated or distributed validation,Validation independence,Not explicitly subject-independent,5,76,6.578947368421052,5.434782608695652,92
+Validation strategy by validation independence,Validation strategy,Temporal or longitudinal validation,Validation independence,Not explicitly subject-independent,1,76,1.3157894736842104,1.0869565217391304,92
+Validation strategy by validation independence,Validation strategy,Not reported,Validation independence,Not explicitly subject-independent,6,76,7.894736842105263,6.521739130434782,92
+Validation independence by clinical domain,Validation independence,Subject-independent evaluation,Clinical / healthcare domain,Neurological disorders,6,31,19.35483870967742,6.521739130434782,92
+Validation independence by clinical domain,Validation independence,Not explicitly subject-independent,Clinical / healthcare domain,Neurological disorders,25,31,80.64516129032258,27.173913043478258,92
+Validation independence by clinical domain,Validation independence,Subject-independent evaluation,Clinical / healthcare domain,Respiratory disorders,6,31,19.35483870967742,6.521739130434782,92
+Validation independence by clinical domain,Validation independence,Not explicitly subject-independent,Clinical / healthcare domain,Respiratory disorders,25,31,80.64516129032258,27.173913043478258,92
+Validation independence by clinical domain,Validation independence,Subject-independent evaluation,Clinical / healthcare domain,Other disorders / healthcare applications,3,11,27.27272727272727,3.260869565217391,92
+Validation independence by clinical domain,Validation independence,Not explicitly subject-independent,Clinical / healthcare domain,Other disorders / healthcare applications,8,11,72.72727272727273,8.695652173913043,92
+Validation independence by clinical domain,Validation independence,Subject-independent evaluation,Clinical / healthcare domain,Mental health,2,10,20.0,2.1739130434782608,92
+Validation independence by clinical domain,Validation independence,Not explicitly subject-independent,Clinical / healthcare domain,Mental health,8,10,80.0,8.695652173913043,92
+Validation independence by clinical domain,Validation independence,Subject-independent evaluation,Clinical / healthcare domain,Sleep-related disorders,0,8,0.0,0.0,92
+Validation independence by clinical domain,Validation independence,Not explicitly subject-independent,Clinical / healthcare domain,Sleep-related disorders,8,8,100.0,8.695652173913043,92
+Validation independence by clinical domain,Validation independence,Subject-independent evaluation,Clinical / healthcare domain,Speech/voice and communication disorders,1,4,25.0,1.0869565217391304,92
+Validation independence by clinical domain,Validation independence,Not explicitly subject-independent,Clinical / healthcare domain,Speech/voice and communication disorders,3,4,75.0,3.260869565217391,92
+Validation independence by clinical domain,Validation independence,Subject-independent evaluation,Clinical / healthcare domain,Cardiovascular disorders,0,1,0.0,0.0,92
+Validation independence by clinical domain,Validation independence,Not explicitly subject-independent,Clinical / healthcare domain,Cardiovascular disorders,1,1,100.0,1.0869565217391304,92
+Validation strategy by publication year,Validation strategy,Hold-out validation,Publication year,2020,5,8,62.5,5.434782608695652,92
+Validation strategy by publication year,Validation strategy,Cross-validation,Publication year,2020,6,8,75.0,6.521739130434782,92
+Validation strategy by publication year,Validation strategy,External validation,Publication year,2020,1,8,12.5,1.0869565217391304,92
+Validation strategy by publication year,Validation strategy,Federated or distributed validation,Publication year,2020,0,8,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Temporal or longitudinal validation,Publication year,2020,0,8,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Not reported,Publication year,2020,0,8,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Hold-out validation,Publication year,2021,7,12,58.333333333333336,7.608695652173914,92
+Validation strategy by publication year,Validation strategy,Cross-validation,Publication year,2021,4,12,33.33333333333333,4.3478260869565215,92
+Validation strategy by publication year,Validation strategy,External validation,Publication year,2021,2,12,16.666666666666664,2.1739130434782608,92
+Validation strategy by publication year,Validation strategy,Federated or distributed validation,Publication year,2021,0,12,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Temporal or longitudinal validation,Publication year,2021,0,12,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Not reported,Publication year,2021,2,12,16.666666666666664,2.1739130434782608,92
+Validation strategy by publication year,Validation strategy,Hold-out validation,Publication year,2022,6,9,66.66666666666666,6.521739130434782,92
+Validation strategy by publication year,Validation strategy,Cross-validation,Publication year,2022,3,9,33.33333333333333,3.260869565217391,92
+Validation strategy by publication year,Validation strategy,External validation,Publication year,2022,2,9,22.22222222222222,2.1739130434782608,92
+Validation strategy by publication year,Validation strategy,Federated or distributed validation,Publication year,2022,0,9,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Temporal or longitudinal validation,Publication year,2022,0,9,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Not reported,Publication year,2022,0,9,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Hold-out validation,Publication year,2023,8,15,53.333333333333336,8.695652173913043,92
+Validation strategy by publication year,Validation strategy,Cross-validation,Publication year,2023,8,15,53.333333333333336,8.695652173913043,92
+Validation strategy by publication year,Validation strategy,External validation,Publication year,2023,1,15,6.666666666666667,1.0869565217391304,92
+Validation strategy by publication year,Validation strategy,Federated or distributed validation,Publication year,2023,2,15,13.333333333333334,2.1739130434782608,92
+Validation strategy by publication year,Validation strategy,Temporal or longitudinal validation,Publication year,2023,1,15,6.666666666666667,1.0869565217391304,92
+Validation strategy by publication year,Validation strategy,Not reported,Publication year,2023,2,15,13.333333333333334,2.1739130434782608,92
+Validation strategy by publication year,Validation strategy,Hold-out validation,Publication year,2024,10,19,52.63157894736842,10.869565217391305,92
+Validation strategy by publication year,Validation strategy,Cross-validation,Publication year,2024,10,19,52.63157894736842,10.869565217391305,92
+Validation strategy by publication year,Validation strategy,External validation,Publication year,2024,0,19,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Federated or distributed validation,Publication year,2024,0,19,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Temporal or longitudinal validation,Publication year,2024,1,19,5.263157894736842,1.0869565217391304,92
+Validation strategy by publication year,Validation strategy,Not reported,Publication year,2024,1,19,5.263157894736842,1.0869565217391304,92
+Validation strategy by publication year,Validation strategy,Hold-out validation,Publication year,2025,16,21,76.19047619047619,17.391304347826086,92
+Validation strategy by publication year,Validation strategy,Cross-validation,Publication year,2025,12,21,57.14285714285714,13.043478260869565,92
+Validation strategy by publication year,Validation strategy,External validation,Publication year,2025,5,21,23.809523809523807,5.434782608695652,92
+Validation strategy by publication year,Validation strategy,Federated or distributed validation,Publication year,2025,3,21,14.285714285714285,3.260869565217391,92
+Validation strategy by publication year,Validation strategy,Temporal or longitudinal validation,Publication year,2025,0,21,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Not reported,Publication year,2025,1,21,4.761904761904762,1.0869565217391304,92
+Validation strategy by publication year,Validation strategy,Hold-out validation,Publication year,2026,6,8,75.0,6.521739130434782,92
+Validation strategy by publication year,Validation strategy,Cross-validation,Publication year,2026,3,8,37.5,3.260869565217391,92
+Validation strategy by publication year,Validation strategy,External validation,Publication year,2026,1,8,12.5,1.0869565217391304,92
+Validation strategy by publication year,Validation strategy,Federated or distributed validation,Publication year,2026,0,8,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Temporal or longitudinal validation,Publication year,2026,0,8,0.0,0.0,92
+Validation strategy by publication year,Validation strategy,Not reported,Publication year,2026,0,8,0.0,0.0,92
+ML metric by deployment maturity,ML metric,Accuracy,Deployment maturity,Concept validation,37,43,86.04651162790698,40.21739130434783,92
+ML metric by deployment maturity,ML metric,Sensitivity,Deployment maturity,Concept validation,32,43,74.4186046511628,34.78260869565217,92
+ML metric by deployment maturity,ML metric,F-score,Deployment maturity,Concept validation,30,43,69.76744186046511,32.608695652173914,92
+ML metric by deployment maturity,ML metric,Precision,Deployment maturity,Concept validation,23,43,53.48837209302325,25.0,92
+ML metric by deployment maturity,ML metric,Specificity,Deployment maturity,Concept validation,15,43,34.883720930232556,16.304347826086957,92
+ML metric by deployment maturity,ML metric,AUC,Deployment maturity,Concept validation,17,43,39.53488372093023,18.478260869565215,92
+ML metric by deployment maturity,ML metric,Other classification metrics,Deployment maturity,Concept validation,3,43,6.976744186046512,3.260869565217391,92
+ML metric by deployment maturity,ML metric,Matthews correlation coefficient (MCC),Deployment maturity,Concept validation,4,43,9.30232558139535,4.3478260869565215,92
+ML metric by deployment maturity,ML metric,Balanced accuracy,Deployment maturity,Concept validation,1,43,2.3255813953488373,1.0869565217391304,92
+ML metric by deployment maturity,ML metric,MAE,Deployment maturity,Concept validation,3,43,6.976744186046512,3.260869565217391,92
+ML metric by deployment maturity,ML metric,RMSE,Deployment maturity,Concept validation,3,43,6.976744186046512,3.260869565217391,92
+ML metric by deployment maturity,ML metric,MSE,Deployment maturity,Concept validation,2,43,4.651162790697675,2.1739130434782608,92
+ML metric by deployment maturity,ML metric,Correlation coefficient,Deployment maturity,Concept validation,1,43,2.3255813953488373,1.0869565217391304,92
+ML metric by deployment maturity,ML metric,R-squared,Deployment maturity,Concept validation,0,43,0.0,0.0,92
+ML metric by deployment maturity,ML metric,Accuracy,Deployment maturity,Functional prototype,24,28,85.71428571428571,26.08695652173913,92
+ML metric by deployment maturity,ML metric,Sensitivity,Deployment maturity,Functional prototype,21,28,75.0,22.82608695652174,92
+ML metric by deployment maturity,ML metric,F-score,Deployment maturity,Functional prototype,16,28,57.14285714285714,17.391304347826086,92
+ML metric by deployment maturity,ML metric,Precision,Deployment maturity,Functional prototype,15,28,53.57142857142857,16.304347826086957,92
+ML metric by deployment maturity,ML metric,Specificity,Deployment maturity,Functional prototype,13,28,46.42857142857143,14.130434782608695,92
+ML metric by deployment maturity,ML metric,AUC,Deployment maturity,Functional prototype,6,28,21.428571428571427,6.521739130434782,92
+ML metric by deployment maturity,ML metric,Other classification metrics,Deployment maturity,Functional prototype,2,28,7.142857142857142,2.1739130434782608,92
+ML metric by deployment maturity,ML metric,Matthews correlation coefficient (MCC),Deployment maturity,Functional prototype,1,28,3.571428571428571,1.0869565217391304,92
+ML metric by deployment maturity,ML metric,Balanced accuracy,Deployment maturity,Functional prototype,1,28,3.571428571428571,1.0869565217391304,92
+ML metric by deployment maturity,ML metric,MAE,Deployment maturity,Functional prototype,0,28,0.0,0.0,92
+ML metric by deployment maturity,ML metric,RMSE,Deployment maturity,Functional prototype,0,28,0.0,0.0,92
+ML metric by deployment maturity,ML metric,MSE,Deployment maturity,Functional prototype,0,28,0.0,0.0,92
+ML metric by deployment maturity,ML metric,Correlation coefficient,Deployment maturity,Functional prototype,0,28,0.0,0.0,92
+ML metric by deployment maturity,ML metric,R-squared,Deployment maturity,Functional prototype,0,28,0.0,0.0,92
+ML metric by deployment maturity,ML metric,Accuracy,Deployment maturity,Pilot deployment,10,21,47.61904761904761,10.869565217391305,92
+ML metric by deployment maturity,ML metric,Sensitivity,Deployment maturity,Pilot deployment,13,21,61.904761904761905,14.130434782608695,92
+ML metric by deployment maturity,ML metric,F-score,Deployment maturity,Pilot deployment,8,21,38.095238095238095,8.695652173913043,92
+ML metric by deployment maturity,ML metric,Precision,Deployment maturity,Pilot deployment,9,21,42.857142857142854,9.782608695652174,92
+ML metric by deployment maturity,ML metric,Specificity,Deployment maturity,Pilot deployment,9,21,42.857142857142854,9.782608695652174,92
+ML metric by deployment maturity,ML metric,AUC,Deployment maturity,Pilot deployment,10,21,47.61904761904761,10.869565217391305,92
+ML metric by deployment maturity,ML metric,Other classification metrics,Deployment maturity,Pilot deployment,4,21,19.047619047619047,4.3478260869565215,92
+ML metric by deployment maturity,ML metric,Matthews correlation coefficient (MCC),Deployment maturity,Pilot deployment,1,21,4.761904761904762,1.0869565217391304,92
+ML metric by deployment maturity,ML metric,Balanced accuracy,Deployment maturity,Pilot deployment,1,21,4.761904761904762,1.0869565217391304,92
+ML metric by deployment maturity,ML metric,MAE,Deployment maturity,Pilot deployment,1,21,4.761904761904762,1.0869565217391304,92
+ML metric by deployment maturity,ML metric,RMSE,Deployment maturity,Pilot deployment,1,21,4.761904761904762,1.0869565217391304,92
+ML metric by deployment maturity,ML metric,MSE,Deployment maturity,Pilot deployment,0,21,0.0,0.0,92
+ML metric by deployment maturity,ML metric,Correlation coefficient,Deployment maturity,Pilot deployment,0,21,0.0,0.0,92
+ML metric by deployment maturity,ML metric,R-squared,Deployment maturity,Pilot deployment,1,21,4.761904761904762,1.0869565217391304,92

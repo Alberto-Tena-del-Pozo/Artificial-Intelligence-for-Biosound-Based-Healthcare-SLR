@@ -1,0 +1,4 @@
+﻿Relationship,Privacy categories,Computational categories,Matrix cells,Study-category combinations,Exact matrix correspondence,Aggregated category correspondence,Integrity status
+privacy_deployment,12,6,72,145,True,True,PASS
+privacy_maturity,12,3,36,145,True,True,PASS
+privacy_realtime,12,4,48,145,True,True,PASS

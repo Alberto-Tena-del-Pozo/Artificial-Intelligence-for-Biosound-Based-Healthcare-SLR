@@ -1,0 +1,6 @@
+﻿Infrastructure type,Computational capability,n,Study IDs,%
+Local workstation,GPU-accelerated,23,"9, 18, 77, 139, 176, 194, 211, 249, 252, 279, 281, 295, 308, 312, 320, 336, 398, 403, 418, 444, 445, 446, 471",25.0
+Cloud server,GPU-accelerated,3,"266, 402, 472",3.260869565217391
+Edge device,GPU-accelerated,3,"402, 416, 444",3.260869565217391
+Edge device,NPU-accelerated,2,"197, 281",2.1739130434782608
+Local workstation,CPU-based,2,"292, 305",2.1739130434782608

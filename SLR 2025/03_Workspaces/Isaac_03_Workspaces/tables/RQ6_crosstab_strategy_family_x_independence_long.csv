@@ -1,0 +1,130 @@
+﻿Study ID,Validation strategy family,Validation independence
+2,Hold-out validation,Not explicitly subject-independent
+9,Hold-out validation,Not explicitly subject-independent
+10,Hold-out validation,Not explicitly subject-independent
+11,Cross-validation,Not explicitly subject-independent
+13,Cross-validation,Not explicitly subject-independent
+18,Cross-validation,Subject-independent evaluation
+18,Hold-out validation,Subject-independent evaluation
+19,Cross-validation,Subject-independent evaluation
+21,External validation,Subject-independent evaluation
+21,Hold-out validation,Subject-independent evaluation
+23,Cross-validation,Subject-independent evaluation
+32,Hold-out validation,Not explicitly subject-independent
+37,Cross-validation,Not explicitly subject-independent
+37,Hold-out validation,Not explicitly subject-independent
+51,Cross-validation,Not explicitly subject-independent
+52,Cross-validation,Not explicitly subject-independent
+55,Cross-validation,Subject-independent evaluation
+55,External validation,Subject-independent evaluation
+55,Hold-out validation,Subject-independent evaluation
+57,Hold-out validation,Not explicitly subject-independent
+59,Cross-validation,Not explicitly subject-independent
+59,Hold-out validation,Not explicitly subject-independent
+60,Cross-validation,Not explicitly subject-independent
+60,External validation,Not explicitly subject-independent
+60,Hold-out validation,Not explicitly subject-independent
+77,Not reported,Not explicitly subject-independent
+78,Hold-out validation,Not explicitly subject-independent
+110,Hold-out validation,Not explicitly subject-independent
+111,Hold-out validation,Not explicitly subject-independent
+121,Hold-out validation,Not explicitly subject-independent
+123,Cross-validation,Subject-independent evaluation
+123,Hold-out validation,Subject-independent evaluation
+131,Hold-out validation,Subject-independent evaluation
+138,Cross-validation,Subject-independent evaluation
+139,Hold-out validation,Not explicitly subject-independent
+142,Hold-out validation,Not explicitly subject-independent
+151,Cross-validation,Not explicitly subject-independent
+154,Cross-validation,Not explicitly subject-independent
+154,External validation,Not explicitly subject-independent
+157,Cross-validation,Not explicitly subject-independent
+157,Hold-out validation,Not explicitly subject-independent
+161,Cross-validation,Not explicitly subject-independent
+161,External validation,Not explicitly subject-independent
+161,Hold-out validation,Not explicitly subject-independent
+162,External validation,Not explicitly subject-independent
+162,Hold-out validation,Not explicitly subject-independent
+165,Cross-validation,Subject-independent evaluation
+165,External validation,Subject-independent evaluation
+165,Hold-out validation,Subject-independent evaluation
+172,Not reported,Not explicitly subject-independent
+176,Cross-validation,Not explicitly subject-independent
+177,Hold-out validation,Not explicitly subject-independent
+178,Cross-validation,Not explicitly subject-independent
+178,Hold-out validation,Not explicitly subject-independent
+191,Cross-validation,Not explicitly subject-independent
+191,Federated or distributed validation,Not explicitly subject-independent
+192,Not reported,Not explicitly subject-independent
+194,Federated or distributed validation,Not explicitly subject-independent
+194,Hold-out validation,Not explicitly subject-independent
+197,Hold-out validation,Not explicitly subject-independent
+211,Hold-out validation,Not explicitly subject-independent
+222,Hold-out validation,Not explicitly subject-independent
+228,Hold-out validation,Not explicitly subject-independent
+230,Cross-validation,Not explicitly subject-independent
+232,Cross-validation,Not explicitly subject-independent
+232,Hold-out validation,Not explicitly subject-independent
+234,Hold-out validation,Not explicitly subject-independent
+235,Cross-validation,Not explicitly subject-independent
+235,Hold-out validation,Not explicitly subject-independent
+240,Cross-validation,Subject-independent evaluation
+240,External validation,Subject-independent evaluation
+240,Hold-out validation,Subject-independent evaluation
+249,Cross-validation,Not explicitly subject-independent
+252,Cross-validation,Subject-independent evaluation
+257,Cross-validation,Not explicitly subject-independent
+260,Temporal or longitudinal validation,Not explicitly subject-independent
+264,Cross-validation,Subject-independent evaluation
+264,Hold-out validation,Subject-independent evaluation
+264,Temporal or longitudinal validation,Subject-independent evaluation
+266,Hold-out validation,Subject-independent evaluation
+270,Cross-validation,Not explicitly subject-independent
+271,Federated or distributed validation,Not explicitly subject-independent
+271,Hold-out validation,Not explicitly subject-independent
+278,Cross-validation,Not explicitly subject-independent
+279,Not reported,Not explicitly subject-independent
+281,Hold-out validation,Not explicitly subject-independent
+291,External validation,Not explicitly subject-independent
+291,Hold-out validation,Not explicitly subject-independent
+292,Hold-out validation,Not explicitly subject-independent
+295,Cross-validation,Not explicitly subject-independent
+295,Federated or distributed validation,Not explicitly subject-independent
+304,Federated or distributed validation,Not explicitly subject-independent
+304,Hold-out validation,Not explicitly subject-independent
+305,Hold-out validation,Not explicitly subject-independent
+308,Cross-validation,Not explicitly subject-independent
+308,External validation,Not explicitly subject-independent
+312,Cross-validation,Not explicitly subject-independent
+320,Cross-validation,Not explicitly subject-independent
+320,Hold-out validation,Not explicitly subject-independent
+328,Hold-out validation,Not explicitly subject-independent
+336,Cross-validation,Not explicitly subject-independent
+336,Hold-out validation,Not explicitly subject-independent
+359,Not reported,Not explicitly subject-independent
+363,Cross-validation,Not explicitly subject-independent
+365,Cross-validation,Not explicitly subject-independent
+367,Cross-validation,Not explicitly subject-independent
+374,Cross-validation,Not explicitly subject-independent
+380,Cross-validation,Not explicitly subject-independent
+380,Hold-out validation,Not explicitly subject-independent
+381,Cross-validation,Not explicitly subject-independent
+381,Hold-out validation,Not explicitly subject-independent
+382,Hold-out validation,Not explicitly subject-independent
+394,Hold-out validation,Not explicitly subject-independent
+398,Not reported,Not explicitly subject-independent
+400,Hold-out validation,Not explicitly subject-independent
+402,Hold-out validation,Not explicitly subject-independent
+403,Cross-validation,Not explicitly subject-independent
+416,External validation,Not explicitly subject-independent
+416,Hold-out validation,Not explicitly subject-independent
+418,Hold-out validation,Not explicitly subject-independent
+430,Hold-out validation,Not explicitly subject-independent
+431,Hold-out validation,Not explicitly subject-independent
+444,Cross-validation,Not explicitly subject-independent
+444,External validation,Not explicitly subject-independent
+444,Hold-out validation,Not explicitly subject-independent
+445,Hold-out validation,Subject-independent evaluation
+446,Cross-validation,Subject-independent evaluation
+471,Hold-out validation,Not explicitly subject-independent
+472,Cross-validation,Subject-independent evaluation

@@ -1,0 +1,27 @@
+﻿Detailed ML metric,Analytical ML metric category,Conceptual metric family
+Accuracy,Accuracy,Classification metrics
+Mean recognition rate,Accuracy,Classification metrics
+Class-specific correct classification rate,Accuracy,Classification metrics
+Balanced accuracy,Balanced accuracy,Classification metrics
+Sensitivity,Sensitivity,Classification metrics
+Specificity,Specificity,Classification metrics
+Precision,Precision,Classification metrics
+F1-score,F-score,Classification metrics
+F-score,F-score,Classification metrics
+ROC-AUC,AUC,Classification metrics
+PR-AUC,AUC,Classification metrics
+AUC (unspecified),AUC,Classification metrics
+Matthews correlation coefficient,Matthews correlation coefficient (MCC),Classification metrics
+Cohen's kappa,Other classification metrics,Classification metrics
+NPV,Other classification metrics,Classification metrics
+EER,Other classification metrics,Classification metrics
+Geometric mean (G-mean),Other classification metrics,Classification metrics
+d-prime (d′),Other classification metrics,Classification metrics
+False positives per hour,Other classification metrics,Classification metrics
+False positive rate,Other classification metrics,Classification metrics
+MAE,MAE,Regression metrics
+MSE,MSE,Regression metrics
+RMSE,RMSE,Regression metrics
+R-squared,R-squared,Regression metrics
+Correlation coefficient,Correlation coefficient,Regression metrics
+Not reported,Not reported,Not reported

@@ -1,0 +1,134 @@
+Study ID,Additional data RAW component,Additional data family
+2,Chest X-ray images,Imaging / video
+2,CT images,Imaging / video
+9,None reported,None reported
+10,None reported,None reported
+11,None reported,None reported
+13,None reported,None reported
+18,Motor assessments,Clinical / assessment data
+18,Cognitive assessments (SAGE),Clinical / assessment data
+18,Physical activity and energy-expenditure measures,Motion / behavioural / device-sensor data
+18,Demographic and lifestyle questionnaire information,Demographic / contextual / lifestyle data
+19,None reported,None reported
+21,Demographic variables,Demographic / contextual / lifestyle data
+23,Facial behavioural descriptors,Behavioural descriptors
+23,Textual / linguistic data (manual transcripts),Textual / linguistic data
+32,None reported,None reported
+37,None reported,None reported
+51,None reported,None reported
+52,None reported,None reported
+55,None reported,None reported
+57,None reported,None reported
+59,None reported,None reported
+60,Demographic variables,Demographic / contextual / lifestyle data
+77,Demographic variables,Demographic / contextual / lifestyle data
+77,Respiratory condition,Respiratory / sleep physiological data
+77,Clinical symptoms,Clinical / assessment data
+78,None reported,None reported
+110,None reported,None reported
+111,None reported,None reported
+121,Electroglottography (EGG),Physiological / electrophysiological signals
+123,Kinematic signals,Motion / behavioural / device-sensor data
+123,Demographic variables,Demographic / contextual / lifestyle data
+131,None reported,None reported
+138,Demographic variables,Demographic / contextual / lifestyle data
+139,None reported,None reported
+142,None reported,None reported
+151,None reported,None reported
+154,None reported,None reported
+157,None reported,None reported
+161,None reported,None reported
+162,None reported,None reported
+165,None reported,None reported
+172,None reported,None reported
+176,None reported,None reported
+177,None reported,None reported
+178,None reported,None reported
+191,None reported,None reported
+192,MRI images,Imaging / video
+194,None reported,None reported
+197,None reported,None reported
+211,Demographic variables,Demographic / contextual / lifestyle data
+211,Anthropometric variables,Demographic / contextual / lifestyle data
+222,None reported,None reported
+228,None reported,None reported
+230,None reported,None reported
+232,Heart rate,Other physiological / vital-sign data
+232,Triaxial accelerometer signals,Motion / behavioural / device-sensor data
+234,None reported,None reported
+235,None reported,None reported
+240,None reported,None reported
+249,Demographic variables,Demographic / contextual / lifestyle data
+252,Speech transcripts,Textual / linguistic data
+257,Heart rate,Other physiological / vital-sign data
+260,Wristband-derived physical activity,Motion / behavioural / device-sensor data
+260,Sleep data,Respiratory / sleep physiological data
+260,Smartphone usage data,Motion / behavioural / device-sensor data
+260,Social activity data,Motion / behavioural / device-sensor data
+260,Seasonality,Demographic / contextual / lifestyle data
+260,Gender,Demographic / contextual / lifestyle data
+264,Clinical symptoms,Clinical / assessment data
+266,None reported,None reported
+270,"Actigraphy-derived physical activity, sleep and circadian measures",Motion / behavioural / device-sensor data
+270,Facial action units,Behavioural descriptors
+270,Linguistic features from speech transcripts,Textual / linguistic data
+270,Subjective happiness ratings,Clinical / assessment data
+270,HADS-D score,Clinical / assessment data
+271,EEG,Physiological / electrophysiological signals
+271,EOG,Physiological / electrophysiological signals
+271,EMG,Physiological / electrophysiological signals
+271,ECG,Physiological / electrophysiological signals
+271,Respiratory airflow,Respiratory / sleep physiological data
+271,Thermistor,Respiratory / sleep physiological data
+271,SpO₂,Respiratory / sleep physiological data
+278,None reported,None reported
+279,None reported,None reported
+281,Facial images,Imaging / video
+281,EEG,Physiological / electrophysiological signals
+281,Heart rate,Other physiological / vital-sign data
+291,None reported,None reported
+292,None reported,None reported
+295,None reported,None reported
+304,None reported,None reported
+305,Chest X-ray images,Imaging / video
+308,Clinical symptoms,Clinical / assessment data
+312,None reported,None reported
+320,Demographic variables,Demographic / contextual / lifestyle data
+320,Anthropometric variables,Demographic / contextual / lifestyle data
+328,Active sonar-derived respiratory effort and movement signals,Respiratory / sleep physiological data
+328,Sleep staging outputs,Respiratory / sleep physiological data
+336,None reported,None reported
+359,None reported,None reported
+363,None reported,None reported
+365,Demographic variables,Demographic / contextual / lifestyle data
+367,Movement features,Motion / behavioural / device-sensor data
+367,Demographic variables,Demographic / contextual / lifestyle data
+374,Clinical verbal counts,Clinical / assessment data
+374,Demographic variables,Demographic / contextual / lifestyle data
+380,None reported,None reported
+381,IMU-derived activity signals,Motion / behavioural / device-sensor data
+381,Touchscreen unlocking trajectories,Motion / behavioural / device-sensor data
+381,Heart rate variability,Other physiological / vital-sign data
+381,"App usage, unlock and call counts",Motion / behavioural / device-sensor data
+382,Ultrasonic sonar-derived breathing signals,Respiratory / sleep physiological data
+394,Body temperature,Other physiological / vital-sign data
+394,Heart rate,Other physiological / vital-sign data
+394,SpO₂,Respiratory / sleep physiological data
+398,None reported,None reported
+400,None reported,None reported
+402,Chest X-ray images,Imaging / video
+403,None reported,None reported
+416,mmWave radar lip micro-Doppler signatures,Motion / behavioural / device-sensor data
+416,Doppler feature vectors,Motion / behavioural / device-sensor data
+418,Interview transcripts,Textual / linguistic data
+430,None reported,None reported
+431,None reported,None reported
+444,Respiratory rate,Respiratory / sleep physiological data
+444,heart rate,Other physiological / vital-sign data
+444,SpO₂,Respiratory / sleep physiological data
+444,demographic variables,Demographic / contextual / lifestyle data
+444,symptom information,Clinical / assessment data
+445,None reported,None reported
+446,EEG,Physiological / electrophysiological signals
+471,None reported,None reported
+472,None reported,None reported

@@ -1,0 +1,248 @@
+Study ID,Feature set RAW component,Feature set standardized
+2,MFCCs,MFCCs
+9,Mel-spectrograms,Mel-spectrograms
+10,Prosodic features,Prosodic features
+10,Mel-spectrograms,Mel-spectrograms
+11,MFCCs,MFCCs
+11,Mel-spectrograms,Mel-spectrograms
+11,LPC features,LPC features
+13,Phonatory features,Phonatory features
+13,Nonlinear acoustic features,Nonlinear acoustic features
+13,Dysphonia-related biomarkers,Dysphonia-related biomarkers
+18,Prosodic features,Prosodic features
+18,MFCCs,MFCCs
+18,GTCCs,GTCCs
+18,Wavelet Scattering Transform coefficients,Wavelet Scattering Transform coefficients
+18,Spectral features,Spectral features
+19,Phonatory features,Phonatory features
+19,MFCCs,MFCCs
+19,Prosodic features,Prosodic features
+19,Linguistic features,Linguistic features
+21,Phonatory features,Phonatory features
+21,MFCCs,MFCCs
+21,Nonlinear acoustic features,Nonlinear acoustic features
+21,Spectral features,Spectral features
+23,Temporal features,Temporal features
+23,Prosodic features,Prosodic features
+23,Phonatory features,Phonatory features
+32,Temporal features,Temporal features
+32,Spectral features,Spectral features
+32,MFCCs,MFCCs
+37,Phonatory features,Phonatory features
+37,Nonlinear acoustic features,Nonlinear acoustic features
+51,Mel-spectrograms,Mel-spectrograms
+51,MFCCs,MFCCs
+52,Phonatory features,Phonatory features
+52,Nonlinear acoustic features,Nonlinear acoustic features
+52,Dysphonia-related biomarkers,Dysphonia-related biomarkers
+55,Prosodic features,Prosodic features
+55,MFCCs,MFCCs
+55,Spectral features,Spectral features
+55,Temporal features,Temporal features
+55,Phonatory features,Phonatory features
+55,Nonlinear acoustic features,Nonlinear acoustic features
+55,LPC-derived cepstral coefficients,LPC-derived cepstral coefficients
+55,(126 features),Unspecified acoustic feature set (126 features)
+57,Acoustic features,Unspecified acoustic features
+59,Phonatory features,Phonatory features
+59,Nonlinear acoustic features,Nonlinear acoustic features
+59,Dysphonia-related biomarkers,Dysphonia-related biomarkers
+60,Prosodic features,Prosodic features
+60,Phonatory features,Phonatory features
+60,Nonlinear acoustic features,Nonlinear acoustic features
+77,MFCCs,MFCCs
+78,MFCCs,MFCCs
+110,Prosodic features,Prosodic features
+110,Phonatory features,Phonatory features
+110,Nonlinear acoustic features,Nonlinear acoustic features
+111,Prosodic features,Prosodic features
+111,Phonatory features,Phonatory features
+111,Nonlinear acoustic features,Nonlinear acoustic features
+111,Dysphonia-related biomarkers,Dysphonia-related biomarkers
+121,Spectrograms,Spectrograms
+121,Mel-spectrograms,Mel-spectrograms
+123,Mel-spectrograms,Mel-spectrograms
+123,Spectral features,Spectral features
+123,Temporal features,Temporal features
+131,Cepstral features,Cepstral features
+131,Spectral features,Spectral features
+131,Prosodic features,Prosodic features
+131,Phonatory features,Phonatory features
+131,Temporal features,Temporal features
+131,Nonlinear acoustic features,Nonlinear acoustic features
+138,MFCCs,MFCCs
+138,Spectral features,Spectral features
+138,Nonlinear acoustic features,Nonlinear acoustic features
+138,Raw waveforms,Raw waveforms
+139,Prosodic features,Prosodic features
+139,MFCCs,MFCCs
+139,GTCCs,GTCCs
+139,Wavelet representations,Wavelet representations
+139,Spectral features,Spectral features
+142,Prosodic features,Prosodic features
+151,Spectrograms,Spectrograms
+151,Prosodic features,Prosodic features
+151,Phonatory features,Phonatory features
+151,Nonlinear acoustic features,Nonlinear acoustic features
+151,Dysphonia-related biomarkers,Dysphonia-related biomarkers
+154,Prosodic features,Prosodic features
+154,Temporal features,Temporal features
+157,Prosodic features,Prosodic features
+157,Phonatory features,Phonatory features
+157,Spectral features,Spectral features
+161,MFCCs,MFCCs
+162,Wavelet representations,Wavelet representations
+162,Spectral features,Spectral features
+162,Temporal features,Temporal features
+165,MFCCs,MFCCs
+165,Chroma features,Chroma features
+172,MFCCs,MFCCs
+176,MFCCs,MFCCs
+177,MFCCs,MFCCs
+178,MFCCs,MFCCs
+178,Fourier–Bessel Series Expansion coefficients,Fourier–Bessel Series Expansion coefficients
+178,Spectrograms,Spectrograms
+178,Mel-spectrograms,Mel-spectrograms
+191,MFCCs,MFCCs
+192,MFCCs,MFCCs
+192,Spectral features,Spectral features
+192,Temporal features,Temporal features
+194,Mel-spectrograms,Mel-spectrograms
+197,Spectrograms,Spectrograms
+208,MFCCs,MFCCs
+208,Mel-spectrograms,Mel-spectrograms
+208,Spectral features,Spectral features
+208,Temporal features,Temporal features
+211,MFCCs,MFCCs
+211,Temporal features,Temporal features
+211,Spectral features,Spectral features
+211,Wavelet representations,Wavelet representations
+211,Spectrograms,Spectrograms
+222,YAMNet embeddings,YAMNet embeddings
+228,Spectral features,Spectral features
+228,Prosodic features,Prosodic features
+228,Phonatory features,Phonatory features
+230,Phonatory features,Phonatory features
+230,Nonlinear acoustic features,Nonlinear acoustic features
+230,Dysphonia-related biomarkers,Dysphonia-related biomarkers
+232,Temporal features,Temporal features
+234,MFCCs,MFCCs
+235,Spectral features,Spectral features
+235,MFCCs,MFCCs
+235,Wavelet representations,Wavelet representations
+235,Temporal features,Temporal features
+240,MFCCs,MFCCs
+249,Spectral features,Spectral features
+249,Prosodic features,Prosodic features
+249,Phonatory features,Phonatory features
+249,Temporal features,Temporal features
+252,MFCCs,MFCCs
+252,Prosodic features,Prosodic features
+252,Temporal features,Temporal features
+252,Phonatory features,Phonatory features
+257,MFCCs,MFCCs
+257,Spectral features,Spectral features
+257,Temporal features,Temporal features
+260,Prosodic features,Prosodic features
+260,Temporal features,Temporal features
+260,MFCCs,MFCCs
+264,Mel-spectrograms,Mel-spectrograms
+264,MFCCs,MFCCs
+264,Cepstral features,Cepstral features
+264,Spectral features,Spectral features
+264,Prosodic features,Prosodic features
+264,Phonatory features,Phonatory features
+264,Temporal features,Temporal features
+264,Nonlinear acoustic features,Nonlinear acoustic features
+266,Spectrograms,Spectrograms
+266,MFCCs,MFCCs
+270,Prosodic features,Prosodic features
+270,Temporal features,Temporal features
+271,Raw waveforms,Raw waveforms
+278,MFCCs,MFCCs
+278,Spectral features,Spectral features
+278,Temporal features,Temporal features
+279,Spectrograms,Spectrograms
+279,MFCCs,MFCCs
+281,MFCCs,MFCCs
+281,Temporal features,Temporal features
+291,MFCCs,MFCCs
+291,Spectral features,Spectral features
+291,Temporal features,Temporal features
+292,Dysphonia-related biomarkers,Dysphonia-related biomarkers
+292,Phonatory features,Phonatory features
+292,Nonlinear acoustic features,Nonlinear acoustic features
+295,Mel-spectrograms,Mel-spectrograms
+295,MFCCs,MFCCs
+295,Spectral features,Spectral features
+295,Temporal features,Temporal features
+304,Dysphonia-related biomarkers,Dysphonia-related biomarkers
+305,MFCCs,MFCCs
+308,Mel-spectrograms,Mel-spectrograms
+308,VGGish embeddings,VGGish embeddings
+308,Cochleagram representations,Cochleagram representations
+312,Spectrograms,Spectrograms
+320,MFCCs,MFCCs
+320,Mel-spectrograms,Mel-spectrograms
+320,Spectrograms,Spectrograms
+320,Spectral features,Spectral features
+320,Temporal features,Temporal features
+328,MFCCs,MFCCs
+328,Spectral features,Spectral features
+328,Temporal features,Temporal features
+336,Spectrograms,Spectrograms
+359,Spectral features,Spectral features
+363,Prosodic features,Prosodic features
+363,Phonatory features,Phonatory features
+363,Nonlinear acoustic features,Nonlinear acoustic features
+363,Dysphonia-related biomarkers,Dysphonia-related biomarkers
+365,Linguistic features,Linguistic features
+367,MFCCs,MFCCs
+367,Spectral features,Spectral features
+367,Temporal features,Temporal features
+367,Prosodic features,Prosodic features
+374,Linguistic features,Linguistic features
+380,Raw waveforms,Raw waveforms
+381,MFCCs,MFCCs
+382,Hilbert–Huang Spectrum representations,Hilbert–Huang Spectrum representations
+382,MFCCs,MFCCs
+394,MFCCs,MFCCs
+394,Mel-spectrograms,Mel-spectrograms
+398,Mel-spectrograms,Mel-spectrograms
+400,MFCCs,MFCCs
+400,Spectrograms,Spectrograms
+400,Mel-spectrograms,Mel-spectrograms
+400,Spectral features,Spectral features
+400,Phonatory features,Phonatory features
+402,MFCCs,MFCCs
+402,Mel-spectrograms,Mel-spectrograms
+403,Raw waveforms,Raw waveforms
+403,MFCCs,MFCCs
+403,GFCCs,GFCCs
+403,BFCCs,BFCCs
+416,Spectrograms,Spectrograms
+416,Prosodic features,Prosodic features
+416,Phonatory features,Phonatory features
+418,Mel-spectrograms,Mel-spectrograms
+418,Chroma features,Chroma features
+430,MFCCs,MFCCs
+431,Spectral features,Spectral features
+431,Prosodic features,Prosodic features
+431,Phonatory features,Phonatory features
+431,Temporal features,Temporal features
+444,Mel-spectrograms,Mel-spectrograms
+444,MFCCs,MFCCs
+444,Temporal features,Temporal features
+445,Wav2Vec embeddings,Wav2Vec embeddings
+445,Phonatory features,Phonatory features
+445,Nonlinear acoustic features,Nonlinear acoustic features
+446,MFCCs,MFCCs
+471,MFCCs,MFCCs
+471,Prosodic features,Prosodic features
+471,Phonatory features,Phonatory features
+471,Nonlinear acoustic features,Nonlinear acoustic features
+472,MFCCs,MFCCs
+472,Spectral features,Spectral features
+472,Temporal features,Temporal features
+472,Prosodic features,Prosodic features
+472,Chroma features,Chroma features

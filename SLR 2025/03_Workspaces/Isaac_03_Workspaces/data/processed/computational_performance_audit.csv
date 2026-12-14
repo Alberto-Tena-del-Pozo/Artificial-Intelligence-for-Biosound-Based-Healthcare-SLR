@@ -1,0 +1,127 @@
+﻿Study ID,Computational results RAW,Category heading RAW,Heading delimiter,Computational result fragment,Computational performance category,Computational reporting status,Parsing status
+2,Not reported,,,,Not reported,Not reported,Explicitly unreported
+9,Model complexity: 719.116–722.986 parameters,Model complexity,:,719.116–722.986 parameters,Model complexity,Numerical value reported,Recognised
+10,None reported.,,,,Not reported,Not reported,Explicitly unreported
+11,Runtime performance: Detection latency = 6–12 s; Inference latency = 1–2 s; Training efficiency: Training time = 35 min.,Runtime performance,:,Detection latency = 6–12 s; Inference latency = 1–2 s,Runtime performance,Numerical value reported,Recognised
+11,Runtime performance: Detection latency = 6–12 s; Inference latency = 1–2 s; Training efficiency: Training time = 35 min.,Training efficiency,:,Training time = 35 min,Training efficiency,Numerical value reported,Recognised
+13,Runtime performance: Inference execution time = 0.04 ms.,Runtime performance,:,Inference execution time = 0.04 ms,Runtime performance,Numerical value reported,Recognised
+18,Training efficiency: model building time = 0.59 s,Training efficiency,:,model building time = 0.59 s,Training efficiency,Numerical value reported,Recognised
+19,None reported.,,,,Not reported,Not reported,Explicitly unreported
+21,Training efficiency: Total run time =  36.09-47.61 s.,Training efficiency,:,Total run time = 36.09-47.61 s,Training efficiency,Numerical value reported,Recognised
+23,None reported.,,,,Not reported,Not reported,Explicitly unreported
+32,Resource footprint: Flash memory = 91.54-363.51 kB ; RAM usage = 12.61-16.98 kB.,Resource footprint,:,Flash memory = 91.54-363.51 kB ; RAM usage = 12.61-16.98 kB,Resource footprint,Numerical value reported,Recognised
+37,Runtime performance: Feature selection runtime = 0.156 s; Prediction runtime = 0.344-0.516 s. Training efficiency: Convergence after fewer than 12 iterations.,Runtime performance,:,Feature selection runtime = 0.156 s; Prediction runtime = 0.344-0.516 s,Runtime performance,Numerical value reported,Recognised
+37,Runtime performance: Feature selection runtime = 0.156 s; Prediction runtime = 0.344-0.516 s. Training efficiency: Convergence after fewer than 12 iterations.,Training efficiency,:,Convergence after fewer than 12 iterations,Training efficiency,Numerical value reported,Recognised
+51,Runtime performance: Result turnaround time = within 2 min,Runtime performance,:,Result turnaround time = within 2 min,Runtime performance,Numerical value reported,Recognised
+52,Runtime performance: Inference time = 0.00118 s; Training efficiency: Training time = 0.00057 s.,Runtime performance,:,Inference time = 0.00118 s,Runtime performance,Numerical value reported,Recognised
+52,Runtime performance: Inference time = 0.00118 s; Training efficiency: Training time = 0.00057 s.,Training efficiency,:,Training time = 0.00057 s,Training efficiency,Numerical value reported,Recognised
+55,Runtime performance: Execution time = 0.047 s. Model complexity: Worst-case computational complexity = O(nf²w²).,Runtime performance,:,Execution time = 0.047 s,Runtime performance,Numerical value reported,Recognised
+55,Runtime performance: Execution time = 0.047 s. Model complexity: Worst-case computational complexity = O(nf²w²).,Model complexity,:,Worst-case computational complexity = O(nf²w²),Model complexity,Analytical complexity reported,Recognised
+57,None reported.,,,,Not reported,Not reported,Explicitly unreported
+59,"Runtime performance: Inference latency = 65.8 μs-10,221 μs; Resource footprint: Dynamic power consumption = 23 mW; LUTs = 576",Runtime performance,:,"Inference latency = 65.8 μs-10,221 μs",Runtime performance,Numerical value reported,Recognised
+59,"Runtime performance: Inference latency = 65.8 μs-10,221 μs; Resource footprint: Dynamic power consumption = 23 mW; LUTs = 576",Resource footprint,:,Dynamic power consumption = 23 mW; LUTs = 576,Resource footprint,Numerical value reported,Recognised
+60,Runtime performance: Prediction time ≈ 20-1 s.,Runtime performance,:,Prediction time ≈ 20-1 s,Runtime performance,Numerical value reported,Recognised
+77,None reported.,,,,Not reported,Not reported,Explicitly unreported
+78,None reported.,,,,Not reported,Not reported,Explicitly unreported
+110,Runtime performance: Response time = 95 s.,Runtime performance,:,Response time = 95 s,Runtime performance,Numerical value reported,Recognised
+111,None reported.,,,,Not reported,Not reported,Explicitly unreported
+121,None reported.,,,,Not reported,Not reported,Explicitly unreported
+123,Runtime performance: Processing time = 49 ms. Resource footprint: Peak RAM = 191.0 kB;  Energy consumption = 10.89 J ,Runtime performance,:,Processing time = 49 ms,Runtime performance,Numerical value reported,Recognised
+123,Runtime performance: Processing time = 49 ms. Resource footprint: Peak RAM = 191.0 kB;  Energy consumption = 10.89 J ,Resource footprint,:,Peak RAM = 191.0 kB; Energy consumption = 10.89 J,Resource footprint,Numerical value reported,Recognised
+131,None reported.,,,,Not reported,Not reported,Explicitly unreported
+138,None reported.,,,,Not reported,Not reported,Explicitly unreported
+139,Training efficiency: Model build time = 191.68-369.83 s,Training efficiency,:,Model build time = 191.68-369.83 s,Training efficiency,Numerical value reported,Recognised
+142,None reported.,,,,Not reported,Not reported,Explicitly unreported
+151,"Runtime performance: Inference latency = 66,739 clock cycles at 100 MHz. Resource footprint: DSPs = 913; LUTs = 57,420.",Runtime performance,:,"Inference latency = 66,739 clock cycles at 100 MHz",Runtime performance,Numerical value reported,Recognised
+151,"Runtime performance: Inference latency = 66,739 clock cycles at 100 MHz. Resource footprint: DSPs = 913; LUTs = 57,420.",Resource footprint,:,"DSPs = 913; LUTs = 57,420",Resource footprint,Numerical value reported,Recognised
+154,None reported.,,,,Not reported,Not reported,Explicitly unreported
+157,Runtime performance: Prediction time = 0.00105-0.00127 s,Runtime performance,:,Prediction time = 0.00105-0.00127 s,Runtime performance,Numerical value reported,Recognised
+161,None reported.,,,,Not reported,Not reported,Explicitly unreported
+162,None reported.,,,,Not reported,Not reported,Explicitly unreported
+165,None reported.,,,,Not reported,Not reported,Explicitly unreported
+172,None reported.,,,,Not reported,Not reported,Explicitly unreported
+176,Runtime performance: Inference time = 0.006 s; Training efficiency: Training time = 37.08 s.,Runtime performance,:,Inference time = 0.006 s,Runtime performance,Numerical value reported,Recognised
+176,Runtime performance: Inference time = 0.006 s; Training efficiency: Training time = 37.08 s.,Training efficiency,:,Training time = 37.08 s,Training efficiency,Numerical value reported,Recognised
+177,Runtime performance: Processing time = 763 ms; Inference time = 127 ms; Total execution time = 890 ms. Resource footprint: RAM = 38 KB; Peak RAM = 12.0 KB; Flash usage = 249.6 KB.,Runtime performance,:,Processing time = 763 ms; Inference time = 127 ms; Total execution time = 890 ms,Runtime performance,Numerical value reported,Recognised
+177,Runtime performance: Processing time = 763 ms; Inference time = 127 ms; Total execution time = 890 ms. Resource footprint: RAM = 38 KB; Peak RAM = 12.0 KB; Flash usage = 249.6 KB.,Resource footprint,:,RAM = 38 KB; Peak RAM = 12.0 KB; Flash usage = 249.6 KB,Resource footprint,Numerical value reported,Recognised
+178,Communication efficiency: Upload latency = NR (reported graphically across communication rounds). Resource footprint: Energy consumption = NR (reported graphically in J per unit time).,Communication efficiency,:,Upload latency = NR (reported graphically across communication rounds),Communication efficiency,Graphically reported,Recognised
+178,Communication efficiency: Upload latency = NR (reported graphically across communication rounds). Resource footprint: Energy consumption = NR (reported graphically in J per unit time).,Resource footprint,:,Energy consumption = NR (reported graphically in J per unit time),Resource footprint,Graphically reported,Recognised
+191,Runtime performance: Inference time ≈ 2.5 ms; Weight averaging time = 184.68 ms; Model update time = 375.33 ms.,Runtime performance,:,Inference time ≈ 2.5 ms; Weight averaging time = 184.68 ms; Model update time = 375.33 ms,Runtime performance,Numerical value reported,Recognised
+192,None reported.,,,,Not reported,Not reported,Explicitly unreported
+194,None reported.,,,,Not reported,Not reported,Explicitly unreported
+197,None reported.,,,,Not reported,Not reported,Explicitly unreported
+211,Runtime performance: Inference latency = 23 ms; Throughput = 718.40 GOPs. Resource footprint: Computational efficiency = 33.65 GOPs/W; Energy consumption reduction = 52.5%.,Runtime performance,:,Inference latency = 23 ms; Throughput = 718.40 GOPs,Runtime performance,Numerical value reported,Recognised
+211,Runtime performance: Inference latency = 23 ms; Throughput = 718.40 GOPs. Resource footprint: Computational efficiency = 33.65 GOPs/W; Energy consumption reduction = 52.5%.,Resource footprint,:,Computational efficiency = 33.65 GOPs/W; Energy consumption reduction = 52.5%,Resource footprint,Numerical value reported,Recognised
+222,None reported.,,,,Not reported,Not reported,Explicitly unreported
+228,Communication efficiency: Communication rounds = 5–200. Training efficiency: Training time = 1 to 56 h; Training time ≈  23 h.,Communication efficiency,:,Communication rounds = 5–200,Communication efficiency,Numerical value reported,Recognised
+228,Communication efficiency: Communication rounds = 5–200. Training efficiency: Training time = 1 to 56 h; Training time ≈  23 h.,Training efficiency,:,Training time = 1 to 56 h; Training time ≈ 23 h,Training efficiency,Numerical value reported,Recognised
+230,Communication efficiency: Channel access delay ≈ 11 ms ; Scheduling capacity = up to 250 sensor nodes with blocking probability < 5%.,Communication efficiency,:,Channel access delay ≈ 11 ms ; Scheduling capacity = up to 250 sensor nodes with blocking probability < 5%,Communication efficiency,Numerical value reported,Recognised
+232,None reported.,,,,Not reported,Not reported,Explicitly unreported
+234,None reported.,,,,Not reported,Not reported,Explicitly unreported
+235,Runtime performance: Processing time = 4.386 s; Resource footprint: Energy consumption = 0.309 J; Communication efficiency: Communication latency = 0.434 ms.,Runtime performance,:,Processing time = 4.386 s,Runtime performance,Numerical value reported,Recognised
+235,Runtime performance: Processing time = 4.386 s; Resource footprint: Energy consumption = 0.309 J; Communication efficiency: Communication latency = 0.434 ms.,Resource footprint,:,Energy consumption = 0.309 J,Resource footprint,Numerical value reported,Recognised
+235,Runtime performance: Processing time = 4.386 s; Resource footprint: Energy consumption = 0.309 J; Communication efficiency: Communication latency = 0.434 ms.,Communication efficiency,:,Communication latency = 0.434 ms,Communication efficiency,Numerical value reported,Recognised
+240,None reported.,,,,Not reported,Not reported,Explicitly unreported
+249,None reported.,,,,Not reported,Not reported,Explicitly unreported
+252,None reported.,,,,Not reported,Not reported,Explicitly unreported
+257,None reported.,,,,Not reported,Not reported,Explicitly unreported
+260,None reported.,,,,Not reported,Not reported,Explicitly unreported
+264,None reported.,,,,Not reported,Not reported,Explicitly unreported
+266,"Runtime performance: Inference latency = 286-603 ms; End-to-end processing time = 796-1,193 ms. Resource footprint: Battery autonomy > 10 h.",Runtime performance,:,"Inference latency = 286-603 ms; End-to-end processing time = 796-1,193 ms",Runtime performance,Numerical value reported,Recognised
+266,"Runtime performance: Inference latency = 286-603 ms; End-to-end processing time = 796-1,193 ms. Resource footprint: Battery autonomy > 10 h.",Resource footprint,:,Battery autonomy > 10 h,Resource footprint,Numerical value reported,Recognised
+270,None reported.,,,,Not reported,Not reported,Explicitly unreported
+271,None reported.,,,,Not reported,Not reported,Explicitly unreported
+278,"Model complexity: 197,355 parameters.",Model complexity,:,"197,355 parameters",Model complexity,Numerical value reported,Recognised
+279,"Model complexity: 790,273 parameters.",Model complexity,:,"790,273 parameters",Model complexity,Numerical value reported,Recognised
+281,Runtime performance: Average inference latency = 68.97 ms. Resource footprint: Average power consumption = 34.92 W; Model size = 41.3 MB.,Runtime performance,:,Average inference latency = 68.97 ms,Runtime performance,Numerical value reported,Recognised
+281,Runtime performance: Average inference latency = 68.97 ms. Resource footprint: Average power consumption = 34.92 W; Model size = 41.3 MB.,Resource footprint,:,Average power consumption = 34.92 W; Model size = 41.3 MB,Resource footprint,Numerical value reported,Recognised
+291,None reported.,,,,Not reported,Not reported,Explicitly unreported
+292,Runtime performance: Response time = 13 s; Inference latency = 27 s.,Runtime performance,:,Response time = 13 s; Inference latency = 27 s,Runtime performance,Numerical value reported,Recognised
+295,Runtime performance: Inference latency = 18.5 ms. Model complexity: 9.5 million parameters. Resource footprint: Model size = 85 MB; Training efficiency: Training time = 5.2 h.,Runtime performance,:,Inference latency = 18.5 ms,Runtime performance,Numerical value reported,Recognised
+295,Runtime performance: Inference latency = 18.5 ms. Model complexity: 9.5 million parameters. Resource footprint: Model size = 85 MB; Training efficiency: Training time = 5.2 h.,Model complexity,:,9.5 million parameters,Model complexity,Numerical value reported,Recognised
+295,Runtime performance: Inference latency = 18.5 ms. Model complexity: 9.5 million parameters. Resource footprint: Model size = 85 MB; Training efficiency: Training time = 5.2 h.,Resource footprint,:,Model size = 85 MB,Resource footprint,Numerical value reported,Recognised
+295,Runtime performance: Inference latency = 18.5 ms. Model complexity: 9.5 million parameters. Resource footprint: Model size = 85 MB; Training efficiency: Training time = 5.2 h.,Training efficiency,:,Training time = 5.2 h,Training efficiency,Numerical value reported,Recognised
+304,None reported.,,,,Not reported,Not reported,Explicitly unreported
+305,Communication efficiency: Encryption time −47.07%; Decryption time −66.6%; Aggregation time −58.3%; Latency −33.33%; Throughput −16.6%,Communication efficiency,:,Encryption time −47.07%; Decryption time −66.6%; Aggregation time −58.3%; Latency −33.33%; Throughput −16.6%,Communication efficiency,Numerical value reported,Recognised
+308,None reported.,,,,Not reported,Not reported,Explicitly unreported
+312,Runtime performance: Inference time = 0.0265-0.0687 s.,Runtime performance,:,Inference time = 0.0265-0.0687 s,Runtime performance,Numerical value reported,Recognised
+320,Runtime performance: Inference latency = 17 ms; Throughput = 815.6 GOPS; Testing time reduction = 54.7%. Resource footprint: Power consumption = 12.5 W; Energy efficiency = 65.25 GOPS/W; Power consumption reduction = 63.8%,Runtime performance,:,Inference latency = 17 ms; Throughput = 815.6 GOPS; Testing time reduction = 54.7%,Runtime performance,Numerical value reported,Recognised
+320,Runtime performance: Inference latency = 17 ms; Throughput = 815.6 GOPS; Testing time reduction = 54.7%. Resource footprint: Power consumption = 12.5 W; Energy efficiency = 65.25 GOPS/W; Power consumption reduction = 63.8%,Resource footprint,:,Power consumption = 12.5 W; Energy efficiency = 65.25 GOPS/W; Power consumption reduction = 63.8%,Resource footprint,Numerical value reported,Recognised
+328,None reported.,,,,Not reported,Not reported,Explicitly unreported
+336,Model complexity: total parameters per network = 4.8 M-140.6 M; trainable parameters = 51.5 K-2.3M.,Model complexity,:,total parameters per network = 4.8 M-140.6 M; trainable parameters = 51.5 K-2.3M,Model complexity,Numerical value reported,Recognised
+359,None reported.,,,,Not reported,Not reported,Explicitly unreported
+363,None reported.,,,,Not reported,Not reported,Explicitly unreported
+365,None reported.,,,,Not reported,Not reported,Explicitly unreported
+367,None reported.,,,,Not reported,Not reported,Explicitly unreported
+374,None reported.,,,,Not reported,Not reported,Explicitly unreported
+380,"Model complexity: 1,610,466 parameters.",Model complexity,:,"1,610,466 parameters",Model complexity,Numerical value reported,Recognised
+381,Resource footprint: Battery drain = 60% after 12 h of continuous smartwatch operation.,Resource footprint,:,Battery drain = 60% after 12 h of continuous smartwatch operation,Resource footprint,Numerical value reported,Recognised
+382,Runtime performance: Latency = 436.4-764.5 ms; Guttural recognition time < 50 ms; Breathing recovery time = 0.3 s to 1.4 s. Resource footprint: Extra memory = 25.8 MB; Battery drain rate = 50%/h. Model complexity: 0.19 M to 16 M parameters.,Runtime performance,:,Latency = 436.4-764.5 ms; Guttural recognition time < 50 ms; Breathing recovery time = 0.3 s to 1.4 s,Runtime performance,Numerical value reported,Recognised
+382,Runtime performance: Latency = 436.4-764.5 ms; Guttural recognition time < 50 ms; Breathing recovery time = 0.3 s to 1.4 s. Resource footprint: Extra memory = 25.8 MB; Battery drain rate = 50%/h. Model complexity: 0.19 M to 16 M parameters.,Resource footprint,:,Extra memory = 25.8 MB; Battery drain rate = 50%/h,Resource footprint,Numerical value reported,Recognised
+382,Runtime performance: Latency = 436.4-764.5 ms; Guttural recognition time < 50 ms; Breathing recovery time = 0.3 s to 1.4 s. Resource footprint: Extra memory = 25.8 MB; Battery drain rate = 50%/h. Model complexity: 0.19 M to 16 M parameters.,Model complexity,:,0.19 M to 16 M parameters,Model complexity,Numerical value reported,Recognised
+394,None reported.,,,,Not reported,Not reported,Explicitly unreported
+398,Communication efficiency: Communication rounds = 38. Training efficiency: Training time ≈ 16 min to 23 h.,Communication efficiency,:,Communication rounds = 38,Communication efficiency,Numerical value reported,Recognised
+398,Communication efficiency: Communication rounds = 38. Training efficiency: Training time ≈ 16 min to 23 h.,Training efficiency,:,Training time ≈ 16 min to 23 h,Training efficiency,Numerical value reported,Recognised
+400,None reported.,,,,Not reported,Not reported,Explicitly unreported
+402,Runtime performance: End-to-end inference latency = 75 ms to 150 ms; Model complexity = 9.2 M parameters; 2.3 GFLOPs.,Runtime performance,:,End-to-end inference latency = 75 ms to 150 ms,Runtime performance,Numerical value reported,Recognised
+402,Runtime performance: End-to-end inference latency = 75 ms to 150 ms; Model complexity = 9.2 M parameters; 2.3 GFLOPs.,Model complexity,=,9.2 M parameters; 2.3 GFLOPs,Model complexity,Numerical value reported,Recognised
+403,None reported.,,,,Not reported,Not reported,Explicitly unreported
+416,Runtime performance: End-to-end latency = 4.6-12.8 ms. Model complexity: 5.28 M parameters; 2.10 GFLOPs. Resource footprint: Power = 15 W to 9 W,Runtime performance,:,End-to-end latency = 4.6-12.8 ms,Runtime performance,Numerical value reported,Recognised
+416,Runtime performance: End-to-end latency = 4.6-12.8 ms. Model complexity: 5.28 M parameters; 2.10 GFLOPs. Resource footprint: Power = 15 W to 9 W,Model complexity,:,5.28 M parameters; 2.10 GFLOPs,Model complexity,Numerical value reported,Recognised
+416,Runtime performance: End-to-end latency = 4.6-12.8 ms. Model complexity: 5.28 M parameters; 2.10 GFLOPs. Resource footprint: Power = 15 W to 9 W,Resource footprint,:,Power = 15 W to 9 W,Resource footprint,Numerical value reported,Recognised
+418,Runtime performance: Latency = 0.0073 s to 0.0090. Model complexity: 35.96 million parameters; 0.08 GFLOPs. Resource footprint: Peak memory usage = 1037.16-1205.15 MB.,Runtime performance,:,Latency = 0.0073 s to 0.0090,Runtime performance,Numerical value reported,Recognised
+418,Runtime performance: Latency = 0.0073 s to 0.0090. Model complexity: 35.96 million parameters; 0.08 GFLOPs. Resource footprint: Peak memory usage = 1037.16-1205.15 MB.,Model complexity,:,35.96 million parameters; 0.08 GFLOPs,Model complexity,Numerical value reported,Recognised
+418,Runtime performance: Latency = 0.0073 s to 0.0090. Model complexity: 35.96 million parameters; 0.08 GFLOPs. Resource footprint: Peak memory usage = 1037.16-1205.15 MB.,Resource footprint,:,Peak memory usage = 1037.16-1205.15 MB,Resource footprint,Numerical value reported,Recognised
+430,"Model complexity: 199,873  to 87,681 parameters.",Model complexity,:,"199,873 to 87,681 parameters",Model complexity,Numerical value reported,Recognised
+431,None reported.,,,,Not reported,Not reported,Explicitly unreported
+444,Runtime performance: Latency = 135-250 ms. Resource footprint: Power = < 1 W-3.2 W. Communication efficiency: 150 KB/min. Model complexity: 2.7 M parameters.,Runtime performance,:,Latency = 135-250 ms,Runtime performance,Numerical value reported,Recognised
+444,Runtime performance: Latency = 135-250 ms. Resource footprint: Power = < 1 W-3.2 W. Communication efficiency: 150 KB/min. Model complexity: 2.7 M parameters.,Resource footprint,:,Power = < 1 W-3.2 W,Resource footprint,Numerical value reported,Recognised
+444,Runtime performance: Latency = 135-250 ms. Resource footprint: Power = < 1 W-3.2 W. Communication efficiency: 150 KB/min. Model complexity: 2.7 M parameters.,Communication efficiency,:,150 KB/min,Communication efficiency,Numerical value reported,Recognised
+444,Runtime performance: Latency = 135-250 ms. Resource footprint: Power = < 1 W-3.2 W. Communication efficiency: 150 KB/min. Model complexity: 2.7 M parameters.,Model complexity,:,2.7 M parameters,Model complexity,Numerical value reported,Recognised
+445,None reported.,,,,Not reported,Not reported,Explicitly unreported
+446,Runtime performance: Inference latency = 10.8-18.5 ms (CPU); Inference latency = 1.0-1.4 ms (GPU); Model complexity: 1.18 M-30.4 M parameters. Resource footprint: 4.7-122 MB,Runtime performance,:,Inference latency = 10.8-18.5 ms (CPU); Inference latency = 1.0-1.4 ms (GPU),Runtime performance,Numerical value reported,Recognised
+446,Runtime performance: Inference latency = 10.8-18.5 ms (CPU); Inference latency = 1.0-1.4 ms (GPU); Model complexity: 1.18 M-30.4 M parameters. Resource footprint: 4.7-122 MB,Model complexity,:,1.18 M-30.4 M parameters,Model complexity,Numerical value reported,Recognised
+446,Runtime performance: Inference latency = 10.8-18.5 ms (CPU); Inference latency = 1.0-1.4 ms (GPU); Model complexity: 1.18 M-30.4 M parameters. Resource footprint: 4.7-122 MB,Resource footprint,:,4.7-122 MB,Resource footprint,Numerical value reported,Recognised
+471,"Runtime performance: Inference time ≈ 0.4 ms. Model complexity: 56,129-743,457 parameters;",Runtime performance,:,Inference time ≈ 0.4 ms,Runtime performance,Numerical value reported,Recognised
+471,"Runtime performance: Inference time ≈ 0.4 ms. Model complexity: 56,129-743,457 parameters;",Model complexity,:,"56,129-743,457 parameters",Model complexity,Numerical value reported,Recognised
+472,None reported.,,,,Not reported,Not reported,Explicitly unreported

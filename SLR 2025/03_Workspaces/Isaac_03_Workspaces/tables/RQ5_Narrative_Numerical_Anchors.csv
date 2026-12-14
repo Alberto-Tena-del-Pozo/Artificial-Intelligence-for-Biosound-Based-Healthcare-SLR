@@ -1,0 +1,15 @@
+﻿Analytical dimension,Category,n,Percentage of corpus,Denominator,Representation,Aggregation
+Deployment maturity,Concept validation,43,46.73913043478261,92,Single-label,Individual category
+Deployment maturity,Functional prototype,28,30.434782608695656,92,Single-label,Individual category
+Deployment maturity,Pilot deployment,21,22.82608695652174,92,Single-label,Individual category
+Real-time capability,"Claimed, not demonstrated",31,33.69565217391305,92,Single-label,Individual category
+Real-time capability,Computational real-time demonstrated,27,29.347826086956523,92,Single-label,Individual category
+Real-time capability,Operational real-time demonstrated,1,1.0869565217391304,92,Single-label,Individual category
+Real-time capability,Not reported,33,35.869565217391305,92,Single-label,Individual category
+Architectural deployment strategy,Cloud,31,33.69565217391305,92,Single-label,Individual category
+Architectural deployment strategy,Edge,30,32.608695652173914,92,Single-label,Individual category
+Architectural deployment strategy,Edge–Cloud,12,13.043478260869565,92,Single-label,Individual category
+Architectural deployment strategy,Federated Edge,12,13.043478260869565,92,Single-label,Individual category
+Architectural deployment strategy,Local,6,6.521739130434782,92,Single-label,Individual category
+Architectural deployment strategy,Edge–Fog–Cloud,1,1.0869565217391304,92,Single-label,Individual category
+Real-time capability,Demonstrated real-time capability,28,30.434782608695656,92,Derived aggregate,Computational + operational demonstrations

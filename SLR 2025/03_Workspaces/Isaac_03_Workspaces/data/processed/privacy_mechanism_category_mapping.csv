@@ -1,0 +1,26 @@
+﻿Detailed privacy mechanism,Privacy mechanism,Detailed n,Detailed pct,Observed
+Local processing,Local signal processing and inference,25,27.2,True
+Local inference,Local signal processing and inference,1,1.1,True
+Local feature extraction,Local signal processing and inference,0,0.0,False
+Local model training,Local model training,6,6.5,True
+Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance,15,16.3,True
+Raw-data avoidance,Raw-data avoidance,1,1.1,True
+Feature/embedding transmission,Raw-data avoidance,0,0.0,False
+Federated aggregation,Federated privacy mechanisms,6,6.5,True
+Model parameter exchange,Federated privacy mechanisms,10,10.9,True
+Federated privacy mechanisms,Federated privacy mechanisms,1,1.1,True
+De-identification,De-identification,10,10.9,True
+Pseudonymisation,De-identification,0,0.0,False
+Access control,Access control and authentication,5,5.4,True
+Authentication,Access control and authentication,7,7.6,True
+Encryption,Encryption and secure communication,2,2.2,True
+Secure communication (TLS/SSL),Encryption and secure communication,1,1.1,True
+Secure storage,Secure storage,4,4.3,True
+Data minimisation,Data minimisation and retention,4,4.3,True
+Data retention management,Data minimisation and retention,2,2.2,True
+Local data deletion,Data minimisation and retention,1,1.1,True
+Data minimisation and retention,Data minimisation and retention,3,3.3,True
+Content filtering,Content filtering,2,2.2,True
+Privacy-preserving signal processing,Privacy-preserving signal processing,0,0.0,False
+Blockchain-based security,Blockchain-based security,1,1.1,True
+Not reported,Not reported,50,54.3,True

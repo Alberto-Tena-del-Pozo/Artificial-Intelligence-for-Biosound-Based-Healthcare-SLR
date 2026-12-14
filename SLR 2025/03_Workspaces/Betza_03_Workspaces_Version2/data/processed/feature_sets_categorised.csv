@@ -1,0 +1,231 @@
+﻿Study ID,Feature set analytical
+2,MFCCs
+9,Mel-spectrograms
+10,Mel-spectrograms
+11,MFCCs
+11,Mel-spectrograms
+11,Spectral features
+13,Unspecified acoustic features
+18,MFCCs
+18,Other cepstral features
+18,Prosodic features
+18,Spectral features
+18,Wavelet-based representations
+19,Linguistic features
+19,MFCCs
+19,Phonatory features
+19,Prosodic features
+21,MFCCs
+21,Nonlinear acoustic features
+21,Phonatory features
+21,Temporal features
+23,Phonatory features
+23,Prosodic features
+23,Temporal features
+32,MFCCs
+32,Spectral features
+32,Temporal features
+37,Nonlinear acoustic features
+37,Phonatory features
+51,MFCCs
+51,Mel-spectrograms
+52,Nonlinear acoustic features
+52,Phonatory features
+55,MFCCs
+55,Nonlinear acoustic features
+55,Other cepstral features
+55,Phonatory features
+55,Prosodic features
+55,Spectral features
+55,Temporal features
+57,Unspecified acoustic features
+59,Nonlinear acoustic features
+59,Phonatory features
+60,Nonlinear acoustic features
+60,Phonatory features
+60,Prosodic features
+77,MFCCs
+78,MFCCs
+110,Nonlinear acoustic features
+110,Phonatory features
+110,Prosodic features
+111,Nonlinear acoustic features
+111,Phonatory features
+111,Prosodic features
+121,Mel-spectrograms
+121,Spectrograms
+123,Mel-spectrograms
+123,Spectral features
+123,Temporal features
+131,MFCCs
+131,Mel-spectrograms
+131,Other cepstral features
+131,Phonatory features
+131,Prosodic features
+131,Spectral features
+131,Temporal features
+138,MFCCs
+138,Nonlinear acoustic features
+138,Raw waveforms
+138,Spectral features
+138,Temporal features
+139,MFCCs
+139,Other cepstral features
+139,Prosodic features
+139,Spectral features
+139,Wavelet-based representations
+142,Prosodic features
+151,Spectrograms
+154,Temporal features
+154,Unspecified acoustic features
+157,Phonatory features
+157,Prosodic features
+157,Spectral features
+161,MFCCs
+162,Spectral features
+162,Temporal features
+162,Wavelet-based representations
+165,Chroma features
+165,MFCCs
+172,MFCCs
+176,MFCCs
+177,MFCCs
+178,Fourier–Bessel Series Expansion coefficients
+178,MFCCs
+178,Mel-spectrograms
+178,Spectrograms
+191,MFCCs
+192,Chroma features
+192,MFCCs
+192,Spectral features
+192,Temporal features
+194,Mel-spectrograms
+197,Spectrograms
+211,MFCCs
+211,Mel-spectrograms
+211,Spectral features
+211,Spectrograms
+211,Temporal features
+211,Wavelet-based representations
+222,Deep embeddings
+228,Phonatory features
+228,Prosodic features
+228,Spectral features
+230,Nonlinear acoustic features
+230,Phonatory features
+232,Temporal features
+234,MFCCs
+235,Chroma features
+235,MFCCs
+235,Spectral features
+235,Temporal features
+235,Wavelet-based representations
+240,MFCCs
+249,MFCCs
+249,Nonlinear acoustic features
+249,Phonatory features
+249,Prosodic features
+249,Spectral features
+249,Temporal features
+249,Wavelet-based representations
+252,MFCCs
+252,Prosodic features
+252,Temporal features
+257,MFCCs
+257,Spectral features
+257,Temporal features
+260,MFCCs
+260,Prosodic features
+260,Temporal features
+264,Mel-spectrograms
+266,MFCCs
+270,Prosodic features
+270,Temporal features
+271,Raw waveforms
+278,MFCCs
+278,Spectral features
+278,Temporal features
+279,MFCCs
+279,Mel-spectrograms
+279,Spectrograms
+281,MFCCs
+281,Temporal features
+291,MFCCs
+291,Spectral features
+291,Temporal features
+292,Nonlinear acoustic features
+292,Phonatory features
+292,Prosodic features
+295,MFCCs
+295,Mel-spectrograms
+295,Spectral features
+295,Temporal features
+304,Not reported
+305,MFCCs
+308,Cochleagram representations
+308,Deep embeddings
+308,Mel-spectrograms
+312,Spectrograms
+320,MFCCs
+320,Mel-spectrograms
+320,Spectral features
+320,Spectrograms
+320,Temporal features
+328,MFCCs
+328,Spectral features
+328,Temporal features
+336,Spectrograms
+359,Spectral features
+363,Nonlinear acoustic features
+363,Phonatory features
+363,Prosodic features
+365,Linguistic features
+365,Temporal features
+367,Chroma features
+367,MFCCs
+367,Spectral features
+367,Temporal features
+374,Linguistic features
+380,Raw waveforms
+381,Raw waveforms
+381,Temporal features
+382,Raw waveforms
+394,MFCCs
+398,Mel-spectrograms
+400,MFCCs
+400,Mel-spectrograms
+400,Phonatory features
+400,Spectral features
+400,Spectrograms
+402,MFCCs
+402,Mel-spectrograms
+403,MFCCs
+403,Other cepstral features
+403,Raw waveforms
+416,Phonatory features
+416,Prosodic features
+416,Spectrograms
+416,Temporal features
+418,Chroma features
+418,Mel-spectrograms
+430,MFCCs
+431,Phonatory features
+431,Prosodic features
+431,Spectral features
+431,Temporal features
+444,MFCCs
+444,Mel-spectrograms
+444,Temporal features
+445,Deep embeddings
+445,Nonlinear acoustic features
+445,Phonatory features
+446,MFCCs
+471,MFCCs
+471,Nonlinear acoustic features
+471,Phonatory features
+471,Prosodic features
+472,Chroma features
+472,MFCCs
+472,Prosodic features
+472,Spectral features
+472,Temporal features

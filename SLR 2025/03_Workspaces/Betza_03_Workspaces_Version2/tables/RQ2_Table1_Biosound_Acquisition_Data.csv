@@ -1,0 +1,117 @@
+Biosound modality,Acquisition task,Database,Data availability,Sample size(s),n,Supporting references,Study IDs
+Breathing sounds,Breathing task,Coswara,Public,"Alkhodari and Khandoker (2022): Participants: 240 (120 CD, 120 HC). | Chetupalli et al. (2023): Participants: 1,411 (135 CD, 1,276 NCD).",2,Alkhodari and Khandoker (2022); Chetupalli et al. (2023),"138, 264"
+Breathing sounds,Breathing task,BreathSet; ICBHI 2017 Respiratory Sound Database,Public,Tran-Anh et al. (2022): Participants: Cohort 1: 27 COPD; Cohort 2: 126.,1,Tran-Anh et al. (2022),266
+Breathing sounds,Breathing task,COUGHVID; Coswara; COVID-19 Cough Dataset; Private hospital cough dataset; Project Achoo Dataset; Virufy,Mixed,"Ponomarchuk et al. (2022): Participants: Cohort 1 : 464 (245 CD, 220 HC; Cohort 2: NR; Cohort 3: NR; Cohort 4: NR; Cohort 5: NR ; Cohort 6: NR.",1,Ponomarchuk et al. (2022),308
+Breathing sounds,Breathing task,Cambridge COVID-19 Sounds Dataset; QU Cough Dataset,Mixed,"Rahman et al. (2022): Participants: Cohort 1: 723 (582 HC, 141 CD); Cohort 2: 341 (245 HC, 96 CD).",1,Rahman et al. (2022),312
+Breathing sounds,Breathing task,CoronaHack Respiratory Sound Dataset,Public,Al-Khaleefa et al. (2024): Participants: NR.,1,Al-Khaleefa et al. (2024),234
+Breathing sounds,Breathing task,Coswara; Virufy Open Cough dataset; Virufy Clinical-India-1 dataset,Public,"Aly et al. (2022): Participants: Cohort 1: 1,299 (1,173 HC, 126 CD); Cohort 2: NR.",1,Aly et al. (2022),291
+Breathing sounds,Breathing task,Private respiratory activity dataset,Private,Suo et al. (2022): Participants: 31.,1,Suo et al. (2022),400
+Breathing sounds,Not reported,Coswara,Public,Jiao (2024): Participants: NR.,1,Jiao (2024),57
+Breathing sounds,Not reported,ESC-50,Public,Torres et al. (2024): Participants: NR.,1,Torres et al. (2024),222
+Breathing sounds,Not reported,Virufy; Coswara,Public,Jayachitra et al. (2021): Participants: NR.,1,Jayachitra et al. (2021),2
+Breathing sounds,Overnight recording / monitoring,Firefly Sleep Dataset,Private,Tiron et al. (2020): Participants: 248.,1,Tiron et al. (2020),328
+Breathing sounds,Overnight recording / monitoring,Private tracheal breathing sound dataset,Private,Saha et al. (2025): Participants: 50.,1,Saha et al. (2025),336
+Cough,Not reported,COUGHVID,Public,Thandu and Gera (2024): Participants: NR. | Ghani et al. (2024): Participants: NR.,2,Thandu and Gera (2024); Ghani et al. (2024),"305, 394"
+Cough,Not reported,COVID-19 Thermal Face & Cough Dataset,Public,Hoang et al. (2023): Participants: NR. | Ward et al. (2021): Participants: NR.,2,Hoang et al. (2023); Ward et al. (2021),"191, 197"
+Cough,Continuous monitoring,Coswara; Private local wearable clinical dataset,Mixed,"Ibam and Oluwagbemi (2026): Participants: Cohort 1: NR; Cohort 2: 52 (16 HP, 36 LMP).",1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Private hospital cough dataset,Private,Altshuler et al. (2023): Participants: Cohort 1: 98; Cohort 2:,1,Altshuler et al. (2023),154
+Cough,Elicited cough,COUGHVID; Coswara; COVID-19 Cough Dataset; Private hospital cough dataset; Project Achoo Dataset; Virufy,Mixed,"Ponomarchuk et al. (2022): Participants: Cohort 1 : 464 (245 CD, 220 HC; Cohort 2: NR; Cohort 3: NR; Cohort 4: NR; Cohort 5: NR ; Cohort 6: NR.",1,Ponomarchuk et al. (2022),308
+Cough,Elicited cough,Cambridge COVID-19 Sounds Dataset; QU Cough Dataset,Mixed,"Rahman et al. (2022): Participants: Cohort 1: 723 (582 HC, 141 CD); Cohort 2: 341 (245 HC, 96 CD).",1,Rahman et al. (2022),312
+Cough,Elicited cough,Coswara,Public,"Chetupalli et al. (2023): Participants: 1,411 (135 CD, 1,276 NCD).",1,Chetupalli et al. (2023),264
+Cough,Elicited cough,Coswara; Virufy Open Cough dataset; Virufy Clinical-India-1 dataset,Public,"Aly et al. (2022): Participants: Cohort 1: 1,299 (1,173 HC, 126 CD); Cohort 2: NR.",1,Aly et al. (2022),291
+Cough,Elicited cough,CoughDetect,Private,Andreu-Perez et al. (2021): Participants: NR.,1,Andreu-Perez et al. (2021),11
+Cough,Elicited cough,Private multicentre COVID-19 voice dataset,Private,"Costantini et al. (2022): Participants: 310 (70 CD, 120 RCD, 120 HC).",1,Costantini et al. (2022),131
+Cough,Elicited cough,Private respiratory activity dataset,Private,Suo et al. (2022): Participants: 31.,1,Suo et al. (2022),400
+Cough,Elicited cough,Private respiratory sound dataset,Private,"Rivas-Navarrete et al. (2025): Participants: Cohort 1: 86 (53 CRD, 33 HC); Cohort 2: 35 (13 COPD, 22 HC).",1,Rivas-Navarrete et al. (2025),165
+Cough,Elicited cough,Public multimodal cough dataset; COUGHVID,Public,Albini et al. (2025): Participants: Cohort 1: 20 HC; Cohort 2: NR.,1,Albini et al. (2025),123
+Cough,Not reported,Coswara,Public,Jiao (2024): Participants: NR.,1,Jiao (2024),57
+Cough,Not reported,Cough sound files from SoundSnap,Public,Petrellis and Adam (2021): Participants: NR.,1,Petrellis and Adam (2021),359
+Cough,Not reported,MIT Open Voice Dataset,Public,Gökcen et al. (2021): Participants: NR.,1,Gökcen et al. (2021),77
+Cough,Not reported,Virufy; Coswara,Public,Jayachitra et al. (2021): Participants: NR.,1,Jayachitra et al. (2021),2
+Cough,Spontaneous cough,ESC-50; Private clinical cough dataset,Mixed,"Imran et al. (2020): Participants: Cohort 1: 543 (70 CD, 96 BR, 130 PR, 247 HC). Cohort 2: NR.",1,Imran et al. (2020),51
+Cough,Spontaneous cough,Private smartwatch breathing and guttural sound dataset,Private,"Wu et al. (2023): Participants: 50 (25 AS, 25 HC).",1,Wu et al. (2023),382
+Non-speech sounds,Environmental sound recording,Public sound effects dataset,Public,Kim et al. (2021): Participants: NR.,1,Kim et al. (2021),257
+Non-speech sounds,Overnight recording / monitoring,Nocturnal Sleep Sound Dataset,Public,Pandey et al. (2024): Participants: NR.,1,Pandey et al. (2024),278
+Non-speech sounds,Throat-clearing task,Private smartwatch breathing and guttural sound dataset,Private,"Wu et al. (2023): Participants: 50 (25 AS, 25 HC).",1,Wu et al. (2023),382
+Non-speech sounds,Vocalisation recording,Public sound effects dataset,Public,Kim et al. (2021): Participants: NR.,1,Kim et al. (2021),257
+Respiratory sounds,Respiratory auscultation,ICBHI 2017 Respiratory Sound Database,Public,Trong-Thanh et al. (2025): Participants: 126. | Mahmood et al. (2024): Participants: 126. | Ali et al. (2024): Participants: 128. | Jabbar et al. (2026): Participants: 126.,4,Trong-Thanh et al. (2025); Mahmood et al. (2024); Ali et al. (2024); Jabbar et al. (2026),"211, 320, 380, 402"
+Respiratory sounds,Respiratory auscultation,BreathSet; ICBHI 2017 Respiratory Sound Database,Public,Tran-Anh et al. (2022): Participants: Cohort 1: 27 COPD; Cohort 2: 126.,1,Tran-Anh et al. (2022),266
+Respiratory sounds,Respiratory auscultation,ICBHI 2017 Respiratory Sound Database; JUT Respiratory Sound Dataset,Public,Shaikh et al. (2023): Participants: Cohort 1: 126; Cohort 2: 16.,1,Shaikh et al. (2023),398
+Respiratory sounds,Respiratory auscultation,ICBHI 2017 Respiratory Sound Database; Private FESS recordings,Mixed,Li et al. (2023): Participants: Cohort 1: NR; Cohort 2: 2 HC.,1,Li et al. (2023),172
+Respiratory sounds,Respiratory auscultation,ICBHI 2017 Respiratory Sound Database; RespiratoryDatabase@TR; Chest Wall Lung Sound Database,Public,Kumar et al. (2025): Participants: Cohort 1: 126; Cohort 2: 41 COPD; Cohort 3: NR.,1,Kumar et al. (2025),178
+Respiratory sounds,Respiratory auscultation,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,Public,"Abadade et al. (2024): Participants: 67 (32 AS, 35 HC)",1,Abadade et al. (2024),177
+Respiratory sounds,Respiratory auscultation,Private respiratory sound dataset,Private,"Rivas-Navarrete et al. (2025): Participants: Cohort 1: 86 (53 CRD, 33 HC); Cohort 2: 35 (13 COPD, 22 HC).",1,Rivas-Navarrete et al. (2025),165
+Respiratory sounds,Respiratory auscultation,Respiratory Sound Database,Public,Jabbar et al. (2025): Participants: 126.,1,Jabbar et al. (2025),295
+Respiratory sounds,Respiratory auscultation,Respiratory Sound Database; CoronaHack Respiratory Sound Dataset; Private smart-stethoscope volunteer recordings,Mixed,Sueaseenak et al. (2025): Participants: Cohort 1: NR; Cohort 2: 3 HC.,1,Sueaseenak et al. (2025),162
+Respiratory sounds,Respiratory auscultation,Velcro Crackle Dataset; KAUH Respiratory Sound Dataset,Mixed,"Diao et al. (2026): Participants: Cohort 1 : 166 (IPF); Cohort 2: 112 (35 HC, 77 RDS).",1,Diao et al. (2026),403
+Snoring sounds,Not reported,ESC-50,Public,Torres et al. (2024): Participants: NR.,1,Torres et al. (2024),222
+Snoring sounds,Not reported,Snoring Dataset,Public,Kiruthika and Prakash (2025): Participants: NR.,1,Kiruthika and Prakash (2025),279
+Snoring sounds,Overnight recording / monitoring,APPLES; SHHS; HMC sleep staging dataset,Public,"Lin et al. (2025): Participants: Cohort 1: 382; Cohort 2: 5,463; Cohort 3: 151.",1,Lin et al. (2025),271
+Snoring sounds,Overnight recording / monitoring,Firefly Sleep Dataset,Private,Tiron et al. (2020): Participants: 248.,1,Tiron et al. (2020),328
+Snoring sounds,Overnight recording / monitoring,Private snoring dataset,Private,"He et al. (2022): Participants: 25 (15 SN, 10 HC).",1,He et al. (2022),32
+Snoring sounds,Sleep recording,Private day/night sleep sensor dataset,Private,Saleem et al. (2020): Participants: NR.,1,Saleem et al. (2020),232
+Speech,Clinical/conversational interview,EATD-Corpus; DAIC-WOZ,Public,"Zhou et al. (2025): Participants: Cohort 1: 158; Cohort 2: 142 (42 DPD, 100 NDP). | Wang et al. (2026): Participants: Cohort 1 : 162 (30 DPD, 132 NDPD); Cohort 2: 142.",2,Zhou et al. (2025); Wang et al. (2026),"252, 418"
+Speech,Articulation / diadochokinesis,Homely Care dataset,Private,"Migliorelli et al. (2023): Participants: 43 (11 ALS, 32 HC).",1,Migliorelli et al. (2023),9
+Speech,Articulation / diadochokinesis,Korean Parkinson's Speech Dataset; UCI Parkinson's Disease Dataset; University of Extremadura Speech Dataset,Mixed,"Jeong et al. (2024): Participants: Cohort 1: 200 (100 PD, 100 HC); Cohort 2: 188 PD, HC NR; Cohort 3: 80 (40 PD, 40 HC).",1,Jeong et al. (2024),249
+Speech,Articulation / diadochokinesis,TORGO,Public,Ain et al. (2026): Participants: 15 (8 DS; 7 HC). Recordings: NR.,1,Ain et al. (2026),430
+Speech,Clinical/conversational interview,Private multimodal speech dataset,Private,Cohen et al. (2023): Participants: 68.,1,Cohen et al. (2023),23
+Speech,Counting task,Coswara,Public,"Chetupalli et al. (2023): Participants: 1,411 (135 CD, 1,276 NCD).",1,Chetupalli et al. (2023),264
+Speech,Counting task,Coswara; Virufy Open Cough dataset; Virufy Clinical-India-1 dataset,Public,"Aly et al. (2022): Participants: Cohort 1: 1,299 (1,173 HC, 126 CD); Cohort 2: NR.",1,Aly et al. (2022),291
+Speech,Counting task,Private mobile speech dataset,Private,"Yamada et al. (2023): Participants: 114 (43 HC, 46 MCI, 25 AD).",1,Yamada et al. (2023),19
+Speech,Emotion-related speech task,Berlin emotional speech database,Public,Uddin and Nilsson (2020): Participants: NR.,1,Uddin and Nilsson (2020),176
+Speech,Emotion-related speech task,Kaggle Speech Emotion Recognition Dataset; Private counselling-session speech dataset,Mixed,Singh et al. (2022): Participants: NR. Recordings: NR.,1,Singh et al. (2022),10
+Speech,Emotion-related speech task,Private ChAMP dataset,Private,"Loftness et al. (2024): Participants: 104: 34 ANX, 14 DPD, 20 ADHD);",1,Loftness et al. (2024),367
+Speech,Emotion-related speech task,RAVDESS; CREMA-D; SAVEE; TEES,Public,Kim et al. (2025): Participants: NR.,1,Kim et al. (2025),281
+Speech,Not reported,MPI-Leipzig Mind-Brain-Body Dataset (MPI-LMBB),Public,Patil et al. (2024): Participants: NR.,1,Patil et al. (2024),192
+Speech,Phrase recitation,COUGHVID; Coswara; COVID-19 Cough Dataset; Private hospital cough dataset; Project Achoo Dataset; Virufy,Mixed,"Ponomarchuk et al. (2022): Participants: Cohort 1 : 464 (245 CD, 220 HC; Cohort 2: NR; Cohort 3: NR; Cohort 4: NR; Cohort 5: NR ; Cohort 6: NR.",1,Ponomarchuk et al. (2022),308
+Speech,Picture description,Ace Alzheimer Center Barcelona Memory Clinic Speech Cohort,Private,"Blazquez-Folch et al. (2025): Participants: 2,239 (221 CU, 1,219 MCI, 799 ADD).",1,Blazquez-Folch et al. (2025),431
+Speech,Picture description,Private mobile speech dataset,Private,"Yamada et al. (2023): Participants: 114 (43 HC, 46 MCI, 25 AD).",1,Yamada et al. (2023),19
+Speech,Question-response task,Private D-MOMO dataset,Private,"Chen et al. (2024): Participants: 95 (54 MDD, 41 HC).",1,Chen et al. (2024),270
+Speech,Question-response task,Private MoodMon clinical study dataset,Private,Sokół-Szawłowska et al. (2024): Participants: 75 BD.,1,Sokół-Szawłowska et al. (2024),260
+Speech,Reading / sentence production,Italian Parkinson's Voice and Speech Database; Vowel Pronunciation Dataset,Public,"Pratihar and Sankar (2025): Participants: Cohort 1: 65 (28 PD, 37 HC); Cohort 2: 181 (93 PD, 88 HC).",1,Pratihar and Sankar (2025),228
+Speech,Reading / sentence production,MDVR-KCL,Public,"Torghabeh et al. (2026): Participants: 37 (16 PD, 21 HC).",1,Torghabeh et al. (2026),472
+Speech,Reading / sentence production,Neural Impairment Test Suite (NITS),Private,"Lauraitis et al. (2020): Participants: 15 (7 NP, 8 HC).",1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,PC-GITA Parkinson's Speech Corpus; Italian Parkinson's Voice and Speech Database; Chinese Parkinson's Speech Dataset; Czech Parkinson's Speech Dataset; MDVR-KCL,Mixed,"Quan et al. (2025): Participants: Cohort 1: 100 (50 PD, 50 HC); Cohort 2: 65 (28 PD, 37 HC); Cohort 3: 45 (30 PD, 15 HC); Cohort 4: 44 (22 PD, 22 HC); Cohort 5: 37 (16 PD, 21 HC).",1,Quan et al. (2025),194
+Speech,Reading / sentence production,Private AcRIS trial dataset,Private,"Santamaria et al. (2025): Participants: Cohort 1: 126 ; Cohort 2: 127; Cohort 3: 1,970 .",1,Santamaria et al. (2025),240
+Speech,Reading / sentence production,Private NITS speech dataset,Private,"Lauraitis et al. (2020): Participants: 15 (CNS, 8 HC).",1,Lauraitis et al. (2020),139
+Speech,Reading / sentence production,Private bilingual speech emotion corpus; Berlin EMO-DB,Mixed,"Imran et al. (2025): Participants: Cohort 1: 30; Cohort 2: 12 (4 DS, 4 ST, 4 SD); Cohort 3: NR.",1,Imran et al. (2025),416
+Speech,Reading / sentence production,Private clinical speech dataset,Private,"Kim et al. (2023): Participants: Cohort 1: 400 (200 MSI, 200 HC); Cohort 2: NR.",1,Kim et al. (2023),78
+Speech,Reading / sentence production,Private multicentre COVID-19 voice dataset,Private,"Costantini et al. (2022): Participants: 310 (70 CD, 120 RCD, 120 HC).",1,Costantini et al. (2022),131
+Speech,Reading / sentence production,Private multimodal speech dataset,Private,Cohen et al. (2023): Participants: 68.,1,Cohen et al. (2023),23
+Speech,Reading / sentence production,TORGO,Public,Ain et al. (2026): Participants: 15 (8 DS; 7 HC). Recordings: NR.,1,Ain et al. (2026),430
+Speech,Spontaneous/conversational speech,Private MDD conversational speech dataset,Private,"Wasserzug et al. (2023): Participants: 144 (40 MDD, 104 HC).",1,Wasserzug et al. (2023),142
+Speech,Spontaneous/conversational speech,Private Ubi-AD smartwatch dataset,Private,"Wu et al. (2024): Participants: 45 (15 HC, 15 MCI, 15 AD).",1,Wu et al. (2024),381
+Speech,Spontaneous/conversational speech,Public sound effects dataset,Public,Kim et al. (2021): Participants: NR.,1,Kim et al. (2021),257
+Speech,Spontaneous/conversational speech,UCI Parkinson's Disease Dataset,Public,"Nasser and Mahmood (2021): Participants: 32 (24 PD, 8 HC).",1,Nasser and Mahmood (2021),111
+Speech,Spontaneous/conversational speech,UCI Parkinson's Disease Dataset; Public GitHub Parkinson's voice dataset,Public,"Harimoorthy and Thangavelu (2021): Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: NR.",1,Harimoorthy and Thangavelu (2021),110
+Speech,Structured speech production,Private mobile speech dataset,Private,"Yamada et al. (2023): Participants: 114 (43 HC, 46 MCI, 25 AD).",1,Yamada et al. (2023),19
+Speech,Structured speech production,UNLP-CONICET; KaraOne,Public,Das et al. (2025): Participants: Cohort: 15 HC; Cohort 2: 12 HC.,1,Das et al. (2025),446
+Speech,Verbal fluency,Ace Alzheimer Center Barcelona Memory Clinic Speech Cohort,Private,"Blazquez-Folch et al. (2025): Participants: 2,239 (221 CU, 1,219 MCI, 799 ADD).",1,Blazquez-Folch et al. (2025),431
+Speech,Verbal fluency,BioBank Alzheimer Centre Limburg (BBACL),Private,"Huurne et al. (2023): Participants: 135 (69 SCD, 53 MCI, 13 MD).",1,Huurne et al. (2023),365
+Speech,Verbal fluency,Private mobile speech dataset,Private,"Yamada et al. (2023): Participants: 114 (43 HC, 46 MCI, 25 AD).",1,Yamada et al. (2023),19
+Speech,Verbal recall,BioBank Alzheimer Centre Limburg (BBACL),Private,"Possemis et al. (2024): Participants: 138 (69 SCD, 56 MCI, 13 MD).",1,Possemis et al. (2024),374
+Speech,Word repetition / isolated words,PC-GITA Parkinson's Speech Corpus; Italian Parkinson's Voice and Speech Database; Chinese Parkinson's Speech Dataset; Czech Parkinson's Speech Dataset; MDVR-KCL,Mixed,"Quan et al. (2025): Participants: Cohort 1: 100 (50 PD, 50 HC); Cohort 2: 65 (28 PD, 37 HC); Cohort 3: 45 (30 PD, 15 HC); Cohort 4: 44 (22 PD, 22 HC); Cohort 5: 37 (16 PD, 21 HC).",1,Quan et al. (2025),194
+Speech,Word repetition / isolated words,PC-GITA Parkinson's Speech Corpus; Private Spanish speech dataset,Mixed,"Amato et al. (2021): Participants: 137 (68 PD, 69 HC).",1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Private respiratory activity dataset,Private,Suo et al. (2022): Participants: 31.,1,Suo et al. (2022),400
+Voice,Not reported,UCI Parkinson's Disease Dataset,Public,"Hamad et al. (2025): Participants: 31 (23 PD, 8 HC). | Saleh et al. (2024): Participants: 31 (23 PD, 8 HC). | Majidinia el al. (2024): Participants: NR.",3,Hamad et al. (2025); Saleh et al. (2024); Majidinia el al. (2024),"13, 52, 151"
+Voice,Not reported,UCI Parkinson's Telemonitoring Dataset,Public,"Anter et al. (2023): Participants: 42 PD. | Mishra et al. (2024): Participants: 31 (23 PD, 8 HC).",2,Anter et al. (2023); Mishra et al. (2024),"37, 292"
+Voice,Sustained phonation,UCI Parkinson's Disease Dataset,Public,"Khan et al. (2025): Participants: 31 (23 PD, 8 HC). | Nasser and Mahmood (2021): Participants: 32 (24 PD, 8 HC).",2,Khan et al. (2025); Nasser and Mahmood (2021),"59, 111"
+Voice,Not reported,Cerrahpasa Parkinson Voice Dataset; Oxford Parkinson Voice Dataset,Public,"Abirami and Karthikeyan (2023): Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: 195 (147 PD, 48 HC).",1,Abirami and Karthikeyan (2023),157
+Voice,Not reported,Kay Elemetrics Voice Disorders Database,Public,Altalbe and Javed (2023): Participants: NR.,1,Altalbe and Javed (2023),304
+Voice,Not reported,mPower Voice dataset,Public,"Pragadeeswaran and Kannimuthu (2025): Participants: 31 (23 PD, 8 HC).",1,Pragadeeswaran and Kannimuthu (2025),235
+Voice,Sustained phonation,Coswara; Virufy Open Cough dataset; Virufy Clinical-India-1 dataset,Public,"Aly et al. (2022): Participants: Cohort 1: 1,299 (1,173 HC, 126 CD); Cohort 2: NR.",1,Aly et al. (2022),291
+Voice,Sustained phonation,Italian Parkinson's Voice and Speech Database; Vowel Pronunciation Dataset,Public,"Pratihar and Sankar (2025): Participants: Cohort 1: 65 (28 PD, 37 HC); Cohort 2: 181 (93 PD, 88 HC).",1,Pratihar and Sankar (2025),228
+Voice,Sustained phonation,Korean Parkinson's Speech Dataset; UCI Parkinson's Disease Dataset; University of Extremadura Speech Dataset,Mixed,"Jeong et al. (2024): Participants: Cohort 1: 200 (100 PD, 100 HC); Cohort 2: 188 PD, HC NR; Cohort 3: 80 (40 PD, 40 HC).",1,Jeong et al. (2024),249
+Voice,Sustained phonation,PC-GITA Parkinson's Speech Corpus; Italian Parkinson's Voice and Speech Database; Chinese Parkinson's Speech Dataset; Czech Parkinson's Speech Dataset; MDVR-KCL,Mixed,"Quan et al. (2025): Participants: Cohort 1: 100 (50 PD, 50 HC); Cohort 2: 65 (28 PD, 37 HC); Cohort 3: 45 (30 PD, 15 HC); Cohort 4: 44 (22 PD, 22 HC); Cohort 5: 37 (16 PD, 21 HC).",1,Quan et al. (2025),194
+Voice,Sustained phonation,Parkinson's telemonitoring dataset,Public,Raza et al. (2021): Participants: 42.,1,Raza et al. (2021),230
+Voice,Sustained phonation,Private AcRIS trial dataset,Private,"Santamaria et al. (2025): Participants: Cohort 1: 126 ; Cohort 2: 127; Cohort 3: 1,970 .",1,Santamaria et al. (2025),240
+Voice,Sustained phonation,Private multicentre COVID-19 voice dataset,Private,"Costantini et al. (2022): Participants: 310 (70 CD, 120 RCD, 120 HC).",1,Costantini et al. (2022),131
+Voice,Sustained phonation,Private multicentre clinical-trial smartphone dataset; Private Xuanwu Hospital external validation dataset,Private,"Guo et al. (2025): Participants: Cohort 1 : 392 (282 PD, 110 HC); Cohort 2: 178 (96 PD, 82 HC).",1,Guo et al. (2025),161
+Voice,Sustained phonation,Public voice dataset,Public,"Junior et al. (2026): Participants: 81 (40 PD, 41 HC).",1,Junior et al. (2026),445
+Voice,Sustained phonation,Saarbruecken Voice Database (SVD),Public,Muhammad and Alhussein (2021): Participants: NR. Recordings: NR.,1,Muhammad and Alhussein (2021),121
+Voice,Sustained phonation,UCI Parkinson's Disease Dataset; Public GitHub Parkinson's voice dataset,Public,"Harimoorthy and Thangavelu (2021): Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: NR.",1,Harimoorthy and Thangavelu (2021),110
+Voice,Sustained phonation,UCI Parkinson's Disease Dataset; UCI Parkinson's Telemonitoring Dataset; Private Dalian Medical University Speech Dataset,Mixed,"Zhang et al. (2020): Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: 42 PD; Cohort 3: 44 (14 PD, 30 HC).",1,Zhang et al. (2020),60
+Voice,Sustained phonation,UCI Parkinson's voice dataset,Public,Sajal et al. (2020): Participants: NR.,1,Sajal et al. (2020),363
+Voice,Sustained phonation,UEX Database; mPower,Mixed,"Carrón et al. (2021): Participants: Cohort 1: 60 (30 PD, 30 HC); Cohort 2: 60 (30 PD, 30 HC).",1,Carrón et al. (2021),21
+Voice,Sustained phonation,Virufy; Coswara,Public,Jayachitra et al. (2021): Participants: NR.,1,Jayachitra et al. (2021),2
+Voice,Sustained phonation,Vowels of Speakers with Parkinson's Disease and Parkinsonism Dataset,Public,"Guo and Tao (2026): Participants: 60 (30 PD, 30 HC).",1,Guo and Tao (2026),471

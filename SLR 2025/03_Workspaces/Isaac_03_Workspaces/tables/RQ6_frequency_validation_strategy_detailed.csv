@@ -1,0 +1,22 @@
+﻿Validation strategy,n,%
+Hold-out validation,57,61.95652173913043
+k-fold cross-validation,37,40.21739130434783
+Independent test-set validation,14,15.217391304347828
+Subject-independent evaluation,14,15.217391304347828
+External validation,9,9.782608695652174
+Repeated evaluation,9,9.782608695652174
+Leave-one-out (LOOCV) cross-validation,6,6.521739130434782
+Federated validation,4,4.3478260869565215
+Cross-validation,3,3.260869565217391
+Cross-site validation,2,2.1739130434782608
+Leave-one-subject-out (LOSO) cross-validation,2,2.1739130434782608
+Nested cross-validation,2,2.1739130434782608
+Speaker-independent evaluation,2,2.1739130434782608
+Cross-corpus validation,1,1.0869565217391304
+Cross-dataset validation,1,1.0869565217391304
+Cross-node validation,1,1.0869565217391304
+Independent cohort validation,1,1.0869565217391304
+Prospective validation,1,1.0869565217391304
+Random sub-sampling validation,1,1.0869565217391304
+Temporal validation,1,1.0869565217391304
+Not reported,6,6.521739130434782

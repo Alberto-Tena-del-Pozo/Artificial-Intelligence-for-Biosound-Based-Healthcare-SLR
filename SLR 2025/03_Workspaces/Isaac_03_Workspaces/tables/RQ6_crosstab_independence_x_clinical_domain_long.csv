@@ -1,0 +1,97 @@
+﻿Study ID,Validation independence,Clinical/Healthcare domain
+2,Not explicitly subject-independent,Respiratory disorders
+9,Not explicitly subject-independent,Neurological disorders
+10,Not explicitly subject-independent,Mental health
+11,Not explicitly subject-independent,Respiratory disorders
+13,Not explicitly subject-independent,Neurological disorders
+18,Subject-independent evaluation,Neurological disorders
+19,Subject-independent evaluation,Neurological disorders
+21,Subject-independent evaluation,Neurological disorders
+23,Subject-independent evaluation,Mental health
+32,Not explicitly subject-independent,Sleep-related disorders
+37,Not explicitly subject-independent,Neurological disorders
+51,Not explicitly subject-independent,Respiratory disorders
+52,Not explicitly subject-independent,Neurological disorders
+55,Subject-independent evaluation,Neurological disorders
+57,Not explicitly subject-independent,Respiratory disorders
+59,Not explicitly subject-independent,Neurological disorders
+60,Not explicitly subject-independent,Neurological disorders
+77,Not explicitly subject-independent,Respiratory disorders
+78,Not explicitly subject-independent,Neurological disorders
+110,Not explicitly subject-independent,Neurological disorders
+111,Not explicitly subject-independent,Neurological disorders
+121,Not explicitly subject-independent,Speech/voice and communication disorders
+123,Subject-independent evaluation,Other disorders / healthcare applications
+131,Subject-independent evaluation,Respiratory disorders
+138,Subject-independent evaluation,Respiratory disorders
+139,Not explicitly subject-independent,Speech/voice and communication disorders
+142,Not explicitly subject-independent,Mental health
+151,Not explicitly subject-independent,Neurological disorders
+154,Not explicitly subject-independent,Respiratory disorders
+157,Not explicitly subject-independent,Neurological disorders
+161,Not explicitly subject-independent,Neurological disorders
+162,Not explicitly subject-independent,Respiratory disorders
+165,Subject-independent evaluation,Respiratory disorders
+172,Not explicitly subject-independent,Respiratory disorders
+176,Not explicitly subject-independent,Other disorders / healthcare applications
+177,Not explicitly subject-independent,Respiratory disorders
+178,Not explicitly subject-independent,Respiratory disorders
+191,Not explicitly subject-independent,Other disorders / healthcare applications
+192,Not explicitly subject-independent,Mental health
+194,Not explicitly subject-independent,Neurological disorders
+197,Not explicitly subject-independent,Other disorders / healthcare applications
+211,Not explicitly subject-independent,Respiratory disorders
+222,Not explicitly subject-independent,Sleep-related disorders
+228,Not explicitly subject-independent,Neurological disorders
+230,Not explicitly subject-independent,Neurological disorders
+232,Not explicitly subject-independent,Sleep-related disorders
+234,Not explicitly subject-independent,Respiratory disorders
+235,Not explicitly subject-independent,Neurological disorders
+240,Subject-independent evaluation,Respiratory disorders
+249,Not explicitly subject-independent,Neurological disorders
+252,Subject-independent evaluation,Mental health
+257,Not explicitly subject-independent,Mental health
+260,Not explicitly subject-independent,Mental health
+264,Subject-independent evaluation,Respiratory disorders
+266,Subject-independent evaluation,Other disorders / healthcare applications
+266,Subject-independent evaluation,Respiratory disorders
+270,Not explicitly subject-independent,Mental health
+271,Not explicitly subject-independent,Sleep-related disorders
+278,Not explicitly subject-independent,Sleep-related disorders
+279,Not explicitly subject-independent,Sleep-related disorders
+281,Not explicitly subject-independent,Other disorders / healthcare applications
+291,Not explicitly subject-independent,Respiratory disorders
+292,Not explicitly subject-independent,Neurological disorders
+295,Not explicitly subject-independent,Respiratory disorders
+304,Not explicitly subject-independent,Neurological disorders
+305,Not explicitly subject-independent,Respiratory disorders
+308,Not explicitly subject-independent,Respiratory disorders
+312,Not explicitly subject-independent,Respiratory disorders
+320,Not explicitly subject-independent,Respiratory disorders
+328,Not explicitly subject-independent,Sleep-related disorders
+336,Not explicitly subject-independent,Sleep-related disorders
+359,Not explicitly subject-independent,Other disorders / healthcare applications
+363,Not explicitly subject-independent,Neurological disorders
+365,Not explicitly subject-independent,Neurological disorders
+367,Not explicitly subject-independent,Mental health
+367,Not explicitly subject-independent,Other disorders / healthcare applications
+374,Not explicitly subject-independent,Neurological disorders
+380,Not explicitly subject-independent,Respiratory disorders
+381,Not explicitly subject-independent,Neurological disorders
+382,Not explicitly subject-independent,Respiratory disorders
+394,Not explicitly subject-independent,Respiratory disorders
+398,Not explicitly subject-independent,Cardiovascular disorders
+398,Not explicitly subject-independent,Respiratory disorders
+400,Not explicitly subject-independent,Other disorders / healthcare applications
+402,Not explicitly subject-independent,Respiratory disorders
+403,Not explicitly subject-independent,Respiratory disorders
+416,Not explicitly subject-independent,Other disorders / healthcare applications
+418,Not explicitly subject-independent,Mental health
+430,Not explicitly subject-independent,Speech/voice and communication disorders
+431,Not explicitly subject-independent,Neurological disorders
+444,Not explicitly subject-independent,Respiratory disorders
+445,Subject-independent evaluation,Neurological disorders
+446,Subject-independent evaluation,Other disorders / healthcare applications
+446,Subject-independent evaluation,Speech/voice and communication disorders
+471,Not explicitly subject-independent,Neurological disorders
+472,Subject-independent evaluation,Neurological disorders

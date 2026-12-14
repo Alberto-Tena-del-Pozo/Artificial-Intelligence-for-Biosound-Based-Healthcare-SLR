@@ -1,0 +1,16 @@
+﻿Deployment maturity,Deployment strategy,Total studies,Studies reporting computational performance,Studies not reporting computational performance,Computational performance reported (%),Computational performance memberships,Included in manuscript table,All Study IDs,Reported Study IDs,Not reported Study IDs
+Concept validation,Cloud,9,5,4,55.55555555555556,6,True,"2, 37, 57, 110, 157, 234, 264, 278, 279","37, 110, 157, 278, 279","2, 57, 234, 264"
+Concept validation,Edge,14,9,5,64.28571428571429,17,True,"55, 77, 138, 176, 177, 235, 249, 291, 336, 380, 418, 430, 471, 472","55, 176, 177, 235, 336, 380, 418, 430, 471","77, 138, 249, 291, 472"
+Concept validation,Edge–Cloud,5,3,2,60.0,7,True,"52, 121, 230, 444, 445","52, 230, 444","121, 445"
+Concept validation,Edge–Fog–Cloud,1,0,1,0.0,0,False,10,,10
+Concept validation,Federated Edge,11,6,5,54.54545454545454,13,True,"178, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431","178, 228, 295, 305, 398, 402","192, 194, 271, 304, 431"
+Concept validation,Local,3,2,1,66.66666666666666,4,True,"13, 131, 446","13, 446",131
+Functional prototype,Cloud,8,2,6,25.0,2,True,"19, 21, 51, 78, 162, 172, 252, 363","21, 51","19, 78, 162, 172, 252, 363"
+Functional prototype,Edge,13,9,4,69.23076923076923,19,True,"18, 59, 123, 151, 197, 211, 222, 281, 320, 328, 382, 400, 416","18, 59, 123, 151, 211, 281, 320, 382, 416","197, 222, 328, 400"
+Functional prototype,Edge–Cloud,4,0,4,0.0,0,False,"111, 257, 359, 394",,"111, 257, 359, 394"
+Functional prototype,Federated Edge,1,1,0,100.0,1,True,191,191,
+Functional prototype,Local,2,0,2,0.0,0,False,"232, 403",,"232, 403"
+Pilot deployment,Cloud,14,5,9,35.714285714285715,6,True,"9, 11, 23, 60, 142, 161, 240, 260, 270, 292, 308, 312, 365, 374","9, 11, 60, 292, 312","23, 142, 161, 240, 260, 270, 308, 365, 374"
+Pilot deployment,Edge,3,2,1,66.66666666666666,2,True,"32, 139, 165","32, 139",165
+Pilot deployment,Edge–Cloud,3,2,1,66.66666666666666,3,True,"154, 266, 381","266, 381",154
+Pilot deployment,Local,1,0,1,0.0,0,False,367,,367

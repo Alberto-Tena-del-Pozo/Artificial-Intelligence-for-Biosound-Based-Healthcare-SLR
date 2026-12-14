@@ -1,0 +1,16 @@
+﻿Element type,Element,Status
+File,deployment_level_prepared.csv,Already absent
+File,claimed_demonstrated_correspondence.csv,Already absent
+Notebook object,LEVEL_MAP,Already absent
+Notebook object,LEVEL_ORDER,Already absent
+Notebook object,lvl_rows,Already absent
+Notebook object,level_prepared,Already absent
+Notebook object,level_freq,Already absent
+Notebook object,CONSISTENT_PAIRS,Already absent
+Notebook object,corr_rows,Already absent
+Notebook object,corr_prepared,Already absent
+Notebook object,corr_freq,Already absent
+Notebook object,infrastructure_type_long,Already absent
+Notebook object,computational_capability_long,Already absent
+Notebook object,parameter_matches,Already absent
+Notebook object,scalable_operation_matches,Already absent

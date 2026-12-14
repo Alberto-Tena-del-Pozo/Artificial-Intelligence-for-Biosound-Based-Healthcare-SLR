@@ -1,0 +1,6 @@
+﻿Analytical relationship,Association type,Denominator,Unique studies represented,Maturity categories,Application categories,Substantive application categories,Total matrix cells,Non-zero matrix cells,Zero matrix cells,Total study-category memberships,Studies reporting information,Studies not reporting information,Reporting completeness (%),Maximum cell frequency,Independent category frequencies verified,Maturity coverage verified,Individual cell frequencies verified,Within-category percentages verified,Integrity status
+Deployment maturity x Targeted disorder / application,Study-level co-reporting,92,92,3,45,45,135,72,63,133,92,0,100.0,15,True,True,True,True,PASS
+Deployment maturity x Clinical/healthcare domain,Study-level co-reporting,92,92,3,7,7,21,18,3,96,92,0,100.0,16,True,True,True,True,PASS
+Deployment maturity x Clinical purpose,Study-level co-reporting,92,92,3,9,9,27,17,10,109,92,0,100.0,40,True,True,True,True,PASS
+Deployment maturity x Clinical setting,Study-level co-reporting,92,92,3,17,16,51,41,10,141,75,17,81.52173913043478,13,True,True,True,True,PASS
+Deployment maturity x Biosound modality,Study-level co-reporting,92,92,3,7,7,21,20,1,119,92,0,100.0,17,True,True,True,True,PASS

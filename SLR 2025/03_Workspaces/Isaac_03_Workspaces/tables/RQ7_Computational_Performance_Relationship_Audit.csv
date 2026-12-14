@@ -1,0 +1,6 @@
+﻿Relationship,Corpus denominator,Unique studies,Corpus coverage (%),Row representation,Column representation,Matrix rows,Matrix columns,Matrix cells,Non-zero cells,Study-category memberships,Sum of matrix frequencies,Exact corpus correspondence,Cell-level study sets verified,Applicable marginal totals verified,Conditional denominators verified,Integrity status
+Computational performance × deployment maturity,92,92,100.0,Multi-label,Single-label,6,3,18,16,126,126,True,True,True,True,PASS
+Computational performance × real-time capability,92,92,100.0,Multi-label,Single-label,6,4,24,17,126,126,True,True,True,True,PASS
+Real-time capability × deployment maturity,92,92,100.0,Single-label,Single-label,4,3,12,10,92,92,True,True,True,True,PASS
+Computational performance × deployment strategy,92,92,100.0,Multi-label,Single-label,6,6,36,27,126,126,True,True,True,True,PASS
+Real-time capability × deployment strategy,92,92,100.0,Single-label,Single-label,4,6,24,17,92,92,True,True,True,True,PASS

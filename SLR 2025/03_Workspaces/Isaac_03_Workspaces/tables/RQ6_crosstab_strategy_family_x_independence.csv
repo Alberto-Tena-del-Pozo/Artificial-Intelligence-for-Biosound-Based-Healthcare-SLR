@@ -1,0 +1,7 @@
+﻿Validation strategy family,Subject-independent evaluation,Not explicitly subject-independent
+Hold-out validation,10,48
+Cross-validation,12,34
+External validation,4,8
+Federated or distributed validation,0,5
+Temporal or longitudinal validation,1,1
+Not reported,0,6

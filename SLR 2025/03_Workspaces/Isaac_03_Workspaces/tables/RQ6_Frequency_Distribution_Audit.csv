@@ -1,0 +1,8 @@
+﻿Analytical dimension,Granularity,Representation,Denominator,Unique studies,Observed categories,Unique study-category memberships,Sum of frequencies,Sum of percentages,Exact corpus correspondence,Category frequencies verified,Output file,Integrity status
+Validation strategies,Categorised,Multi-label,92,92,6,129,129,140.2173913043478,True,True,RQ6_frequency_validation_strategy.csv,PASS
+Validation independence,Categorised,Single-label,92,92,2,92,92,100.0,True,True,RQ6_frequency_validation_independence.csv,PASS
+Reported ML metrics,Categorised,Multi-label,92,92,14,338,338,367.391304347826,True,True,RQ6_frequency_ml_metric.csv,PASS
+Participant reporting status,Study-level,Single-label,92,92,3,92,92,100.0,True,True,RQ6_frequency_participant_reporting.csv,PASS
+Validation strategies,Detailed,Multi-label,92,92,21,174,174,189.1304347826087,True,True,RQ6_frequency_validation_strategy_detailed.csv,PASS
+Validation independence,Detailed,Single-label,92,92,3,92,92,100.0,True,True,RQ6_frequency_validation_independence_detailed.csv,PASS
+Reported ML metrics,Detailed,Multi-label,92,92,25,342,342,371.7391304347826,True,True,RQ6_frequency_ml_metric_detailed.csv,PASS

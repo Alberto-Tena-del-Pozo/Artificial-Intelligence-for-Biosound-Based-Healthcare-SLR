@@ -1,0 +1,37 @@
+﻿Study ID,Real-time capability standardized,Deployment maturity standardized,BibTeX key,Targeted disorder standardized
+11,Computational real-time demonstrated,Pilot deployment,AndreuPerez2021study11,COVID-19
+13,Computational real-time demonstrated,Concept validation,Hamad2025study13,Parkinson’s disease
+37,Computational real-time demonstrated,Concept validation,Anter2023study37,Parkinson’s disease
+52,Computational real-time demonstrated,Concept validation,Saleh2024study52,Parkinson’s disease
+55,Computational real-time demonstrated,Concept validation,Amato2021study55,Parkinson’s disease
+59,Computational real-time demonstrated,Functional prototype,Khan2025study59,Parkinson’s disease
+60,Computational real-time demonstrated,Pilot deployment,Zhang2020study60,Parkinson’s disease
+123,Computational real-time demonstrated,Functional prototype,Albini2025study123,Cough detection
+151,Computational real-time demonstrated,Functional prototype,Majidinia2024study151,Parkinson’s disease
+157,Computational real-time demonstrated,Concept validation,Abirami2023study157,Parkinson’s disease
+176,Computational real-time demonstrated,Concept validation,Uddin2020study176,Emotion recognition
+177,Computational real-time demonstrated,Concept validation,Abadade2024study177,Asthma
+191,Computational real-time demonstrated,Functional prototype,Hoang2023study191,Cough type classification
+211,Computational real-time demonstrated,Functional prototype,TrongThanh2025study211,Bronchitis
+211,Computational real-time demonstrated,Functional prototype,TrongThanh2025study211,Chronic obstructive pulmonary disease
+211,Computational real-time demonstrated,Functional prototype,TrongThanh2025study211,Pneumonia
+211,Computational real-time demonstrated,Functional prototype,TrongThanh2025study211,Upper respiratory tract infection
+235,Computational real-time demonstrated,Concept validation,Pragadeeswaran2025study235,Parkinson’s disease
+266,Operational real-time demonstrated,Pilot deployment,TranAnh2022study266,Chronic obstructive pulmonary disease
+266,Operational real-time demonstrated,Pilot deployment,TranAnh2022study266,Respiratory activity monitoring
+281,Computational real-time demonstrated,Functional prototype,Kim2025study281,Emotion recognition
+292,Computational real-time demonstrated,Pilot deployment,Mishra2024study292,Parkinson’s disease
+295,Computational real-time demonstrated,Concept validation,Jabbar2025study295,Chronic obstructive pulmonary disease
+312,Computational real-time demonstrated,Pilot deployment,Rahman2022study312,COVID-19
+320,Computational real-time demonstrated,Functional prototype,Mahmood2024study320,Bronchiectasis
+320,Computational real-time demonstrated,Functional prototype,Mahmood2024study320,Chronic obstructive pulmonary disease
+320,Computational real-time demonstrated,Functional prototype,Mahmood2024study320,Pneumonia
+320,Computational real-time demonstrated,Functional prototype,Mahmood2024study320,Upper respiratory tract infection
+382,Computational real-time demonstrated,Functional prototype,Wu2023study382,Asthma
+402,Computational real-time demonstrated,Concept validation,Jabbar2026study402,Chronic obstructive pulmonary disease
+416,Computational real-time demonstrated,Functional prototype,Imran2025study416,Emotion recognition
+418,Computational real-time demonstrated,Concept validation,Wang2026study418,Depression
+444,Computational real-time demonstrated,Concept validation,Ibam2026study444,Pneumonia
+446,Computational real-time demonstrated,Concept validation,Das2025study446,Assistive communication
+446,Computational real-time demonstrated,Concept validation,Das2025study446,Speech impairment
+471,Computational real-time demonstrated,Concept validation,Guo2026study471,Parkinson’s disease

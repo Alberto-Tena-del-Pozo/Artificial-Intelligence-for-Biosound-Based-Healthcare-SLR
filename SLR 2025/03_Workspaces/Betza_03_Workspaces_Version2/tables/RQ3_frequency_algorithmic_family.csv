@@ -1,0 +1,16 @@
+Algorithmic family,n,%
+CNN-based,34,36.95652173913043
+Tree-based,16,17.391304347826086
+Kernel / SVM-based,13,14.130434782608695
+MLP / DNN-based,12,13.043478260869565
+RNN-based,12,13.043478260869565
+Hybrid architecture,11,11.956521739130435
+Linear model,6,6.521739130434782
+Instance-based,4,4.3478260869565215
+Transformer-based,3,3.260869565217391
+Similarity-based,2,2.1739130434782608
+Generative architecture,2,2.1739130434782608
+Probabilistic model,2,2.1739130434782608
+Graph / GNN-based,1,1.0869565217391304
+Not reported,1,1.0869565217391304
+Weighted feature-based model,1,1.0869565217391304

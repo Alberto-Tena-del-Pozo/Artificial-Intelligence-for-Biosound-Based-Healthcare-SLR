@@ -1,0 +1,4 @@
+﻿Relationship,Eligible unique studies,Privacy categories,Computational categories,Study-category combinations,Exact matrix correspondence,Integrity status
+privacy_deployment,42,11,6,95,True,PASS
+privacy_maturity,42,11,3,95,True,PASS
+privacy_realtime,42,11,4,95,True,PASS

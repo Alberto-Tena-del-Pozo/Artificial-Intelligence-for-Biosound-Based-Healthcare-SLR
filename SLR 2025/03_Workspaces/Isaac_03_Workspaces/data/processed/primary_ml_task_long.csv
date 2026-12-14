@@ -1,0 +1,107 @@
+Study ID,Primary ML task RAW component,Primary ML task standardized
+2,Binary classification,Binary classification
+9,Detection,Detection
+10,Multiclass classification,Multiclass classification
+11,Binary classification,Binary classification
+11,Multiclass classification,Multiclass classification
+13,Binary classification,Binary classification
+18,Binary classification,Binary classification
+19,Multiclass classification,Multiclass classification
+19,Binary classification,Binary classification
+21,Binary classification,Binary classification
+23,Binary classification,Binary classification
+32,Multiclass classification,Multiclass classification
+37,Regression,Regression
+51,Detection,Detection
+51,Multiclass classification,Multiclass classification
+51,Binary classification,Binary classification
+52,Binary classification,Binary classification
+55,Binary classification,Binary classification
+57,Binary classification,Binary classification
+59,Binary classification,Binary classification
+60,Binary classification,Binary classification
+60,Regression,Regression
+77,Binary classification,Binary classification
+78,Binary classification,Binary classification
+110,Binary classification,Binary classification
+111,Binary classification,Binary classification
+121,Multiclass classification,Multiclass classification
+123,Detection,Detection
+131,Binary classification,Binary classification
+138,Binary classification,Binary classification
+139,Binary classification,Binary classification
+142,Binary classification,Binary classification
+142,Regression,Regression
+151,Binary classification,Binary classification
+154,Detection,Detection
+154,Binary classification,Binary classification
+157,Binary classification,Binary classification
+161,Multiclass classification,Multiclass classification
+161,Regression,Regression
+162,Multiclass classification,Multiclass classification
+165,Binary classification,Binary classification
+165,Multiclass classification,Multiclass classification
+172,Multiclass classification,Multiclass classification
+176,Multi-class classification,Multiclass classification
+177,Binary classification,Binary classification
+178,Multiclass classification,Multiclass classification
+191,Multiclass classification,Multiclass classification
+192,Binary classification,Binary classification
+194,Binary classification,Binary classification
+197,Detection,Detection
+208,Multiclass classification,Multiclass classification
+211,Multiclass classification,Multiclass classification
+222,Binary classification,Binary classification
+228,Binary classification,Binary classification
+230,Regression,Regression
+232,Multiclass classification,Multiclass classification
+234,Binary classification,Binary classification
+235,Binary classification,Binary classification
+240,Binary classification,Binary classification
+249,Binary classification,Binary classification
+252,Binary classification,Binary classification
+257,Binary classification,Binary classification
+260,Binary classification,Binary classification
+264,Binary classification,Binary classification
+266,Detection,Detection
+266,Multiclass classification,Multiclass classification
+270,Binary classification,Binary classification
+271,Multiclass classification,Multiclass classification
+278,Multiclass classification,Multiclass classification
+279,Binary classification,Binary classification
+281,Multiclass classification,Multiclass classification
+291,Binary classification,Binary classification
+292,Binary classification,Binary classification
+292,Regression,Regression
+295,Binary classification,Binary classification
+304,Binary classification,Binary classification
+305,Binary classification,Binary classification
+308,Binary classification,Binary classification
+312,Binary classification,Binary classification
+320,Multiclass classification,Multiclass classification
+328,Binary classification,Binary classification
+328,Regression,Regression
+336,Binary classification,Binary classification
+359,Multiclass classification,Multiclass classification
+363,Binary classification,Binary classification
+365,Binary classification,Binary classification
+367,Binary classification,Binary classification
+374,Binary classification,Binary classification
+380,Multiclass classification,Multiclass classification
+381,Multiclass classification,Multiclass classification
+382,Binary classification,Binary classification
+394,Binary classification,Binary classification
+398,Multiclass classification,Multiclass classification
+400,Multiclass classification,Multiclass classification
+402,Binary classification,Binary classification
+403,Binary classification,Binary classification
+403,Multiclass classification,Multiclass classification
+416,Multiclass classification,Multiclass classification
+418,Binary classification,Binary classification
+430,Binary classification,Binary classification
+431,Binary classification,Binary classification
+444,Binary classification,Binary classification
+445,Binary classification,Binary classification
+446,Recognition,Recognition
+471,Binary classification,Binary classification
+472,Binary classification,Binary classification

@@ -1,0 +1,7 @@
+﻿Validation strategy family,Concept validation,Functional prototype,Pilot deployment
+Hold-out validation,48.333333333333336,48.64864864864865,34.375
+Cross-validation,31.666666666666664,35.13513513513514,43.75
+External validation,5.0,8.108108108108109,18.75
+Federated or distributed validation,6.666666666666667,2.7027027027027026,0.0
+Temporal or longitudinal validation,1.6666666666666667,0.0,3.125
+Not reported,6.666666666666667,5.405405405405405,0.0

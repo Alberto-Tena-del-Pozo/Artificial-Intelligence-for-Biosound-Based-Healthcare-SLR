@@ -1,0 +1,46 @@
+﻿Targeted disorder standardized,Public,Private,Mixed
+Parkinson’s disease,17,2,5
+COVID-19,9,3,3
+Chronic obstructive pulmonary disease,7,1,2
+Pneumonia,4,0,3
+Mild cognitive impairment,0,6,0
+Depression,3,2,0
+Asthma,3,1,0
+Upper respiratory tract infection,3,0,1
+Emotion recognition,2,0,1
+Dementia,0,3,0
+Bronchiectasis,2,0,1
+Alzheimer’s disease,0,3,0
+Snoring,2,1,0
+Adventitious respiratory sounds,1,0,1
+Obstructive sleep apnoea,0,2,0
+Stress,1,0,1
+Respiratory disease,0,1,1
+Respiratory activity monitoring,1,1,0
+Anxiety,0,2,0
+Bronchiolitis,1,0,1
+Bronchitis,2,0,0
+Cough type classification,2,0,0
+Major depressive disorder,0,2,0
+Cough detection,2,0,0
+Central sleep apnoea,0,1,0
+Amyotrophic lateral sclerosis,0,1,0
+Bipolar disorder,0,1,0
+Attention-deficit/hyperactivity disorder,0,1,0
+Assistive communication,1,0,0
+Nocturnal sleep sounds,1,0,0
+Neurogenic speech impairment,0,1,0
+Huntington’s disease,0,1,0
+Lower respiratory tract infection,1,0,0
+Heart failure,1,0,0
+Cerebral palsy,0,1,0
+Chronic respiratory disease,0,1,0
+Dysarthria,1,0,0
+Sleep-disordered breathing,1,0,0
+Sleep staging,1,0,0
+Sleep quality,0,1,0
+Speech impairment,1,0,0
+Stroke,0,1,0
+Stroke-related impairment,0,1,0
+Suicide risk,0,1,0
+Voice pathology,1,0,0

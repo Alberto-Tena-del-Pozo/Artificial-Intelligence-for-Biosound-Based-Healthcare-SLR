@@ -1,0 +1,46 @@
+Targeted disorder standardized,Dedicated XAI methods,Intrinsic interpretability mechanisms,No explainability
+Adventitious respiratory sounds,0,0,2
+Alzheimer’s disease,2,0,1
+Amyotrophic lateral sclerosis,0,0,1
+Anxiety,1,1,0
+Assistive communication,1,0,0
+Asthma,0,0,4
+Attention-deficit/hyperactivity disorder,1,0,0
+Bipolar disorder,0,0,1
+Bronchiectasis,0,1,2
+Bronchiolitis,0,0,2
+Bronchitis,0,0,2
+COVID-19,0,4,11
+Central sleep apnoea,0,0,1
+Cerebral palsy,0,0,1
+Chronic obstructive pulmonary disease,1,2,7
+Chronic respiratory disease,0,0,1
+Cough detection,0,1,1
+Cough type classification,0,0,2
+Dementia,0,0,3
+Depression,2,1,2
+Dysarthria,1,0,0
+Emotion recognition,0,0,3
+Heart failure,0,0,1
+Huntington’s disease,0,0,1
+Lower respiratory tract infection,0,0,1
+Major depressive disorder,0,0,2
+Mild cognitive impairment,2,0,4
+Neurogenic speech impairment,0,0,1
+Nocturnal sleep sounds,0,0,1
+Obstructive sleep apnoea,0,0,2
+Parkinson’s disease,2,6,16
+Pneumonia,1,1,5
+Respiratory activity monitoring,0,0,2
+Respiratory disease,0,0,2
+Sleep quality,0,0,1
+Sleep staging,0,0,1
+Sleep-disordered breathing,0,0,1
+Snoring,0,0,3
+Speech impairment,1,0,0
+Stress,0,0,2
+Stroke,0,0,1
+Stroke-related impairment,0,0,1
+Suicide risk,0,1,0
+Upper respiratory tract infection,0,1,3
+Voice pathology,0,0,1

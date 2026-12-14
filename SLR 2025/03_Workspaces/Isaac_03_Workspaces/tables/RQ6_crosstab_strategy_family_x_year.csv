@@ -1,0 +1,7 @@
+﻿Validation strategy family,2020,2021,2022,2023,2024,2025,2026
+Hold-out validation,5,7,6,8,10,16,6
+Cross-validation,6,4,3,8,10,12,3
+External validation,1,2,2,1,0,5,1
+Federated or distributed validation,0,0,0,2,0,3,0
+Temporal or longitudinal validation,0,0,0,1,1,0,0
+Not reported,0,2,0,2,1,1,0

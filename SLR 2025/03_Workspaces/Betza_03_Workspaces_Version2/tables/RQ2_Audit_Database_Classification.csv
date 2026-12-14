@@ -1,0 +1,198 @@
+﻿Study ID,Biosound modality standardized,Acquisition task standardized,Original database,Synthesised database category,Data availability
+2,Cough,Not reported,Virufy,Virufy,Public
+2,Cough,Not reported,Coswara,Coswara,Public
+2,Voice,Sustained phonation,Virufy,Virufy,Public
+2,Voice,Sustained phonation,Coswara,Coswara,Public
+2,Breathing sounds,Not reported,Virufy,Virufy,Public
+2,Breathing sounds,Not reported,Coswara,Coswara,Public
+9,Speech,Articulation / diadochokinesis,Homely Care dataset,Private dataset,Private
+10,Speech,Emotion-related speech task,Kaggle Speech Emotion Recognition Dataset,Kaggle Speech Emotion Recognition Dataset,Mixed
+10,Speech,Emotion-related speech task,Private counselling-session speech dataset,Private counselling-session speech dataset,Mixed
+11,Cough,Elicited cough,CoughDetect,Private dataset,Private
+13,Voice,Not reported,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Public
+18,Speech,Reading / sentence production,Neural Impairment Test Suite (NITS),Private dataset,Private
+19,Speech,Picture description,Private mobile speech dataset,Private dataset,Private
+21,Voice,Sustained phonation,UEX Database,UEX Database,Mixed
+21,Voice,Sustained phonation,mPower,mPower,Mixed
+23,Speech,Clinical/conversational interview,Private multimodal speech dataset,Private dataset,Private
+32,Snoring sounds,Overnight monitoring,Private snoring dataset,Private dataset,Private
+37,Voice,Sustained phonation,UCI Parkinson's Telemonitoring Dataset,UCI Parkinson's Telemonitoring Dataset,Public
+51,Cough,Spontaneous cough,ESC-50,ESC-50,Mixed
+51,Cough,Spontaneous cough,Private clinical cough dataset,Private clinical cough dataset,Mixed
+52,Voice,Not reported,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Public
+55,Speech,Word repetition / isolated words,PC-GITA Parkinson's Speech Corpus,PC-GITA Parkinson's Speech Corpus,Mixed
+55,Speech,Word repetition / isolated words,Private Spanish speech dataset,Private Spanish speech dataset,Mixed
+57,Cough,Not reported,Coswara,Coswara,Public
+57,Breathing sounds,Not reported,Coswara,Coswara,Public
+59,Voice,Sustained phonation,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Public
+60,Voice,Sustained phonation,Three UCI Parkinson's Speech Datasets,Three UCI Parkinson's Speech Datasets,Mixed
+60,Voice,Sustained phonation,Private Dalian Medical University Speech Dataset,Private Dalian Medical University Speech Dataset,Mixed
+77,Cough,Not reported,MIT Open Voice Dataset,MIT Open Voice Dataset,Public
+78,Speech,Reading / sentence production,Private clinical speech dataset,Private dataset,Private
+110,Speech,Spontaneous/conversational speech,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Public
+110,Voice,Sustained phonation,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Public
+111,Voice,Sustained phonation,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Public
+111,Speech,Spontaneous/conversational speech,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Public
+121,Voice,Sustained phonation,Saarbruecken Voice Database (SVD),Saarbruecken Voice Database (SVD),Public
+123,Cough,Continuous monitoring,Public multimodal cough dataset,Public multimodal cough dataset,Public
+131,Voice,Sustained phonation,VoiceWise,Private dataset,Private
+131,Speech,Reading / sentence production,VoiceWise,Private dataset,Private
+131,Cough,Elicited cough,VoiceWise,Private dataset,Private
+138,Breathing sounds,Breathing manoeuvre,Coswara,Coswara,Public
+139,Speech,Reading / sentence production,Neural Impairment Test Suite (NITS),Private dataset,Private
+142,Speech,Spontaneous/conversational speech,VoiceSense,Private dataset,Private
+151,Voice,Not reported,Dysphonia dataset,Private dataset,Private
+154,Cough,Continuous monitoring,Private hospital cough dataset,Private dataset,Private
+157,Voice,Sustained phonation,Cerrahpasa Parkinson Voice Dataset,Cerrahpasa Parkinson Voice Dataset,Public
+157,Voice,Sustained phonation,Oxford Parkinson Voice Dataset,Oxford Parkinson Voice Dataset,Public
+161,Voice,Sustained phonation,PDAssist Voice Dataset,Private dataset,Private
+161,Voice,Sustained phonation,Xuanwu Hospital Voice Dataset,Private dataset,Private
+162,Respiratory sounds,Lung auscultation,Respiratory Sound Database,Respiratory Sound Database,Public
+162,Respiratory sounds,Lung auscultation,CoronaHack Respiratory Sound Dataset,CoronaHack Respiratory Sound Dataset,Public
+165,Cough,Not reported,Private respiratory sound dataset,Private dataset,Private
+165,Breathing sounds,Not reported,Private respiratory sound dataset,Private dataset,Private
+172,Respiratory sounds,Lung auscultation,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Public
+176,Speech,Emotion-related speech task,Berlin Emotional Speech Database (EMO-DB),Berlin Emotional Speech Database (EMO-DB),Public
+177,Respiratory sounds,Lung auscultation,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,Public
+178,Respiratory sounds,Lung auscultation,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Public
+178,Respiratory sounds,Lung auscultation,RespiratoryDatabase@TR,RespiratoryDatabase@TR,Public
+178,Respiratory sounds,Lung auscultation,Chest Wall Lung Sound Database,Chest Wall Lung Sound Database,Public
+178,Cough,Not reported,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Public
+178,Cough,Not reported,RespiratoryDatabase@TR,RespiratoryDatabase@TR,Public
+178,Cough,Not reported,Chest Wall Lung Sound Database,Chest Wall Lung Sound Database,Public
+191,Cough,Not reported,COVID-19 Thermal Face & Cough Dataset,COVID-19 Thermal Face & Cough Dataset,Public
+192,Speech,Not reported,MPI-Leipzig Mind-Brain-Body Dataset (MPI-LMBB),MPI-Leipzig Mind-Brain-Body Dataset (MPI-LMBB),Public
+194,Voice,Sustained phonation,PC-GITA Parkinson's Speech Corpus,PC-GITA Parkinson's Speech Corpus,Public
+194,Voice,Sustained phonation,Italian Parkinson's Voice and Speech Database,Italian Parkinson's Voice and Speech Database,Public
+194,Voice,Sustained phonation,Chinese Parkinson's Speech Dataset,Chinese Parkinson's Speech Dataset,Public
+194,Voice,Sustained phonation,Czech Parkinson's Speech Dataset,Czech Parkinson's Speech Dataset,Public
+194,Voice,Sustained phonation,MDVR-KCL,MDVR-KCL,Public
+194,Speech,Spontaneous/conversational speech,PC-GITA Parkinson's Speech Corpus,PC-GITA Parkinson's Speech Corpus,Public
+194,Speech,Spontaneous/conversational speech,Italian Parkinson's Voice and Speech Database,Italian Parkinson's Voice and Speech Database,Public
+194,Speech,Spontaneous/conversational speech,Chinese Parkinson's Speech Dataset,Chinese Parkinson's Speech Dataset,Public
+194,Speech,Spontaneous/conversational speech,Czech Parkinson's Speech Dataset,Czech Parkinson's Speech Dataset,Public
+194,Speech,Spontaneous/conversational speech,MDVR-KCL,MDVR-KCL,Public
+194,Speech,Reading / sentence production,PC-GITA Parkinson's Speech Corpus,PC-GITA Parkinson's Speech Corpus,Public
+194,Speech,Reading / sentence production,Italian Parkinson's Voice and Speech Database,Italian Parkinson's Voice and Speech Database,Public
+194,Speech,Reading / sentence production,Chinese Parkinson's Speech Dataset,Chinese Parkinson's Speech Dataset,Public
+194,Speech,Reading / sentence production,Czech Parkinson's Speech Dataset,Czech Parkinson's Speech Dataset,Public
+194,Speech,Reading / sentence production,MDVR-KCL,MDVR-KCL,Public
+194,Speech,Word repetition / isolated words,PC-GITA Parkinson's Speech Corpus,PC-GITA Parkinson's Speech Corpus,Public
+194,Speech,Word repetition / isolated words,Italian Parkinson's Voice and Speech Database,Italian Parkinson's Voice and Speech Database,Public
+194,Speech,Word repetition / isolated words,Chinese Parkinson's Speech Dataset,Chinese Parkinson's Speech Dataset,Public
+194,Speech,Word repetition / isolated words,Czech Parkinson's Speech Dataset,Czech Parkinson's Speech Dataset,Public
+194,Speech,Word repetition / isolated words,MDVR-KCL,MDVR-KCL,Public
+197,Cough,Spontaneous cough,Private cough detection dataset,Private dataset,Private
+208,Respiratory sounds,Lung auscultation,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Public
+211,Respiratory sounds,Lung auscultation,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Public
+222,Breathing sounds,Overnight monitoring,ESC-50,ESC-50,Mixed
+222,Snoring sounds,Overnight monitoring,ESC-50,ESC-50,Mixed
+228,Speech,Spontaneous/conversational speech,Italian Parkinson's Voice and Speech Database,Italian Parkinson's Voice and Speech Database,Public
+228,Speech,Spontaneous/conversational speech,Vowel Pronunciation Dataset,Vowel Pronunciation Dataset,Public
+228,Voice,Sustained phonation,Italian Parkinson's Voice and Speech Database,Italian Parkinson's Voice and Speech Database,Public
+228,Voice,Sustained phonation,Vowel Pronunciation Dataset,Vowel Pronunciation Dataset,Public
+230,Voice,Sustained phonation,UCI Parkinson's Telemonitoring Dataset,UCI Parkinson's Telemonitoring Dataset,Public
+232,Snoring sounds,Overnight monitoring,Private snoring dataset,Private dataset,Private
+234,Breathing sounds,Not reported,CoronaHack Respiratory Sound Dataset,CoronaHack Respiratory Sound Dataset,Public
+235,Voice,Not reported,mPower Voice dataset,mPower Voice dataset,Public
+240,Voice,Sustained phonation,Acute Respiratory Illness Surveillance (AcRIS) Study,Private dataset,Private
+240,Speech,Reading / sentence production,Acute Respiratory Illness Surveillance (AcRIS) Study,Private dataset,Private
+249,Voice,Sustained phonation,Korean Parkinson's Speech Dataset,Korean Parkinson's Speech Dataset,Mixed
+249,Voice,Sustained phonation,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Mixed
+249,Voice,Sustained phonation,University of Extremadura Speech Dataset,University of Extremadura Speech Dataset,Mixed
+249,Speech,Articulation / diadochokinesis,Korean Parkinson's Speech Dataset,Korean Parkinson's Speech Dataset,Mixed
+249,Speech,Articulation / diadochokinesis,UCI Parkinson's Disease Dataset,UCI Parkinson's Disease Dataset,Mixed
+249,Speech,Articulation / diadochokinesis,University of Extremadura Speech Dataset,University of Extremadura Speech Dataset,Mixed
+252,Speech,Clinical/conversational interview,EATD-Corpus,EATD-Corpus,Public
+252,Speech,Clinical/conversational interview,DAIC-WOZ,DAIC-WOZ,Public
+257,Non-speech sounds,Vocalisation recording,Private child vocalisation dataset,Private child vocalisation dataset,Mixed
+257,Non-speech sounds,Environmental sound recording,Private child vocalisation dataset,Private child vocalisation dataset,Mixed
+260,Voice,Question-response task,Private speech dataset,Private dataset,Private
+264,Cough,Elicited cough,Coswara,Coswara,Public
+264,Breathing sounds,Breathing manoeuvre,Coswara,Coswara,Public
+264,Speech,Counting task,Coswara,Coswara,Public
+266,Breathing sounds,Breathing manoeuvre,BreathSet,BreathSet,Mixed
+266,Breathing sounds,Breathing manoeuvre,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Mixed
+270,Speech,Question-response task,D-MOMO,Private dataset,Private
+271,Snoring sounds,Overnight monitoring,APPLES,APPLES,Public
+271,Snoring sounds,Overnight monitoring,SHHS.,SHHS.,Public
+278,Non-speech sounds,Overnight monitoring,Nocturnal Sleep Sound Dataset,Nocturnal Sleep Sound Dataset,Public
+279,Snoring sounds,Overnight monitoring,Snoring Dataset,Snoring Dataset,Public
+281,Speech,Emotion-related speech task,RAVDESS,RAVDESS,Public
+281,Speech,Emotion-related speech task,CREMA-D,CREMA-D,Public
+281,Speech,Emotion-related speech task,SAVEE,SAVEE,Public
+281,Speech,Emotion-related speech task,TEES,TEES,Public
+291,Breathing sounds,Breathing manoeuvre,Coswara,Coswara,Public
+291,Breathing sounds,Breathing manoeuvre,Virufy Open Dataset,Virufy Open Dataset,Public
+291,Breathing sounds,Breathing manoeuvre,Virufy Clinical 1,Virufy Clinical 1,Public
+291,Cough,Elicited cough,Coswara,Coswara,Public
+291,Cough,Elicited cough,Virufy Open Dataset,Virufy Open Dataset,Public
+291,Cough,Elicited cough,Virufy Clinical 1,Virufy Clinical 1,Public
+291,Speech,Counting task,Coswara,Coswara,Public
+291,Speech,Counting task,Virufy Open Dataset,Virufy Open Dataset,Public
+291,Speech,Counting task,Virufy Clinical 1,Virufy Clinical 1,Public
+291,Voice,Sustained phonation,Coswara,Coswara,Public
+291,Voice,Sustained phonation,Virufy Open Dataset,Virufy Open Dataset,Public
+291,Voice,Sustained phonation,Virufy Clinical 1,Virufy Clinical 1,Public
+292,Voice,Sustained phonation,UCI Parkinson's Telemonitoring Dataset,UCI Parkinson's Telemonitoring Dataset,Public
+295,Respiratory sounds,Lung auscultation,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Public
+304,Voice,Sustained phonation,Kay Elemetrics Voice Disorders Database,Kay Elemetrics Voice Disorders Database,Public
+305,Cough,Not reported,COUGHVID,COUGHVID,Public
+305,Breathing sounds,Not reported,COUGHVID,COUGHVID,Public
+305,Voice,Not reported,COUGHVID,COUGHVID,Public
+308,Cough,Elicited cough,COUGHVID,COUGHVID,Mixed
+308,Cough,Elicited cough,Coswara,Coswara,Mixed
+308,Cough,Elicited cough,COVID-19 Cough Dataset,COVID-19 Cough Dataset,Mixed
+308,Cough,Elicited cough,Private hospital cough dataset,Private hospital cough dataset,Mixed
+308,Cough,Elicited cough,Project Achoo Dataset,Project Achoo Dataset,Mixed
+308,Breathing sounds,Breathing manoeuvre,COUGHVID,COUGHVID,Mixed
+308,Breathing sounds,Breathing manoeuvre,Coswara,Coswara,Mixed
+308,Breathing sounds,Breathing manoeuvre,COVID-19 Cough Dataset,COVID-19 Cough Dataset,Mixed
+308,Breathing sounds,Breathing manoeuvre,Private hospital cough dataset,Private hospital cough dataset,Mixed
+308,Breathing sounds,Breathing manoeuvre,Project Achoo Dataset,Project Achoo Dataset,Mixed
+308,Voice,Phrase recitation,COUGHVID,COUGHVID,Mixed
+308,Voice,Phrase recitation,Coswara,Coswara,Mixed
+308,Voice,Phrase recitation,COVID-19 Cough Dataset,COVID-19 Cough Dataset,Mixed
+308,Voice,Phrase recitation,Private hospital cough dataset,Private hospital cough dataset,Mixed
+308,Voice,Phrase recitation,Project Achoo Dataset,Project Achoo Dataset,Mixed
+312,Cough,Elicited cough,Cambridge COVID-19 Sounds Dataset,Cambridge COVID-19 Sounds Dataset,Mixed
+312,Cough,Elicited cough,QU Cough Dataset,QU Cough Dataset,Mixed
+312,Breathing sounds,Breathing manoeuvre,Cambridge COVID-19 Sounds Dataset,Cambridge COVID-19 Sounds Dataset,Mixed
+312,Breathing sounds,Breathing manoeuvre,QU Cough Dataset,QU Cough Dataset,Mixed
+320,Respiratory sounds,Lung auscultation,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Public
+328,Breathing sounds,Overnight monitoring,Firefly Sleep Dataset,Private dataset,Private
+328,Snoring sounds,Overnight monitoring,Firefly Sleep Dataset,Private dataset,Private
+336,Respiratory sounds,Respiratory monitoring,Private tracheal breathing sound dataset,Private dataset,Private
+359,Cough,Not reported,SoundSnap,SoundSnap,Public
+363,Voice,Sustained phonation,UCI Parkinson's Telemonitoring Dataset,UCI Parkinson's Telemonitoring Dataset,Public
+365,Speech,Semantic verbal fluency,BioBank Alzheimer Centre Limburg (BBACL),Private dataset,Private
+367,Speech,Emotion-related speech task,Private child speech dataset,Private dataset,Private
+374,Speech,Verbal recall,BioBank Alzheimer Centre Limburg (BBACL),Private dataset,Private
+380,Respiratory sounds,Lung auscultation,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Public
+381,Speech,Spontaneous/conversational speech,Private smartwatch voice dataset,Private dataset,Private
+382,Breathing sounds,Respiratory monitoring,Private smartwatch breathing and guttural sound dataset,Private dataset,Private
+382,Cough,Spontaneous cough,Private smartwatch breathing and guttural sound dataset,Private dataset,Private
+382,Non-speech sounds,Throat-clearing task,Private smartwatch breathing and guttural sound dataset,Private dataset,Private
+394,Cough,Elicited cough,COUGHVID,COUGHVID,Public
+398,Respiratory sounds,Lung auscultation,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Mixed
+398,Respiratory sounds,Lung auscultation,JUT Respiratory Sound Dataset,JUT Respiratory Sound Dataset,Mixed
+400,Breathing sounds,Not reported,Private respiratory activity dataset,Private dataset,Private
+400,Cough,Elicited cough,Private respiratory activity dataset,Private dataset,Private
+400,Speech,Not reported,Private respiratory activity dataset,Private dataset,Private
+402,Respiratory sounds,Not reported,ICBHI 2017 Respiratory Sound Database,ICBHI 2017 Respiratory Sound Database,Public
+403,Respiratory sounds,Lung auscultation,Velcro Crackle Dataset,Velcro Crackle Dataset,Mixed
+403,Respiratory sounds,Lung auscultation,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,Mixed
+416,Speech,Emotion-related speech task,Private bilingual speech emotion corpus,Private dataset,Private
+416,Speech,Reading / sentence production,Private bilingual speech emotion corpus,Private dataset,Private
+418,Speech,Clinical/conversational interview,EATD-Corpus,EATD-Corpus,Public
+418,Speech,Clinical/conversational interview,DAIC-WOZ,DAIC-WOZ,Public
+430,Speech,Reading / sentence production,TORGO,TORGO,Public
+430,Speech,Articulation / diadochokinesis,TORGO,TORGO,Public
+431,Speech,Picture description,Ace Alzheimer Center Barcelona Memory Clinic Speech Cohort,Private dataset,Private
+431,Speech,Semantic verbal fluency,Ace Alzheimer Center Barcelona Memory Clinic Speech Cohort,Private dataset,Private
+444,Cough,Continuous monitoring,Coswara,Coswara,Public
+445,Voice,Sustained phonation,Private voice dataset,Private dataset,Private
+446,Speech,Structured speech production,UNLP-CONICET,UNLP-CONICET,Public
+446,Speech,Structured speech production,KaraOne,KaraOne,Public
+471,Voice,Sustained phonation,Vowels of Speakers with Parkinson's Disease and Parkinsonism Dataset,Vowels of Speakers with Parkinson's Disease and Parkinsonism Dataset,Public
+472,Speech,Reading / sentence production,MDVR-KCL,MDVR-KCL,Public

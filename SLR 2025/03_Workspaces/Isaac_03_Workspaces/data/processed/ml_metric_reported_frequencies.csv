@@ -1,0 +1,26 @@
+﻿ML metric reported,n,pct
+Accuracy,70,76.1
+Sensitivity,66,71.7
+F1-score,52,56.5
+Precision,47,51.1
+Specificity,37,40.2
+ROC-AUC,32,34.8
+Matthews correlation coefficient,6,6.5
+MAE,4,4.3
+NPV,4,4.3
+RMSE,4,4.3
+Balanced accuracy,3,3.3
+F-score,2,2.2
+MSE,2,2.2
+PR-AUC,2,2.2
+AUC (unspecified),1,1.1
+Class-specific correct classification rate,1,1.1
+Cohen's kappa,1,1.1
+Correlation coefficient,1,1.1
+EER,1,1.1
+False positive rate,1,1.1
+False positives per hour,1,1.1
+Geometric mean (G-mean),1,1.1
+Mean recognition rate,1,1.1
+R-squared,1,1.1
+d-prime (d′),1,1.1

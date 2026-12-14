@@ -1,0 +1,115 @@
+﻿Relationship,Row dimension,Row category,Column dimension,Column category,n,Category studies,Percentage within category,Percentage of corpus,Corpus denominator,Study IDs
+performance_maturity,Computational performance,Runtime performance,Deployment maturity,Concept validation,15,43,34.883720930232556,16.304347826086957,92,"13, 37, 52, 55, 110, 157, 176, 177, 235, 295, 402, 418, 444, 446, 471"
+performance_maturity,Computational performance,Runtime performance,Deployment maturity,Functional prototype,10,28,35.714285714285715,10.869565217391305,92,"51, 59, 123, 151, 191, 211, 281, 320, 382, 416"
+performance_maturity,Computational performance,Runtime performance,Deployment maturity,Pilot deployment,5,21,23.809523809523807,5.434782608695652,92,"11, 60, 266, 292, 312"
+performance_maturity,Computational performance,Resource footprint,Deployment maturity,Concept validation,7,43,16.27906976744186,7.608695652173914,92,"177, 178, 235, 295, 418, 444, 446"
+performance_maturity,Computational performance,Resource footprint,Deployment maturity,Functional prototype,8,28,28.57142857142857,8.695652173913043,92,"59, 123, 151, 211, 281, 320, 382, 416"
+performance_maturity,Computational performance,Resource footprint,Deployment maturity,Pilot deployment,3,21,14.285714285714285,3.260869565217391,92,"32, 266, 381"
+performance_maturity,Computational performance,Model complexity,Deployment maturity,Concept validation,12,43,27.906976744186046,13.043478260869565,92,"55, 278, 279, 295, 336, 380, 402, 418, 430, 444, 446, 471"
+performance_maturity,Computational performance,Model complexity,Deployment maturity,Functional prototype,2,28,7.142857142857142,2.1739130434782608,92,"382, 416"
+performance_maturity,Computational performance,Model complexity,Deployment maturity,Pilot deployment,1,21,4.761904761904762,1.0869565217391304,92,9
+performance_maturity,Computational performance,Training efficiency,Deployment maturity,Concept validation,6,43,13.953488372093023,6.521739130434782,92,"37, 52, 176, 228, 295, 398"
+performance_maturity,Computational performance,Training efficiency,Deployment maturity,Functional prototype,2,28,7.142857142857142,2.1739130434782608,92,"18, 21"
+performance_maturity,Computational performance,Training efficiency,Deployment maturity,Pilot deployment,2,21,9.523809523809524,2.1739130434782608,92,"11, 139"
+performance_maturity,Computational performance,Communication efficiency,Deployment maturity,Concept validation,7,43,16.27906976744186,7.608695652173914,92,"178, 228, 230, 235, 305, 398, 444"
+performance_maturity,Computational performance,Communication efficiency,Deployment maturity,Functional prototype,0,28,0.0,0.0,92,
+performance_maturity,Computational performance,Communication efficiency,Deployment maturity,Pilot deployment,0,21,0.0,0.0,92,
+performance_maturity,Computational performance,Not reported,Deployment maturity,Concept validation,18,43,41.86046511627907,19.565217391304348,92,"2, 10, 57, 77, 121, 131, 138, 192, 194, 234, 249, 264, 271, 291, 304, 431, 445, 472"
+performance_maturity,Computational performance,Not reported,Deployment maturity,Functional prototype,16,28,57.14285714285714,17.391304347826086,92,"19, 78, 111, 162, 172, 197, 222, 232, 252, 257, 328, 359, 363, 394, 400, 403"
+performance_maturity,Computational performance,Not reported,Deployment maturity,Pilot deployment,12,21,57.14285714285714,13.043478260869565,92,"23, 142, 154, 161, 165, 240, 260, 270, 308, 365, 367, 374"
+performance_realtime,Computational performance,Runtime performance,Real-time capability,"Claimed, not demonstrated",2,31,6.451612903225806,2.1739130434782608,92,"51, 110"
+performance_realtime,Computational performance,Runtime performance,Real-time capability,Computational real-time demonstrated,27,27,100.0,29.347826086956523,92,"11, 13, 37, 52, 55, 59, 60, 123, 151, 157, 176, 177, 191, 211, 235, 281, 292, 295, 312, 320, 382, 402, 416, 418, 444, 446, 471"
+performance_realtime,Computational performance,Runtime performance,Real-time capability,Operational real-time demonstrated,1,1,100.0,1.0869565217391304,92,266
+performance_realtime,Computational performance,Runtime performance,Real-time capability,Not reported,0,33,0.0,0.0,92,
+performance_realtime,Computational performance,Resource footprint,Real-time capability,"Claimed, not demonstrated",1,31,3.225806451612903,1.0869565217391304,92,32
+performance_realtime,Computational performance,Resource footprint,Real-time capability,Computational real-time demonstrated,14,27,51.85185185185185,15.217391304347828,92,"59, 123, 151, 177, 211, 235, 281, 295, 320, 382, 416, 418, 444, 446"
+performance_realtime,Computational performance,Resource footprint,Real-time capability,Operational real-time demonstrated,1,1,100.0,1.0869565217391304,92,266
+performance_realtime,Computational performance,Resource footprint,Real-time capability,Not reported,2,33,6.0606060606060606,2.1739130434782608,92,"178, 381"
+performance_realtime,Computational performance,Model complexity,Real-time capability,"Claimed, not demonstrated",4,31,12.903225806451612,4.3478260869565215,92,"9, 278, 279, 430"
+performance_realtime,Computational performance,Model complexity,Real-time capability,Computational real-time demonstrated,9,27,33.33333333333333,9.782608695652174,92,"55, 295, 382, 402, 416, 418, 444, 446, 471"
+performance_realtime,Computational performance,Model complexity,Real-time capability,Operational real-time demonstrated,0,1,0.0,0.0,92,
+performance_realtime,Computational performance,Model complexity,Real-time capability,Not reported,2,33,6.0606060606060606,2.1739130434782608,92,"336, 380"
+performance_realtime,Computational performance,Training efficiency,Real-time capability,"Claimed, not demonstrated",0,31,0.0,0.0,92,
+performance_realtime,Computational performance,Training efficiency,Real-time capability,Computational real-time demonstrated,5,27,18.51851851851852,5.434782608695652,92,"11, 37, 52, 176, 295"
+performance_realtime,Computational performance,Training efficiency,Real-time capability,Operational real-time demonstrated,0,1,0.0,0.0,92,
+performance_realtime,Computational performance,Training efficiency,Real-time capability,Not reported,5,33,15.151515151515152,5.434782608695652,92,"18, 21, 139, 228, 398"
+performance_realtime,Computational performance,Communication efficiency,Real-time capability,"Claimed, not demonstrated",1,31,3.225806451612903,1.0869565217391304,92,230
+performance_realtime,Computational performance,Communication efficiency,Real-time capability,Computational real-time demonstrated,2,27,7.4074074074074066,2.1739130434782608,92,"235, 444"
+performance_realtime,Computational performance,Communication efficiency,Real-time capability,Operational real-time demonstrated,0,1,0.0,0.0,92,
+performance_realtime,Computational performance,Communication efficiency,Real-time capability,Not reported,4,33,12.121212121212121,4.3478260869565215,92,"178, 228, 305, 398"
+performance_realtime,Computational performance,Not reported,Real-time capability,"Claimed, not demonstrated",23,31,74.19354838709677,25.0,92,"2, 10, 23, 57, 77, 78, 121, 131, 138, 162, 165, 172, 192, 197, 222, 232, 257, 264, 271, 291, 359, 363, 445"
+performance_realtime,Computational performance,Not reported,Real-time capability,Computational real-time demonstrated,0,27,0.0,0.0,92,
+performance_realtime,Computational performance,Not reported,Real-time capability,Operational real-time demonstrated,0,1,0.0,0.0,92,
+performance_realtime,Computational performance,Not reported,Real-time capability,Not reported,23,33,69.6969696969697,25.0,92,"19, 111, 142, 154, 161, 194, 234, 240, 249, 252, 260, 270, 304, 308, 328, 365, 367, 374, 394, 400, 403, 431, 472"
+performance_deployment,Computational performance,Runtime performance,Deployment strategy,Edge–Cloud,3,12,25.0,3.260869565217391,92,"52, 266, 444"
+performance_deployment,Computational performance,Runtime performance,Deployment strategy,Cloud,8,31,25.806451612903224,8.695652173913043,92,"11, 37, 51, 60, 110, 157, 292, 312"
+performance_deployment,Computational performance,Runtime performance,Deployment strategy,Edge,14,30,46.666666666666664,15.217391304347828,92,"55, 59, 123, 151, 176, 177, 211, 235, 281, 320, 382, 416, 418, 471"
+performance_deployment,Computational performance,Runtime performance,Deployment strategy,Edge–Fog–Cloud,0,1,0.0,0.0,92,
+performance_deployment,Computational performance,Runtime performance,Deployment strategy,Federated Edge,3,12,25.0,3.260869565217391,92,"191, 295, 402"
+performance_deployment,Computational performance,Runtime performance,Deployment strategy,Local,2,6,33.33333333333333,2.1739130434782608,92,"13, 446"
+performance_deployment,Computational performance,Resource footprint,Deployment strategy,Edge–Cloud,3,12,25.0,3.260869565217391,92,"266, 381, 444"
+performance_deployment,Computational performance,Resource footprint,Deployment strategy,Cloud,0,31,0.0,0.0,92,
+performance_deployment,Computational performance,Resource footprint,Deployment strategy,Edge,12,30,40.0,13.043478260869565,92,"32, 59, 123, 151, 177, 211, 235, 281, 320, 382, 416, 418"
+performance_deployment,Computational performance,Resource footprint,Deployment strategy,Edge–Fog–Cloud,0,1,0.0,0.0,92,
+performance_deployment,Computational performance,Resource footprint,Deployment strategy,Federated Edge,2,12,16.666666666666664,2.1739130434782608,92,"178, 295"
+performance_deployment,Computational performance,Resource footprint,Deployment strategy,Local,1,6,16.666666666666664,1.0869565217391304,92,446
+performance_deployment,Computational performance,Model complexity,Deployment strategy,Edge–Cloud,1,12,8.333333333333332,1.0869565217391304,92,444
+performance_deployment,Computational performance,Model complexity,Deployment strategy,Cloud,3,31,9.67741935483871,3.260869565217391,92,"9, 278, 279"
+performance_deployment,Computational performance,Model complexity,Deployment strategy,Edge,8,30,26.666666666666668,8.695652173913043,92,"55, 336, 380, 382, 416, 418, 430, 471"
+performance_deployment,Computational performance,Model complexity,Deployment strategy,Edge–Fog–Cloud,0,1,0.0,0.0,92,
+performance_deployment,Computational performance,Model complexity,Deployment strategy,Federated Edge,2,12,16.666666666666664,2.1739130434782608,92,"295, 402"
+performance_deployment,Computational performance,Model complexity,Deployment strategy,Local,1,6,16.666666666666664,1.0869565217391304,92,446
+performance_deployment,Computational performance,Training efficiency,Deployment strategy,Edge–Cloud,1,12,8.333333333333332,1.0869565217391304,92,52
+performance_deployment,Computational performance,Training efficiency,Deployment strategy,Cloud,3,31,9.67741935483871,3.260869565217391,92,"11, 21, 37"
+performance_deployment,Computational performance,Training efficiency,Deployment strategy,Edge,3,30,10.0,3.260869565217391,92,"18, 139, 176"
+performance_deployment,Computational performance,Training efficiency,Deployment strategy,Edge–Fog–Cloud,0,1,0.0,0.0,92,
+performance_deployment,Computational performance,Training efficiency,Deployment strategy,Federated Edge,3,12,25.0,3.260869565217391,92,"228, 295, 398"
+performance_deployment,Computational performance,Training efficiency,Deployment strategy,Local,0,6,0.0,0.0,92,
+performance_deployment,Computational performance,Communication efficiency,Deployment strategy,Edge–Cloud,2,12,16.666666666666664,2.1739130434782608,92,"230, 444"
+performance_deployment,Computational performance,Communication efficiency,Deployment strategy,Cloud,0,31,0.0,0.0,92,
+performance_deployment,Computational performance,Communication efficiency,Deployment strategy,Edge,1,30,3.3333333333333335,1.0869565217391304,92,235
+performance_deployment,Computational performance,Communication efficiency,Deployment strategy,Edge–Fog–Cloud,0,1,0.0,0.0,92,
+performance_deployment,Computational performance,Communication efficiency,Deployment strategy,Federated Edge,4,12,33.33333333333333,4.3478260869565215,92,"178, 228, 305, 398"
+performance_deployment,Computational performance,Communication efficiency,Deployment strategy,Local,0,6,0.0,0.0,92,
+performance_deployment,Computational performance,Not reported,Deployment strategy,Edge–Cloud,7,12,58.333333333333336,7.608695652173914,92,"111, 121, 154, 257, 359, 394, 445"
+performance_deployment,Computational performance,Not reported,Deployment strategy,Cloud,19,31,61.29032258064516,20.652173913043477,92,"2, 19, 23, 57, 78, 142, 161, 162, 172, 234, 240, 252, 260, 264, 270, 308, 363, 365, 374"
+performance_deployment,Computational performance,Not reported,Deployment strategy,Edge,10,30,33.33333333333333,10.869565217391305,92,"77, 138, 165, 197, 222, 249, 291, 328, 400, 472"
+performance_deployment,Computational performance,Not reported,Deployment strategy,Edge–Fog–Cloud,1,1,100.0,1.0869565217391304,92,10
+performance_deployment,Computational performance,Not reported,Deployment strategy,Federated Edge,5,12,41.66666666666667,5.434782608695652,92,"192, 194, 271, 304, 431"
+performance_deployment,Computational performance,Not reported,Deployment strategy,Local,4,6,66.66666666666666,4.3478260869565215,92,"131, 232, 367, 403"
+realtime_maturity,Real-time capability,"Claimed, not demonstrated",Deployment maturity,Concept validation,17,43,39.53488372093023,18.478260869565215,92,"2, 10, 57, 77, 110, 121, 131, 138, 192, 230, 264, 271, 278, 279, 291, 430, 445"
+realtime_maturity,Real-time capability,"Claimed, not demonstrated",Deployment maturity,Functional prototype,10,28,35.714285714285715,10.869565217391305,92,"51, 78, 162, 172, 197, 222, 232, 257, 359, 363"
+realtime_maturity,Real-time capability,"Claimed, not demonstrated",Deployment maturity,Pilot deployment,4,21,19.047619047619047,4.3478260869565215,92,"9, 23, 32, 165"
+realtime_maturity,Real-time capability,Computational real-time demonstrated,Deployment maturity,Concept validation,14,43,32.55813953488372,15.217391304347828,92,"13, 37, 52, 55, 157, 176, 177, 235, 295, 402, 418, 444, 446, 471"
+realtime_maturity,Real-time capability,Computational real-time demonstrated,Deployment maturity,Functional prototype,9,28,32.142857142857146,9.782608695652174,92,"59, 123, 151, 191, 211, 281, 320, 382, 416"
+realtime_maturity,Real-time capability,Computational real-time demonstrated,Deployment maturity,Pilot deployment,4,21,19.047619047619047,4.3478260869565215,92,"11, 60, 292, 312"
+realtime_maturity,Real-time capability,Operational real-time demonstrated,Deployment maturity,Concept validation,0,43,0.0,0.0,92,
+realtime_maturity,Real-time capability,Operational real-time demonstrated,Deployment maturity,Functional prototype,0,28,0.0,0.0,92,
+realtime_maturity,Real-time capability,Operational real-time demonstrated,Deployment maturity,Pilot deployment,1,21,4.761904761904762,1.0869565217391304,92,266
+realtime_maturity,Real-time capability,Not reported,Deployment maturity,Concept validation,12,43,27.906976744186046,13.043478260869565,92,"178, 194, 228, 234, 249, 304, 305, 336, 380, 398, 431, 472"
+realtime_maturity,Real-time capability,Not reported,Deployment maturity,Functional prototype,9,28,32.142857142857146,9.782608695652174,92,"18, 19, 21, 111, 252, 328, 394, 400, 403"
+realtime_maturity,Real-time capability,Not reported,Deployment maturity,Pilot deployment,12,21,57.14285714285714,13.043478260869565,92,"139, 142, 154, 161, 240, 260, 270, 308, 365, 367, 374, 381"
+realtime_deployment,Real-time capability,"Claimed, not demonstrated",Deployment strategy,Edge–Cloud,5,12,41.66666666666667,5.434782608695652,92,"121, 230, 257, 359, 445"
+realtime_deployment,Real-time capability,"Claimed, not demonstrated",Deployment strategy,Cloud,13,31,41.935483870967744,14.130434782608695,92,"2, 9, 23, 51, 57, 78, 110, 162, 172, 264, 278, 279, 363"
+realtime_deployment,Real-time capability,"Claimed, not demonstrated",Deployment strategy,Edge,8,30,26.666666666666668,8.695652173913043,92,"32, 77, 138, 165, 197, 222, 291, 430"
+realtime_deployment,Real-time capability,"Claimed, not demonstrated",Deployment strategy,Edge–Fog–Cloud,1,1,100.0,1.0869565217391304,92,10
+realtime_deployment,Real-time capability,"Claimed, not demonstrated",Deployment strategy,Federated Edge,2,12,16.666666666666664,2.1739130434782608,92,"192, 271"
+realtime_deployment,Real-time capability,"Claimed, not demonstrated",Deployment strategy,Local,2,6,33.33333333333333,2.1739130434782608,92,"131, 232"
+realtime_deployment,Real-time capability,Computational real-time demonstrated,Deployment strategy,Edge–Cloud,2,12,16.666666666666664,2.1739130434782608,92,"52, 444"
+realtime_deployment,Real-time capability,Computational real-time demonstrated,Deployment strategy,Cloud,6,31,19.35483870967742,6.521739130434782,92,"11, 37, 60, 157, 292, 312"
+realtime_deployment,Real-time capability,Computational real-time demonstrated,Deployment strategy,Edge,14,30,46.666666666666664,15.217391304347828,92,"55, 59, 123, 151, 176, 177, 211, 235, 281, 320, 382, 416, 418, 471"
+realtime_deployment,Real-time capability,Computational real-time demonstrated,Deployment strategy,Edge–Fog–Cloud,0,1,0.0,0.0,92,
+realtime_deployment,Real-time capability,Computational real-time demonstrated,Deployment strategy,Federated Edge,3,12,25.0,3.260869565217391,92,"191, 295, 402"
+realtime_deployment,Real-time capability,Computational real-time demonstrated,Deployment strategy,Local,2,6,33.33333333333333,2.1739130434782608,92,"13, 446"
+realtime_deployment,Real-time capability,Operational real-time demonstrated,Deployment strategy,Edge–Cloud,1,12,8.333333333333332,1.0869565217391304,92,266
+realtime_deployment,Real-time capability,Operational real-time demonstrated,Deployment strategy,Cloud,0,31,0.0,0.0,92,
+realtime_deployment,Real-time capability,Operational real-time demonstrated,Deployment strategy,Edge,0,30,0.0,0.0,92,
+realtime_deployment,Real-time capability,Operational real-time demonstrated,Deployment strategy,Edge–Fog–Cloud,0,1,0.0,0.0,92,
+realtime_deployment,Real-time capability,Operational real-time demonstrated,Deployment strategy,Federated Edge,0,12,0.0,0.0,92,
+realtime_deployment,Real-time capability,Operational real-time demonstrated,Deployment strategy,Local,0,6,0.0,0.0,92,
+realtime_deployment,Real-time capability,Not reported,Deployment strategy,Edge–Cloud,4,12,33.33333333333333,4.3478260869565215,92,"111, 154, 381, 394"
+realtime_deployment,Real-time capability,Not reported,Deployment strategy,Cloud,12,31,38.70967741935484,13.043478260869565,92,"19, 21, 142, 161, 234, 240, 252, 260, 270, 308, 365, 374"
+realtime_deployment,Real-time capability,Not reported,Deployment strategy,Edge,8,30,26.666666666666668,8.695652173913043,92,"18, 139, 249, 328, 336, 380, 400, 472"
+realtime_deployment,Real-time capability,Not reported,Deployment strategy,Edge–Fog–Cloud,0,1,0.0,0.0,92,
+realtime_deployment,Real-time capability,Not reported,Deployment strategy,Federated Edge,7,12,58.333333333333336,7.608695652173914,92,"178, 194, 228, 304, 305, 398, 431"
+realtime_deployment,Real-time capability,Not reported,Deployment strategy,Local,2,6,33.33333333333333,2.1739130434782608,92,"367, 403"

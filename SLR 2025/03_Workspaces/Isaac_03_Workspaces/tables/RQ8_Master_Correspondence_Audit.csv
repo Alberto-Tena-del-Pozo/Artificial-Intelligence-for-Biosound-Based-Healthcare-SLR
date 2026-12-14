@@ -1,0 +1,6 @@
+﻿Dataset,Source column,Master column,Source memberships,Master memberships,Missing memberships,Unexpected memberships,Integrity status
+privacy,Privacy mechanism,Privacy mechanisms,145,145,0,0,PASS
+deployment,Architectural deployment strategy standardized,Architectural deployment strategy standardized,92,92,0,0,PASS
+maturity,Deployment maturity standardized,Deployment maturity standardized,92,92,0,0,PASS
+infra,Infrastructure type,Infrastructure types,207,207,0,0,PASS
+realtime,Real-time capability standardized,Real-time capability standardized,92,92,0,0,PASS

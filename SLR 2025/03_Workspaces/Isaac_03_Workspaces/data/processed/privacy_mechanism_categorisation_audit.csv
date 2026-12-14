@@ -1,0 +1,158 @@
+﻿Study ID,Detailed privacy mechanism,Privacy mechanism
+2,Not reported,Not reported
+9,Secure storage,Secure storage
+9,Authentication,Access control and authentication
+10,Not reported,Not reported
+11,De-identification,De-identification
+11,Secure communication (TLS/SSL),Encryption and secure communication
+11,Data minimisation,Data minimisation and retention
+13,Not reported,Not reported
+18,Not reported,Not reported
+19,Not reported,Not reported
+21,Authentication,Access control and authentication
+21,Access control,Access control and authentication
+23,Not reported,Not reported
+32,Local processing,Local signal processing and inference
+32,De-identification,De-identification
+37,Not reported,Not reported
+51,Not reported,Not reported
+52,Local processing,Local signal processing and inference
+55,Not reported,Not reported
+57,Not reported,Not reported
+59,Local processing,Local signal processing and inference
+60,Not reported,Not reported
+77,Not reported,Not reported
+78,Not reported,Not reported
+110,Not reported,Not reported
+111,Not reported,Not reported
+121,Not reported,Not reported
+123,Local processing,Local signal processing and inference
+123,Data minimisation,Data minimisation and retention
+131,Not reported,Not reported
+138,Not reported,Not reported
+139,Not reported,Not reported
+142,Access control,Access control and authentication
+142,Authentication,Access control and authentication
+142,De-identification,De-identification
+151,Local processing,Local signal processing and inference
+154,Local processing,Local signal processing and inference
+154,Data minimisation,Data minimisation and retention
+157,Not reported,Not reported
+161,Not reported,Not reported
+162,Not reported,Not reported
+165,Local processing,Local signal processing and inference
+172,Not reported,Not reported
+176,Not reported,Not reported
+177,Not reported,Not reported
+178,Local model training,Local model training
+178,Federated aggregation,Federated privacy mechanisms
+178,Model parameter exchange,Federated privacy mechanisms
+178,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+191,Local model training,Local model training
+191,Federated aggregation,Federated privacy mechanisms
+191,Model parameter exchange,Federated privacy mechanisms
+191,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+191,Local processing,Local signal processing and inference
+192,Local model training,Local model training
+192,Federated privacy mechanisms,Federated privacy mechanisms
+192,Raw-data avoidance,Raw-data avoidance
+194,Local model training,Local model training
+194,Model parameter exchange,Federated privacy mechanisms
+194,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+197,Local processing,Local signal processing and inference
+211,Local processing,Local signal processing and inference
+222,Local processing,Local signal processing and inference
+222,Local inference,Local signal processing and inference
+222,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+228,Local model training,Local model training
+228,Federated aggregation,Federated privacy mechanisms
+228,Model parameter exchange,Federated privacy mechanisms
+228,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+230,Not reported,Not reported
+232,Local processing,Local signal processing and inference
+234,Not reported,Not reported
+235,Authentication,Access control and authentication
+240,Data minimisation and retention,Data minimisation and retention
+249,Not reported,Not reported
+252,Not reported,Not reported
+257,Authentication,Access control and authentication
+257,Access control,Access control and authentication
+260,Data minimisation and retention,Data minimisation and retention
+264,Not reported,Not reported
+266,Local processing,Local signal processing and inference
+266,Data minimisation and retention,Data minimisation and retention
+270,Not reported,Not reported
+271,Local model training,Local model training
+271,Federated aggregation,Federated privacy mechanisms
+271,Model parameter exchange,Federated privacy mechanisms
+271,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+278,Not reported,Not reported
+279,Not reported,Not reported
+281,Local processing,Local signal processing and inference
+291,Not reported,Not reported
+292,Authentication,Access control and authentication
+292,Access control,Access control and authentication
+292,De-identification,De-identification
+292,Local data deletion,Data minimisation and retention
+292,Secure storage,Secure storage
+295,Local processing,Local signal processing and inference
+295,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+295,Model parameter exchange,Federated privacy mechanisms
+304,Local processing,Local signal processing and inference
+304,Model parameter exchange,Federated privacy mechanisms
+304,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+304,De-identification,De-identification
+305,Model parameter exchange,Federated privacy mechanisms
+305,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+305,Encryption,Encryption and secure communication
+305,Blockchain-based security,Blockchain-based security
+305,Data retention management,Data minimisation and retention
+305,De-identification,De-identification
+308,Data minimisation,Data minimisation and retention
+312,De-identification,De-identification
+320,Not reported,Not reported
+328,Local processing,Local signal processing and inference
+328,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+336,Not reported,Not reported
+359,Authentication,Access control and authentication
+359,Access control,Access control and authentication
+359,Encryption,Encryption and secure communication
+359,Secure storage,Secure storage
+359,De-identification,De-identification
+359,Local processing,Local signal processing and inference
+359,Data retention management,Data minimisation and retention
+363,Not reported,Not reported
+365,Not reported,Not reported
+367,Not reported,Not reported
+374,Not reported,Not reported
+380,Not reported,Not reported
+381,Content filtering,Content filtering
+381,De-identification,De-identification
+381,Local processing,Local signal processing and inference
+382,Content filtering,Content filtering
+382,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+382,Local processing,Local signal processing and inference
+394,Not reported,Not reported
+398,Local processing,Local signal processing and inference
+398,Federated aggregation,Federated privacy mechanisms
+398,Model parameter exchange,Federated privacy mechanisms
+398,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+400,Not reported,Not reported
+402,Local processing,Local signal processing and inference
+402,Federated aggregation,Federated privacy mechanisms
+402,Model parameter exchange,Federated privacy mechanisms
+402,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+403,Not reported,Not reported
+416,Not reported,Not reported
+418,Not reported,Not reported
+430,Not reported,Not reported
+431,Local processing,Local signal processing and inference
+431,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+444,Local processing,Local signal processing and inference
+444,Raw-data avoidance (Zero raw-data sharing),Raw-data avoidance
+445,Local processing,Local signal processing and inference
+445,Secure storage,Secure storage
+445,De-identification,De-identification
+446,Not reported,Not reported
+471,Not reported,Not reported
+472,Not reported,Not reported

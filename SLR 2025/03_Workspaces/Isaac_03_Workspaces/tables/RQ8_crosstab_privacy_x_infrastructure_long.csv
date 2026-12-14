@@ -1,0 +1,319 @@
+﻿Study ID,Privacy mechanism,Infrastructure type
+2,Not reported,Cloud server
+9,Access control and authentication,Cloud server
+9,Access control and authentication,Local workstation
+9,Access control and authentication,Mobile device
+9,Secure storage,Cloud server
+9,Secure storage,Local workstation
+9,Secure storage,Mobile device
+10,Not reported,Audio device
+10,Not reported,Cloud server
+10,Not reported,Mobile device
+11,Data minimisation and retention,Cloud server
+11,Data minimisation and retention,Local workstation
+11,Data minimisation and retention,Mobile device
+11,De-identification,Cloud server
+11,De-identification,Local workstation
+11,De-identification,Mobile device
+11,Encryption and secure communication,Cloud server
+11,Encryption and secure communication,Local workstation
+11,Encryption and secure communication,Mobile device
+13,Not reported,Local workstation
+18,Not reported,Local workstation
+18,Not reported,Mobile device
+19,Not reported,Cloud server
+19,Not reported,Mobile device
+21,Access control and authentication,Mobile device
+21,Access control and authentication,Server
+23,Not reported,Audio device
+23,Not reported,Cloud server
+23,Not reported,Mobile device
+32,De-identification,Wearable device
+32,Local signal processing and inference,Wearable device
+37,Not reported,Audio device
+37,Not reported,Cloud server
+37,Not reported,Local workstation
+37,Not reported,Mobile device
+51,Not reported,Cloud server
+51,Not reported,Mobile device
+52,Local signal processing and inference,Audio device
+52,Local signal processing and inference,Cloud server
+52,Local signal processing and inference,Edge device
+55,Not reported,Local workstation
+55,Not reported,Mobile device
+57,Not reported,Cloud server
+57,Not reported,Mobile device
+59,Local signal processing and inference,Edge device
+59,Local signal processing and inference,Local workstation
+60,Not reported,Cloud server
+60,Not reported,Mobile device
+77,Not reported,Local workstation
+77,Not reported,Mobile device
+78,Not reported,Audio device
+78,Not reported,Cloud server
+78,Not reported,Local workstation
+78,Not reported,Mobile device
+110,Not reported,Cloud server
+110,Not reported,Mobile device
+110,Not reported,Wearable device
+111,Not reported,Cloud server
+111,Not reported,Mobile device
+121,Not reported,Audio device
+121,Not reported,Cloud server
+121,Not reported,Edge device
+121,Not reported,Smart sensor
+123,Data minimisation and retention,Edge device
+123,Data minimisation and retention,Wearable device
+123,Local signal processing and inference,Edge device
+123,Local signal processing and inference,Wearable device
+131,Not reported,Mobile device
+138,Not reported,Mobile device
+139,Not reported,Local workstation
+139,Not reported,Mobile device
+142,Access control and authentication,Cloud server
+142,Access control and authentication,Mobile device
+142,De-identification,Cloud server
+142,De-identification,Mobile device
+151,Local signal processing and inference,Edge device
+154,Data minimisation and retention,Mobile device
+154,Data minimisation and retention,Server
+154,Local signal processing and inference,Mobile device
+154,Local signal processing and inference,Server
+157,Not reported,Cloud server
+157,Not reported,Mobile device
+161,Not reported,Mobile device
+161,Not reported,Server
+162,Not reported,Cloud server
+162,Not reported,Mobile device
+162,Not reported,Smart sensor
+165,Local signal processing and inference,Audio device
+165,Local signal processing and inference,Edge device
+165,Local signal processing and inference,Mobile device
+165,Local signal processing and inference,Smart sensor
+172,Not reported,Server
+172,Not reported,Wearable device
+176,Not reported,Edge device
+176,Not reported,Local workstation
+177,Not reported,Cloud server
+177,Not reported,Edge device
+177,Not reported,Smart sensor
+178,Federated privacy mechanisms,Edge device
+178,Federated privacy mechanisms,Mobile device
+178,Federated privacy mechanisms,Server
+178,Federated privacy mechanisms,Wearable device
+178,Local model training,Edge device
+178,Local model training,Mobile device
+178,Local model training,Server
+178,Local model training,Wearable device
+178,Raw-data avoidance,Edge device
+178,Raw-data avoidance,Mobile device
+178,Raw-data avoidance,Server
+178,Raw-data avoidance,Wearable device
+191,Federated privacy mechanisms,Cloud server
+191,Federated privacy mechanisms,Local workstation
+191,Federated privacy mechanisms,Mobile device
+191,Local model training,Cloud server
+191,Local model training,Local workstation
+191,Local model training,Mobile device
+191,Local signal processing and inference,Cloud server
+191,Local signal processing and inference,Local workstation
+191,Local signal processing and inference,Mobile device
+191,Raw-data avoidance,Cloud server
+191,Raw-data avoidance,Local workstation
+191,Raw-data avoidance,Mobile device
+192,Federated privacy mechanisms,Edge device
+192,Federated privacy mechanisms,Server
+192,Local model training,Edge device
+192,Local model training,Server
+192,Raw-data avoidance,Edge device
+192,Raw-data avoidance,Server
+194,Federated privacy mechanisms,Local workstation
+194,Local model training,Local workstation
+194,Raw-data avoidance,Local workstation
+197,Local signal processing and inference,Audio device
+197,Local signal processing and inference,Edge device
+211,Local signal processing and inference,Edge device
+211,Local signal processing and inference,Local workstation
+222,Local signal processing and inference,Audio device
+222,Local signal processing and inference,Edge device
+222,Raw-data avoidance,Audio device
+222,Raw-data avoidance,Edge device
+228,Federated privacy mechanisms,Not reported
+228,Local model training,Not reported
+228,Raw-data avoidance,Not reported
+230,Not reported,Cloud server
+230,Not reported,Edge device
+232,Local signal processing and inference,Audio device
+232,Local signal processing and inference,Edge device
+232,Local signal processing and inference,Local workstation
+232,Local signal processing and inference,Mobile device
+234,Not reported,Cloud server
+234,Not reported,Local workstation
+234,Not reported,Mobile device
+235,Access control and authentication,Edge device
+235,Access control and authentication,Smart sensor
+240,Data minimisation and retention,Cloud server
+240,Data minimisation and retention,Mobile device
+249,Not reported,Local workstation
+249,Not reported,Mobile device
+252,Not reported,Cloud server
+252,Not reported,Local workstation
+252,Not reported,Mobile device
+257,Access control and authentication,Mobile device
+257,Access control and authentication,Server
+257,Access control and authentication,Wearable device
+260,Data minimisation and retention,Cloud server
+260,Data minimisation and retention,Local workstation
+260,Data minimisation and retention,Mobile device
+260,Data minimisation and retention,Server
+260,Data minimisation and retention,Wearable device
+264,Not reported,Mobile device
+266,Data minimisation and retention,Cloud server
+266,Data minimisation and retention,Edge device
+266,Data minimisation and retention,Mobile device
+266,Data minimisation and retention,Server
+266,Data minimisation and retention,Wearable device
+266,Local signal processing and inference,Cloud server
+266,Local signal processing and inference,Edge device
+266,Local signal processing and inference,Mobile device
+266,Local signal processing and inference,Server
+266,Local signal processing and inference,Wearable device
+270,Not reported,Cloud server
+270,Not reported,Mobile device
+270,Not reported,Wearable device
+271,Federated privacy mechanisms,Not reported
+271,Local model training,Not reported
+271,Raw-data avoidance,Not reported
+278,Not reported,Cloud server
+278,Not reported,Mobile device
+279,Not reported,Cloud server
+279,Not reported,Local workstation
+279,Not reported,Mobile device
+279,Not reported,Smart sensor
+281,Local signal processing and inference,Edge device
+281,Local signal processing and inference,Local workstation
+281,Local signal processing and inference,Wearable device
+291,Not reported,Mobile device
+291,Not reported,Smart sensor
+292,Access control and authentication,Cloud server
+292,Access control and authentication,Local workstation
+292,Access control and authentication,Mobile device
+292,Data minimisation and retention,Cloud server
+292,Data minimisation and retention,Local workstation
+292,Data minimisation and retention,Mobile device
+292,De-identification,Cloud server
+292,De-identification,Local workstation
+292,De-identification,Mobile device
+292,Secure storage,Cloud server
+292,Secure storage,Local workstation
+292,Secure storage,Mobile device
+295,Federated privacy mechanisms,Local workstation
+295,Local signal processing and inference,Local workstation
+295,Raw-data avoidance,Local workstation
+304,De-identification,Cloud server
+304,Federated privacy mechanisms,Cloud server
+304,Local signal processing and inference,Cloud server
+304,Raw-data avoidance,Cloud server
+305,Blockchain-based security,Local workstation
+305,Data minimisation and retention,Local workstation
+305,De-identification,Local workstation
+305,Encryption and secure communication,Local workstation
+305,Federated privacy mechanisms,Local workstation
+305,Raw-data avoidance,Local workstation
+308,Data minimisation and retention,Local workstation
+308,Data minimisation and retention,Mobile device
+308,Data minimisation and retention,Server
+312,De-identification,Cloud server
+312,De-identification,Local workstation
+312,De-identification,Mobile device
+320,Not reported,Edge device
+320,Not reported,Local workstation
+328,Local signal processing and inference,Mobile device
+328,Raw-data avoidance,Mobile device
+336,Not reported,Local workstation
+336,Not reported,Wearable device
+359,Access control and authentication,Cloud server
+359,Access control and authentication,Local workstation
+359,Access control and authentication,Mobile device
+359,Data minimisation and retention,Cloud server
+359,Data minimisation and retention,Local workstation
+359,Data minimisation and retention,Mobile device
+359,De-identification,Cloud server
+359,De-identification,Local workstation
+359,De-identification,Mobile device
+359,Encryption and secure communication,Cloud server
+359,Encryption and secure communication,Local workstation
+359,Encryption and secure communication,Mobile device
+359,Local signal processing and inference,Cloud server
+359,Local signal processing and inference,Local workstation
+359,Local signal processing and inference,Mobile device
+359,Secure storage,Cloud server
+359,Secure storage,Local workstation
+359,Secure storage,Mobile device
+363,Not reported,Cloud server
+363,Not reported,Mobile device
+365,Not reported,Mobile device
+365,Not reported,Server
+367,Not reported,Mobile device
+374,Not reported,Mobile device
+374,Not reported,Server
+380,Not reported,Edge device
+381,Content filtering,Cloud server
+381,Content filtering,Local workstation
+381,Content filtering,Wearable device
+381,De-identification,Cloud server
+381,De-identification,Local workstation
+381,De-identification,Wearable device
+381,Local signal processing and inference,Cloud server
+381,Local signal processing and inference,Local workstation
+381,Local signal processing and inference,Wearable device
+382,Content filtering,Wearable device
+382,Local signal processing and inference,Wearable device
+382,Raw-data avoidance,Wearable device
+394,Not reported,Mobile device
+394,Not reported,Server
+394,Not reported,Wearable device
+398,Federated privacy mechanisms,Local workstation
+398,Local signal processing and inference,Local workstation
+398,Raw-data avoidance,Local workstation
+400,Not reported,Local workstation
+400,Not reported,Wearable device
+402,Federated privacy mechanisms,Cloud server
+402,Federated privacy mechanisms,Edge device
+402,Local signal processing and inference,Cloud server
+402,Local signal processing and inference,Edge device
+402,Raw-data avoidance,Cloud server
+402,Raw-data avoidance,Edge device
+403,Not reported,Local workstation
+403,Not reported,Smart sensor
+416,Not reported,Audio device
+416,Not reported,Edge device
+416,Not reported,Local workstation
+418,Not reported,Local workstation
+430,Not reported,Mobile device
+430,Not reported,Smart sensor
+430,Not reported,Wearable device
+431,Local signal processing and inference,Mobile device
+431,Raw-data avoidance,Mobile device
+444,Local signal processing and inference,Edge device
+444,Local signal processing and inference,Local workstation
+444,Local signal processing and inference,Wearable device
+444,Raw-data avoidance,Edge device
+444,Raw-data avoidance,Local workstation
+444,Raw-data avoidance,Wearable device
+445,De-identification,Cloud server
+445,De-identification,Edge device
+445,De-identification,Local workstation
+445,De-identification,Mobile device
+445,Local signal processing and inference,Cloud server
+445,Local signal processing and inference,Edge device
+445,Local signal processing and inference,Local workstation
+445,Local signal processing and inference,Mobile device
+445,Secure storage,Cloud server
+445,Secure storage,Edge device
+445,Secure storage,Local workstation
+445,Secure storage,Mobile device
+446,Not reported,Local workstation
+471,Not reported,Local workstation
+472,Not reported,Cloud server
+472,Not reported,Mobile device

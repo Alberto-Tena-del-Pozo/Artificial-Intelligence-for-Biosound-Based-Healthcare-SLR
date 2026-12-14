@@ -1,0 +1,127 @@
+﻿Study ID,Computational performance category,Architectural deployment strategy standardized
+2,Not reported,Cloud
+9,Model complexity,Cloud
+10,Not reported,Edge–Fog–Cloud
+11,Runtime performance,Cloud
+11,Training efficiency,Cloud
+13,Runtime performance,Local
+18,Training efficiency,Edge
+19,Not reported,Cloud
+21,Training efficiency,Cloud
+23,Not reported,Cloud
+32,Resource footprint,Edge
+37,Runtime performance,Cloud
+37,Training efficiency,Cloud
+51,Runtime performance,Cloud
+52,Runtime performance,Edge–Cloud
+52,Training efficiency,Edge–Cloud
+55,Runtime performance,Edge
+55,Model complexity,Edge
+57,Not reported,Cloud
+59,Runtime performance,Edge
+59,Resource footprint,Edge
+60,Runtime performance,Cloud
+77,Not reported,Edge
+78,Not reported,Cloud
+110,Runtime performance,Cloud
+111,Not reported,Edge–Cloud
+121,Not reported,Edge–Cloud
+123,Runtime performance,Edge
+123,Resource footprint,Edge
+131,Not reported,Local
+138,Not reported,Edge
+139,Training efficiency,Edge
+142,Not reported,Cloud
+151,Runtime performance,Edge
+151,Resource footprint,Edge
+154,Not reported,Edge–Cloud
+157,Runtime performance,Cloud
+161,Not reported,Cloud
+162,Not reported,Cloud
+165,Not reported,Edge
+172,Not reported,Cloud
+176,Runtime performance,Edge
+176,Training efficiency,Edge
+177,Runtime performance,Edge
+177,Resource footprint,Edge
+178,Communication efficiency,Federated Edge
+178,Resource footprint,Federated Edge
+191,Runtime performance,Federated Edge
+192,Not reported,Federated Edge
+194,Not reported,Federated Edge
+197,Not reported,Edge
+211,Runtime performance,Edge
+211,Resource footprint,Edge
+222,Not reported,Edge
+228,Communication efficiency,Federated Edge
+228,Training efficiency,Federated Edge
+230,Communication efficiency,Edge–Cloud
+232,Not reported,Local
+234,Not reported,Cloud
+235,Runtime performance,Edge
+235,Resource footprint,Edge
+235,Communication efficiency,Edge
+240,Not reported,Cloud
+249,Not reported,Edge
+252,Not reported,Cloud
+257,Not reported,Edge–Cloud
+260,Not reported,Cloud
+264,Not reported,Cloud
+266,Runtime performance,Edge–Cloud
+266,Resource footprint,Edge–Cloud
+270,Not reported,Cloud
+271,Not reported,Federated Edge
+278,Model complexity,Cloud
+279,Model complexity,Cloud
+281,Runtime performance,Edge
+281,Resource footprint,Edge
+291,Not reported,Edge
+292,Runtime performance,Cloud
+295,Runtime performance,Federated Edge
+295,Model complexity,Federated Edge
+295,Resource footprint,Federated Edge
+295,Training efficiency,Federated Edge
+304,Not reported,Federated Edge
+305,Communication efficiency,Federated Edge
+308,Not reported,Cloud
+312,Runtime performance,Cloud
+320,Runtime performance,Edge
+320,Resource footprint,Edge
+328,Not reported,Edge
+336,Model complexity,Edge
+359,Not reported,Edge–Cloud
+363,Not reported,Cloud
+365,Not reported,Cloud
+367,Not reported,Local
+374,Not reported,Cloud
+380,Model complexity,Edge
+381,Resource footprint,Edge–Cloud
+382,Runtime performance,Edge
+382,Resource footprint,Edge
+382,Model complexity,Edge
+394,Not reported,Edge–Cloud
+398,Communication efficiency,Federated Edge
+398,Training efficiency,Federated Edge
+400,Not reported,Edge
+402,Runtime performance,Federated Edge
+402,Model complexity,Federated Edge
+403,Not reported,Local
+416,Runtime performance,Edge
+416,Model complexity,Edge
+416,Resource footprint,Edge
+418,Runtime performance,Edge
+418,Model complexity,Edge
+418,Resource footprint,Edge
+430,Model complexity,Edge
+431,Not reported,Federated Edge
+444,Runtime performance,Edge–Cloud
+444,Resource footprint,Edge–Cloud
+444,Communication efficiency,Edge–Cloud
+444,Model complexity,Edge–Cloud
+445,Not reported,Edge–Cloud
+446,Runtime performance,Local
+446,Model complexity,Local
+446,Resource footprint,Local
+471,Runtime performance,Edge
+471,Model complexity,Edge
+472,Not reported,Edge

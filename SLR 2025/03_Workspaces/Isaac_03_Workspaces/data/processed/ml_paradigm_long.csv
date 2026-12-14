@@ -1,0 +1,159 @@
+Study ID,ML paradigm RAW,RAW component,ML paradigm standardized
+2,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Deep Learning,Deep Learning
+2,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+2,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+9,Deep Learning,Deep Learning,Deep Learning
+10,Deep Learning; Traditional Machine Learning; Transfer Learning; Ensemble Learning.,Deep Learning,Deep Learning
+10,Deep Learning; Traditional Machine Learning; Transfer Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+10,Deep Learning; Traditional Machine Learning; Transfer Learning; Ensemble Learning.,Transfer Learning,Transfer Learning
+10,Deep Learning; Traditional Machine Learning; Transfer Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+11,Deep Learning,Deep Learning,Deep Learning
+13,Traditional Machine Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+13,Traditional Machine Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+18,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Deep Learning,Deep Learning
+18,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+18,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+19,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+21,Traditional ML,Traditional ML,Traditional Machine Learning
+23,Traditional Machine Learning; Ensemble Learning,Traditional Machine Learning,Traditional Machine Learning
+23,Traditional Machine Learning; Ensemble Learning,Ensemble Learning,Ensemble Learning
+32,Deep Learning,Deep Learning,Deep Learning
+37,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+51,Deep Learning; Traditional Machine Learning; Transfer Learning; Ensemble Learning.,Deep Learning,Deep Learning
+51,Deep Learning; Traditional Machine Learning; Transfer Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+51,Deep Learning; Traditional Machine Learning; Transfer Learning; Ensemble Learning.,Transfer Learning,Transfer Learning
+51,Deep Learning; Traditional Machine Learning; Transfer Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+52,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+55,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+57,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+59,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+60,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+77,Deep Learning,Deep Learning,Deep Learning
+78,Deep Learning,Deep Learning,Deep Learning
+110,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+111,Deep Learning,Deep Learning,Deep Learning
+121,Deep Learning; Transfer Learning,Deep Learning,Deep Learning
+121,Deep Learning; Transfer Learning,Transfer Learning,Transfer Learning
+123,Traditional Machine Learning; Ensemble Learning,Traditional Machine Learning,Traditional Machine Learning
+123,Traditional Machine Learning; Ensemble Learning,Ensemble Learning,Ensemble Learning
+131,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Deep Learning,Deep Learning
+131,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+131,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+138,Deep Learning; Ensemble Learning.,Deep Learning,Deep Learning
+138,Deep Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+139,Deep Learning; Traditional Machine Learning.,Deep Learning,Deep Learning
+139,Deep Learning; Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+142,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+151,Deep Learning,Deep Learning,Deep Learning
+154,Deep Learning; Traditional Machine Learning,Deep Learning,Deep Learning
+154,Deep Learning; Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+157,Traditional Machine Learning,Traditional Machine Learning,Traditional Machine Learning
+161,Deep Learning,Deep Learning,Deep Learning
+162,Deep Learning,Deep Learning,Deep Learning
+165,Deep Learning,Deep Learning,Deep Learning
+172,Deep Learning,Deep Learning,Deep Learning
+176,Deep Learning,Deep Learning,Deep Learning
+177,Deep Learning,Deep Learning,Deep Learning
+178,Deep Learning; Federated Learning.,Deep Learning,Deep Learning
+178,Deep Learning; Federated Learning.,Federated Learning,Federated Learning
+191,Deep Learning; Federated Learning; Transfer Learning.,Deep Learning,Deep Learning
+191,Deep Learning; Federated Learning; Transfer Learning.,Federated Learning,Federated Learning
+191,Deep Learning; Federated Learning; Transfer Learning.,Transfer Learning,Transfer Learning
+192,Deep Learning; Federated Learning; Ensemble Learning.,Deep Learning,Deep Learning
+192,Deep Learning; Federated Learning; Ensemble Learning.,Federated Learning,Federated Learning
+192,Deep Learning; Federated Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+194,Deep Learning; Federated Learning.,Deep Learning,Deep Learning
+194,Deep Learning; Federated Learning.,Federated Learning,Federated Learning
+197,Deep Learning,Deep Learning,Deep Learning
+208,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+211,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Deep Learning,Deep Learning
+211,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+211,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+222,Deep Learning; Transfer Learning.,Deep Learning,Deep Learning
+222,Deep Learning; Transfer Learning.,Transfer Learning,Transfer Learning
+228,Deep Learning; Federated Learning; Ensemble Learning.,Deep Learning,Deep Learning
+228,Deep Learning; Federated Learning; Ensemble Learning.,Federated Learning,Federated Learning
+228,Deep Learning; Federated Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+230,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+232,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+234,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+235,Deep Learning,Deep Learning,Deep Learning
+240,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+249,Traditional Machine Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+249,Traditional Machine Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+252,Deep Learning; Transfer Learning.,Deep Learning,Deep Learning
+252,Deep Learning; Transfer Learning.,Transfer Learning,Transfer Learning
+257,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+260,Not reported,Not reported,Not reported
+264,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Deep Learning,Deep Learning
+264,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+264,Deep Learning; Traditional Machine Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+266,Deep Learning,Deep Learning,Deep Learning
+270,Deep Learning.,Deep Learning,Deep Learning
+271,Deep Learning; Federated Learning; Multi-task Learning.,Deep Learning,Deep Learning
+271,Deep Learning; Federated Learning; Multi-task Learning.,Federated Learning,Federated Learning
+271,Deep Learning; Federated Learning; Multi-task Learning.,Multi-task Learning,Multi-task Learning
+278,Deep Learning,Deep Learning,Deep Learning
+279,Deep Learning,Deep Learning,Deep Learning
+281,Deep Learning; Ensemble Learning.,Deep Learning,Deep Learning
+281,Deep Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+291,Deep Learning; Ensemble Learning.,Deep Learning,Deep Learning
+291,Deep Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+292,Deep Learning,Deep Learning,Deep Learning
+295,Deep Learning; Federated Learning; Ensemble Learning.,Deep Learning,Deep Learning
+295,Deep Learning; Federated Learning; Ensemble Learning.,Federated Learning,Federated Learning
+295,Deep Learning; Federated Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+304,Deep Learning; Federated Learning.,Deep Learning,Deep Learning
+304,Deep Learning; Federated Learning.,Federated Learning,Federated Learning
+305,Deep Learning; Federated Learning.,Deep Learning,Deep Learning
+305,Deep Learning; Federated Learning.,Federated Learning,Federated Learning
+308,Deep Learning; Traditional Machine Learning; Ensemble Learning; Transfer Learning.,Deep Learning,Deep Learning
+308,Deep Learning; Traditional Machine Learning; Ensemble Learning; Transfer Learning.,Traditional Machine Learning,Traditional Machine Learning
+308,Deep Learning; Traditional Machine Learning; Ensemble Learning; Transfer Learning.,Ensemble Learning,Ensemble Learning
+308,Deep Learning; Traditional Machine Learning; Ensemble Learning; Transfer Learning.,Transfer Learning,Transfer Learning
+312,Deep Learning; Traditional Machine Learning; Ensemble Learning,Deep Learning,Deep Learning
+312,Deep Learning; Traditional Machine Learning; Ensemble Learning,Traditional Machine Learning,Traditional Machine Learning
+312,Deep Learning; Traditional Machine Learning; Ensemble Learning,Ensemble Learning,Ensemble Learning
+320,Deep Learning; Traditional Machine Learning; Ensemble Learning,Deep Learning,Deep Learning
+320,Deep Learning; Traditional Machine Learning; Ensemble Learning,Traditional Machine Learning,Traditional Machine Learning
+320,Deep Learning; Traditional Machine Learning; Ensemble Learning,Ensemble Learning,Ensemble Learning
+328,Deep Learning; Traditional Machine Learning.,Deep Learning,Deep Learning
+328,Deep Learning; Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+336,Deep Learning; Transfer Learning; Ensemble Learning.,Deep Learning,Deep Learning
+336,Deep Learning; Transfer Learning; Ensemble Learning.,Transfer Learning,Transfer Learning
+336,Deep Learning; Transfer Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+359,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+363,Traditional Machine Learning; Ensemble Learning.,Traditional Machine Learning,Traditional Machine Learning
+363,Traditional Machine Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+365,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+367,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+374,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+380,Deep Learning,Deep Learning,Deep Learning
+381,Deep Learning,Deep Learning,Deep Learning
+382,Deep Learning; Generative AI.,Deep Learning,Deep Learning
+382,Deep Learning; Generative AI.,Generative AI,Generative AI
+394,Traditional Machine Learning.,Traditional Machine Learning,Traditional Machine Learning
+398,Deep Learning; Federated Learning; Generative AI.,Deep Learning,Deep Learning
+398,Deep Learning; Federated Learning; Generative AI.,Federated Learning,Federated Learning
+398,Deep Learning; Federated Learning; Generative AI.,Generative AI,Generative AI
+400,Deep Learning; Transfer Learning.,Deep Learning,Deep Learning
+400,Deep Learning; Transfer Learning.,Transfer Learning,Transfer Learning
+402,Deep Learning; Federated Learning; Transfer Learning.,Deep Learning,Deep Learning
+402,Deep Learning; Federated Learning; Transfer Learning.,Federated Learning,Federated Learning
+402,Deep Learning; Federated Learning; Transfer Learning.,Transfer Learning,Transfer Learning
+403,Deep Learning,Deep Learning,Deep Learning
+416,Deep Learning;,Deep Learning,Deep Learning
+418,Deep Learning,Deep Learning,Deep Learning
+430,Deep Learning,Deep Learning,Deep Learning
+431,Deep Learning; Federated Learning.,Deep Learning,Deep Learning
+431,Deep Learning; Federated Learning.,Federated Learning,Federated Learning
+444,Deep Learning; Transfer Learning; Ensemble Learning.,Deep Learning,Deep Learning
+444,Deep Learning; Transfer Learning; Ensemble Learning.,Transfer Learning,Transfer Learning
+444,Deep Learning; Transfer Learning; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+445,Deep Learning; Transfer Learning; Generative AI; Ensemble Learning.,Deep Learning,Deep Learning
+445,Deep Learning; Transfer Learning; Generative AI; Ensemble Learning.,Transfer Learning,Transfer Learning
+445,Deep Learning; Transfer Learning; Generative AI; Ensemble Learning.,Generative AI,Generative AI
+445,Deep Learning; Transfer Learning; Generative AI; Ensemble Learning.,Ensemble Learning,Ensemble Learning
+446,Deep Learning.,Deep Learning,Deep Learning
+471,Deep Learning.,Deep Learning,Deep Learning
+472,Deep Learning,Deep Learning,Deep Learning

@@ -1,0 +1,94 @@
+Study ID,Reference (study),Quantitative computational result(s),Computational evidence assessment,Included in RQ7 table
+2,Jayachitra et al. (2021),Not reported,Exclude — not reported,False
+9,Migliorelli et al. (2023),"Model complexity: 719,000–722,000 parameters.",Review — unrecognised numerical expression,False
+10,Singh et al. (2022),None reported.,Exclude — no numerical measurement,False
+11,Andreu-Perez et al. (2021),Runtime performance: Cough detection latency = 6–12 s; Test result generation latency = 1–2 s.,Review — metric with numerical value,False
+13,Hamad et al. (2025),Runtime performance: Inference execution time = 0.04 ms.,Include — metric and unit,True
+18,Lauraitis et al. (2020),None reported.,Exclude — no numerical measurement,False
+19,Yamada et al. (2023),None reported.,Exclude — no numerical measurement,False
+21,Carrón et al. (2021),Training efficiency: Offline evaluation runtime = 40.91–1380.89 s.,Review — metric with numerical value,False
+23,Cohen et al. (2023),None reported.,Exclude — no numerical measurement,False
+32,He et al. (2022),Model complexity: Compression ratio = 99.41%. Resource footprint: Flash memory = 363.51 kB to 91.54 kB after INT8 quantisation; RAM usage = 16.98 kB to 12.61 kB.,Review — metric with numerical value,False
+37,Anter et al. (2023),Runtime performance: Feature selection runtime = 0.156 s; Prediction runtime = 0.344 s (Motor-UPDRS); Prediction runtime = 0.516 s (Total-UPDRS). Training efficiency: Convergence after fewer than 12 iterations.,Review — metric with numerical value,False
+51,Imran et al. (2020),Runtime performance: Processing time = approximately 2 min (three 3-second cough recordings).,Include — metric and unit,True
+52,Saleh et al. (2024),Runtime performance: Inference time = 0.00118 s. Model complexity: Feature dimensionality = 22 to 10 acoustic variables (~55% reduction). Training efficiency: Training time = 0.00057 s.,Review — metric with numerical value,False
+55,Amato et al. (2021),Runtime performance: Execution time = 0.047 s for feature selection and classification of a new subject; Execution time = 0.065 s (early fusion); Execution time = 3.37–6.23 s (late fusion). Model complexity: Worst-case computational complexity = O(nf²w²).,Review — metric with numerical value,False
+57,Jiao (2024),None reported.,Exclude — no numerical measurement,False
+59,Khan et al. (2025),"Runtime performance: Inference latency = 65.8 μs (FPGA); Inference latency = 10,221 μs (software); Speed-up = 155×. Resource footprint: Dynamic power consumption = 23 mW; Dynamic power reduction = 57.41% (0.054 W to 0.023 W); Total on-chip power reduction = 21.38%; LUT utilisation reduction = 74.16% (2229 to 576); Flip-Flop utilisation reduction = 65.65%.",Include — metric and unit,True
+60,Zhang et al. (2020),Runtime performance: Prediction time = 20–30 s to approximately 1 s.,Review — metric with numerical value,False
+77,Gökcen et al. (2021),None reported.,Exclude — no numerical measurement,False
+78,Kim et al. (2023),None reported.,Exclude — no numerical measurement,False
+110,Harimoorthy and Thangavelu (2021),Runtime performance: Response time = 95 s.,Review — metric with numerical value,False
+111,Nasser and Mahmood (2021),None reported.,Exclude — no numerical measurement,False
+121,Muhammad and Alhussein (2021),None reported.,Exclude — no numerical measurement,False
+123,Albini et al. (2025),Runtime performance: Processing time = 49 ms (Mel-spectrogram computation). Resource footprint: Peak RAM = 191.0 kB; LUT memory = 418.97 kB; Energy consumption = 0.296 μWh (Mel-spectrogram computation); Energy saving = 70.56% relative to the optimised audio-only model.,Include — metric and unit,True
+131,Costantini et al. (2022),None reported.,Exclude — no numerical measurement,False
+138,Alkhodari and Khandoker (2022),None reported.,Exclude — no numerical measurement,False
+139,Lauraitis et al. (2020),Training efficiency: Training time = 191.68 s.,Review — metric with numerical value,False
+142,Wasserzug et al. (2023),None reported.,Exclude — no numerical measurement,False
+151,Majidinia el al. (2024),"Runtime performance: Inference latency = 66,739 clock cycles.; Resource footprint: DSPs = 913; LUTs = 57,420; Registers = 79,312.",Review — metric with numerical value,False
+154,Altshuler et al. (2023),None reported.,Exclude — no numerical measurement,False
+157,Abirami and Karthikeyan (2023),Runtime performance: Prediction time = 0.00127 s (DS1); Prediction time = 0.00105 s (DS2).,Review — metric with numerical value,False
+161,Guo et al. (2025),None reported.,Exclude — no numerical measurement,False
+162,Sueaseenak et al. (2025),None reported.,Exclude — no numerical measurement,False
+165,Rivas-Navarrete et al. (2025),None reported.,Exclude — no numerical measurement,False
+172,Li et al. (2023),None reported.,Exclude — no numerical measurement,False
+176,Uddin and Nilsson (2020),Runtime performance: Inference time = 0.006 s per audio clip; Training efficiency: Training time = 37.08 s per fold (271 audio clips).,Review — metric with numerical value,False
+177,Abadade et al. (2024),Runtime performance: Processing time = 763 ms (MFCC extraction); Inference time = 127 ms (CNN-based architecture); End-to-end execution time = 890 ms. Resource footprint: RAM usage = 38 KB (MFCC extraction); Peak RAM = 12.0 KB; Flash memory = 249.6 KB (CNN-based architecture).,Include — metric and unit,True
+178,Kumar et al. (2025),Runtime performance: Execution time = 17 ms. Communication efficiency: Communication rounds = 255; Upload latency < 100 ms.,Include — metric and unit,True
+191,Hoang et al. (2023),Runtime performance: Inference time = approximately 2.5 ms; Weight averaging time = 184.68 ms; Model update time = 375.33 ms.,Include — metric and unit,True
+192,Patil et al. (2024),None reported.,Exclude — no numerical measurement,False
+194,Quan et al. (2025),None reported.,Exclude — no numerical measurement,False
+197,Ward et al. (2021),None reported.,Exclude — no numerical measurement,False
+208,Battu et al. (2025),None reported.,Exclude — no numerical measurement,False
+211,Trong-Thanh et al. (2025),Runtime performance: Inference latency = 23 ms; Throughput = 718.40 GOPs. Resource footprint: Computational efficiency = 33.65 GOPs/W; Energy consumption reduction = 52.5% compared with the CPU–GPU implementation.,Include — metric and unit,True
+222,Torres et al. (2024),None reported.,Exclude — no numerical measurement,False
+228,Pratihar and Sankar (2025),Communication efficiency: Communication rounds = 5–200. Training efficiency: Training time = approximately 1–56 h depending on communication rounds; Training time = approximately 23 h (100 communication rounds).,Review — metric with numerical value,False
+230,Raza et al. (2021),Runtime performance: Communication latency = approximately 11 ms (high-priority sensor nodes). Communication efficiency: Scalable operation supporting up to 250 sensor nodes.,Include — metric and unit,True
+232,Saleem et al. (2020),None reported.,Exclude — no numerical measurement,False
+234,Al-Khaleefa et al. (2024),None reported.,Exclude — no numerical measurement,False
+235,Pragadeeswaran and Kannimuthu (2025),Runtime performance: Processing time = 4.386 s; Resource footprint: Energy consumption = 0.309 J; Communication efficiency: Communication latency = 0.434 ms.,Include — metric and unit,True
+240,Santamaria et al. (2025),None reported.,Exclude — no numerical measurement,False
+249,Jeong et al. (2024),None reported.,Exclude — no numerical measurement,False
+252,Zhou et al. (2025),None reported.,Exclude — no numerical measurement,False
+257,Kim et al. (2021),None reported.,Exclude — no numerical measurement,False
+260,Sokół-Szawłowska et al. (2024),None reported.,Exclude — no numerical measurement,False
+264,Chetupalli et al. (2023),None reported.,Exclude — no numerical measurement,False
+266,Tran-Anh et al. (2022),"Runtime performance: End-to-end processing time = 796 ms (hospital monitoring); End-to-end processing time = 1,193 ms (home monitoring). Resource footprint: Battery autonomy >10 h.",Include — metric and unit,True
+270,Chen et al. (2024),None reported.,Exclude — no numerical measurement,False
+271,Lin et al. (2025),None reported.,Exclude — no numerical measurement,False
+278,Pandey et al. (2024),"Model complexity: 197,355 parameters.",Review — unrecognised numerical expression,False
+279,Kiruthika and Prakash (2025),"Model complexity: 790,273 trainable parameters.",Review — unrecognised numerical expression,False
+281,Kim et al. (2025),Runtime performance: Average inference latency = 68.97 ms; Inference latency reduction = 1.47× compared with GPU execution. Resource footprint: Average power consumption = 34.92 W; Power consumption reduction = 3.12× compared with GPU execution.,Include — metric and unit,True
+291,Aly et al. (2022),None reported.,Exclude — no numerical measurement,False
+292,Mishra et al. (2024),Runtime performance: Response time = 13 s (smartphone); Inference latency = 27 s (cloud).,Review — metric with numerical value,False
+295,Jabbar et al. (2025),Runtime performance: Inference latency = 18.5 ms/sample. Model complexity: Model size = 85 MB; 9.5 million parameters. Training efficiency: Training time = 5.2 h.,Include — metric and unit,True
+304,Altalbe and Javed (2023),None reported.,Exclude — no numerical measurement,False
+305,Thandu and Gera (2024),Runtime performance: Latency reduction = 33.33%; Throughput increase = 16.6%; Encryption time reduction = 47.07% compared with CKKS; Decryption time reduction = 66.6% compared with CKKS. Communication efficiency: Aggregation time reduction = 58.3%.,Review — metric with numerical value,False
+308,Ponomarchuk et al. (2022),None reported.,Exclude — no numerical measurement,False
+312,Rahman et al. (2022),Runtime performance: Inference time = 0.0389 s/sample (symptomatic cough pipeline); Inference time = 0.0687 s/sample (asymptomatic breath pipeline).,Review — metric with numerical value,False
+320,Mahmood et al. (2024),Runtime performance: Inference latency = 17 ms; Throughput = 815.6 GOPS; Testing time reduction = 54.7% compared with the CPU–GPU implementation. Resource footprint: Power consumption = 12.5 W; Computational efficiency = 65.25 GOPS/W; Power consumption reduction = 63.8% compared with the CPU–GPU implementation.,Include — metric and unit,True
+328,Tiron et al. (2020),None reported.,Exclude — no numerical measurement,False
+336,Saha et al. (2025),None reported.,Exclude — no numerical measurement,False
+359,Petrellis and Adam (2021),None reported.,Exclude — no numerical measurement,False
+363,Sajal et al. (2020),None reported.,Exclude — no numerical measurement,False
+365,Huurne et al. (2023),None reported.,Exclude — no numerical measurement,False
+367,Loftness et al. (2024),None reported.,Exclude — no numerical measurement,False
+374,Possemis et al. (2024),None reported.,Exclude — no numerical measurement,False
+380,Ali et al. (2024),"Model complexity: 1,610,466 parameters.",Review — unrecognised numerical expression,False
+381,Wu et al. (2024),Resource footprint: Battery drain = 60% after 12 h of continuous smartwatch operation.,Review — unrecognised numerical expression,False
+382,Wu et al. (2023),Runtime performance: End-to-end inference latency = 436.4 ms. Resource footprint: Memory usage = 25.8 MB; CPU utilisation = 15.2%; Battery consumption = approximately 50% per hour of continuous sensing.,Include — metric and unit,True
+394,Ghani et al. (2024),None reported.,Exclude — no numerical measurement,False
+398,Shaikh et al. (2023),"Communication efficiency: Communication rounds = 38 to reach 85% accuracy. Training efficiency: Training time = approximately 16 min (200 communication rounds, FedWAPR with Log-Cauchy weighting); Training time = approximately 23 h (200 communication rounds, FedAvg with 15 local epochs).",Review — metric with numerical value,False
+400,Suo et al. (2022),None reported.,Exclude — no numerical measurement,False
+402,Jabbar et al. (2026),Runtime performance: End-to-end inference latency = 150 ms (CPU); Inference latency = 25–37 ms (Jetson-class). Model complexity: 9.2 million parameters; 2.3 GFLOPs. Training efficiency: Communication rounds = 200.,Include — metric and unit,True
+403,Diao et al. (2026),None reported.,Exclude — no numerical measurement,False
+416,Imran et al. (2025),Runtime performance: Latency = 10.3 ms/frame (approximately 97 FPS) on laptop; End-to-end latency = 12.8 ms/frame (approximately 78 FPS) on GPU-accelerated edge device. Model complexity: 5.28 million parameters; 2.10 GFLOPs. Resource footprint: Power consumption = 15 W (laptop); < 9 W (GPU-accelerated edge device).,Include — metric and unit,True
+418,Wang et al. (2026),Runtime performance: Latency = 0.0073 s/sample (EATD-Corpus); Latency = 0.0090 s/sample (DAIC-WOZ). Model complexity: 35.96 million parameters; 0.08 GFLOPs (EATD-Corpus); 7.12 GFLOPs (DAIC-WOZ). Resource footprint: Peak memory usage = 1205.15 MB (EATD-Corpus); Peak memory usage = 1037.16 MB (DAIC-WOZ).,Include — metric and unit,True
+430,Ain et al. (2026),"Model complexity: 199,873 parameters.",Review — unrecognised numerical expression,False
+431,Blazquez-Folch et al. (2025),None reported.,Exclude — no numerical measurement,False
+444,Ibam and Oluwagbemi (2026),Runtime performance: Edge-only latency = 135 ms; Hybrid Edge–Cloud latency = 160 ms; Cloud-only latency = 250 ms. Model complexity: 2.7 million parameters. Resource footprint: Power consumption = 3.2 W (edge-only); Power consumption = 2.4 W (Hybrid Edge–Cloud). Communication efficiency: Feature transmission = approximately 150 KB/min.,Include — metric and unit,True
+445,Junior et al. (2026),None reported.,Exclude — no numerical measurement,False
+446,Das et al. (2025),Runtime performance: Inference latency = 18.5 ms/sample (CPU) and 1.0 ms/sample (GPU) for Dataset 1; Inference latency = 10.8 ms/sample (CPU) and 1.4 ms/sample (GPU) for Dataset 2; Real-Time Factor (RTF) < 1. Model complexity: 1.18 million parameters (Dataset 1); 30.4 million parameters (Dataset 2).,Include — metric and unit,True
+471,Guo and Tao (2026),"Runtime performance: Inference time = approximately 0.4 ms/sample. Model complexity: 10,593 parameters; Compression ratio = 70.2×; Theoretical speed-up = approximately 74×.",Include — metric and unit,True
+472,Torghabeh et al. (2026),None reported.,Exclude — no numerical measurement,False

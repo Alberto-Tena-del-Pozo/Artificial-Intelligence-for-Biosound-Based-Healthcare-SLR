@@ -1,0 +1,2 @@
+﻿Expected studies,Study-level rows,Unique studies,Manuscript columns,Unique BibTeX references,Infrastructure-capability relationships,Preserved infrastructure-capability relationships,Complete corpus coverage,One row per study,Infrastructure memberships preserved,Computational capability memberships preserved,Explicit infrastructure-capability relationships preserved,Study ID excluded from manuscript,Excluded study 208 absent,Source datasets preserved,Integrity status
+92,92,92,7,92,207,207,True,True,True,True,True,True,True,True,PASS

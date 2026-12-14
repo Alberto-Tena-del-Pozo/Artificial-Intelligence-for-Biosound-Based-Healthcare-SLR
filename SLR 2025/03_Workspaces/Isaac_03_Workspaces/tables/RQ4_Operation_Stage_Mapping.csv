@@ -1,0 +1,42 @@
+﻿Computational operation,Operation stage,Observed,Studies,Percentage of corpus
+Biosound acquisition,Acquisition,True,69,75.0
+Data acquisition,Acquisition,True,14,15.217391304347828
+Signal preprocessing,Preprocessing,True,35,38.04347826086957
+Signal processing,Preprocessing,True,6,6.521739130434782
+Signal segmentation,Preprocessing,True,1,1.0869565217391304
+Signal quality assessment,Preprocessing,True,2,2.1739130434782608
+Data preprocessing,Preprocessing,True,3,3.260869565217391
+Data augmentation,Preprocessing,True,4,4.3478260869565215
+Feature extraction,Feature engineering,True,44,47.82608695652174
+Feature transformation,Feature engineering,True,6,6.521739130434782
+Feature selection,Feature engineering,True,13,14.130434782608695
+Model training,Training,True,51,55.434782608695656
+Model compression,Training,True,3,3.260869565217391
+Model optimisation,Training,True,3,3.260869565217391
+Model evaluation,Evaluation,True,7,7.608695652173914
+Performance evaluation,Evaluation,True,18,19.565217391304348
+Statistical analysis,Evaluation,True,2,2.1739130434782608
+Model inference,Inference,True,69,75.0
+Classification,Inference,True,5,5.434782608695652
+Severity assessment,Inference,True,2,2.1739130434782608
+Event detection,Inference,True,1,1.0869565217391304
+Event counting,Inference,True,1,1.0869565217391304
+Monitoring,Inference,True,1,1.0869565217391304
+Decision making,Decision-making,True,4,4.3478260869565215
+Decision support,Decision-making,True,1,1.0869565217391304
+Result generation,Decision-making,True,20,21.73913043478261
+Alert generation,Decision-making,True,14,15.217391304347828
+Visualisation,Decision-making,True,18,19.565217391304348
+Data storage,Storage,True,33,35.869565217391305
+Data management,Storage,True,4,4.3478260869565215
+Model storage,Storage,True,1,1.0869565217391304
+Model updating,Model updating,True,11,11.956521739130435
+Model aggregation,Model updating,True,12,13.043478260869565
+Model synchronisation,Model updating,True,11,11.956521739130435
+Multimodal fusion,Fusion,True,3,3.260869565217391
+Data integration,Fusion,True,1,1.0869565217391304
+Decision fusion,Fusion,True,7,7.608695652173914
+Explainability analysis,Explainability,True,1,1.0869565217391304
+Data analysis,Other,True,1,1.0869565217391304
+Speech-to-text transcription,Other,True,4,4.3478260869565215
+Not reported,Not reported,False,0,0.0

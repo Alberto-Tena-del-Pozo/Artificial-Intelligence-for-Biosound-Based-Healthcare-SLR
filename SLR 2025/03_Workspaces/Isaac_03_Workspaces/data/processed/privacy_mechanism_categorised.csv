@@ -1,0 +1,146 @@
+﻿Study ID,Privacy mechanism
+2,Not reported
+9,Secure storage
+9,Access control and authentication
+10,Not reported
+11,De-identification
+11,Encryption and secure communication
+11,Data minimisation and retention
+13,Not reported
+18,Not reported
+19,Not reported
+21,Access control and authentication
+23,Not reported
+32,Local signal processing and inference
+32,De-identification
+37,Not reported
+51,Not reported
+52,Local signal processing and inference
+55,Not reported
+57,Not reported
+59,Local signal processing and inference
+60,Not reported
+77,Not reported
+78,Not reported
+110,Not reported
+111,Not reported
+121,Not reported
+123,Local signal processing and inference
+123,Data minimisation and retention
+131,Not reported
+138,Not reported
+139,Not reported
+142,Access control and authentication
+142,De-identification
+151,Local signal processing and inference
+154,Local signal processing and inference
+154,Data minimisation and retention
+157,Not reported
+161,Not reported
+162,Not reported
+165,Local signal processing and inference
+172,Not reported
+176,Not reported
+177,Not reported
+178,Local model training
+178,Federated privacy mechanisms
+178,Raw-data avoidance
+191,Local model training
+191,Federated privacy mechanisms
+191,Raw-data avoidance
+191,Local signal processing and inference
+192,Local model training
+192,Federated privacy mechanisms
+192,Raw-data avoidance
+194,Local model training
+194,Federated privacy mechanisms
+194,Raw-data avoidance
+197,Local signal processing and inference
+211,Local signal processing and inference
+222,Local signal processing and inference
+222,Raw-data avoidance
+228,Local model training
+228,Federated privacy mechanisms
+228,Raw-data avoidance
+230,Not reported
+232,Local signal processing and inference
+234,Not reported
+235,Access control and authentication
+240,Data minimisation and retention
+249,Not reported
+252,Not reported
+257,Access control and authentication
+260,Data minimisation and retention
+264,Not reported
+266,Local signal processing and inference
+266,Data minimisation and retention
+270,Not reported
+271,Local model training
+271,Federated privacy mechanisms
+271,Raw-data avoidance
+278,Not reported
+279,Not reported
+281,Local signal processing and inference
+291,Not reported
+292,Access control and authentication
+292,De-identification
+292,Data minimisation and retention
+292,Secure storage
+295,Local signal processing and inference
+295,Raw-data avoidance
+295,Federated privacy mechanisms
+304,Local signal processing and inference
+304,Federated privacy mechanisms
+304,Raw-data avoidance
+304,De-identification
+305,Federated privacy mechanisms
+305,Raw-data avoidance
+305,Encryption and secure communication
+305,Blockchain-based security
+305,Data minimisation and retention
+305,De-identification
+308,Data minimisation and retention
+312,De-identification
+320,Not reported
+328,Local signal processing and inference
+328,Raw-data avoidance
+336,Not reported
+359,Access control and authentication
+359,Encryption and secure communication
+359,Secure storage
+359,De-identification
+359,Local signal processing and inference
+359,Data minimisation and retention
+363,Not reported
+365,Not reported
+367,Not reported
+374,Not reported
+380,Not reported
+381,Content filtering
+381,De-identification
+381,Local signal processing and inference
+382,Content filtering
+382,Raw-data avoidance
+382,Local signal processing and inference
+394,Not reported
+398,Local signal processing and inference
+398,Federated privacy mechanisms
+398,Raw-data avoidance
+400,Not reported
+402,Local signal processing and inference
+402,Federated privacy mechanisms
+402,Raw-data avoidance
+403,Not reported
+416,Not reported
+418,Not reported
+430,Not reported
+431,Local signal processing and inference
+431,Raw-data avoidance
+444,Local signal processing and inference
+444,Raw-data avoidance
+445,Local signal processing and inference
+445,Secure storage
+445,De-identification
+446,Not reported
+471,Not reported
+472,Not reported

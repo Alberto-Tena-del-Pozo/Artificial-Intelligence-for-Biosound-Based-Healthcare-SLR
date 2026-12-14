@@ -1,0 +1,256 @@
+﻿Analytical dimension,Category,Deployment maturity,n,Category studies,Percentage within category,Percentage of corpus,Corpus denominator,Reporting status
+Targeted disorders and applications,Parkinson’s disease,Concept validation,15,24,62.5,16.304347826086957,92,Reported category
+Targeted disorders and applications,Parkinson’s disease,Functional prototype,6,24,25.0,6.521739130434782,92,Reported category
+Targeted disorders and applications,Parkinson’s disease,Pilot deployment,3,24,12.5,3.260869565217391,92,Reported category
+Targeted disorders and applications,COVID-19,Concept validation,9,15,60.0,9.782608695652174,92,Reported category
+Targeted disorders and applications,COVID-19,Functional prototype,2,15,13.333333333333334,2.1739130434782608,92,Reported category
+Targeted disorders and applications,COVID-19,Pilot deployment,4,15,26.666666666666668,4.3478260869565215,92,Reported category
+Targeted disorders and applications,Chronic obstructive pulmonary disease,Concept validation,4,10,40.0,4.3478260869565215,92,Reported category
+Targeted disorders and applications,Chronic obstructive pulmonary disease,Functional prototype,4,10,40.0,4.3478260869565215,92,Reported category
+Targeted disorders and applications,Chronic obstructive pulmonary disease,Pilot deployment,2,10,20.0,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Pneumonia,Concept validation,3,7,42.857142857142854,3.260869565217391,92,Reported category
+Targeted disorders and applications,Pneumonia,Functional prototype,4,7,57.14285714285714,4.3478260869565215,92,Reported category
+Targeted disorders and applications,Pneumonia,Pilot deployment,0,7,0.0,0.0,92,Reported category
+Targeted disorders and applications,Mild cognitive impairment,Concept validation,1,6,16.666666666666664,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Mild cognitive impairment,Functional prototype,2,6,33.33333333333333,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Mild cognitive impairment,Pilot deployment,3,6,50.0,3.260869565217391,92,Reported category
+Targeted disorders and applications,Depression,Concept validation,2,5,40.0,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Depression,Functional prototype,1,5,20.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Depression,Pilot deployment,2,5,40.0,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Asthma,Concept validation,3,4,75.0,3.260869565217391,92,Reported category
+Targeted disorders and applications,Asthma,Functional prototype,1,4,25.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Asthma,Pilot deployment,0,4,0.0,0.0,92,Reported category
+Targeted disorders and applications,Upper respiratory tract infection,Concept validation,1,4,25.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Upper respiratory tract infection,Functional prototype,3,4,75.0,3.260869565217391,92,Reported category
+Targeted disorders and applications,Upper respiratory tract infection,Pilot deployment,0,4,0.0,0.0,92,Reported category
+Targeted disorders and applications,Alzheimer’s disease,Concept validation,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Alzheimer’s disease,Functional prototype,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Alzheimer’s disease,Pilot deployment,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Bronchiectasis,Concept validation,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Bronchiectasis,Functional prototype,2,3,66.66666666666666,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Bronchiectasis,Pilot deployment,0,3,0.0,0.0,92,Reported category
+Targeted disorders and applications,Dementia,Concept validation,0,3,0.0,0.0,92,Reported category
+Targeted disorders and applications,Dementia,Functional prototype,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Dementia,Pilot deployment,2,3,66.66666666666666,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Emotion recognition,Concept validation,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Emotion recognition,Functional prototype,2,3,66.66666666666666,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Emotion recognition,Pilot deployment,0,3,0.0,0.0,92,Reported category
+Targeted disorders and applications,Snoring,Concept validation,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Snoring,Functional prototype,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Snoring,Pilot deployment,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Adventitious respiratory sounds,Concept validation,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Adventitious respiratory sounds,Functional prototype,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Adventitious respiratory sounds,Pilot deployment,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Anxiety,Concept validation,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Anxiety,Functional prototype,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Anxiety,Pilot deployment,2,2,100.0,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Bronchiolitis,Concept validation,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Bronchiolitis,Functional prototype,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Bronchiolitis,Pilot deployment,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Bronchitis,Concept validation,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Bronchitis,Functional prototype,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Bronchitis,Pilot deployment,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Cough detection,Concept validation,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Cough detection,Functional prototype,2,2,100.0,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Cough detection,Pilot deployment,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Cough type classification,Concept validation,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Cough type classification,Functional prototype,2,2,100.0,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Cough type classification,Pilot deployment,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Major depressive disorder,Concept validation,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Major depressive disorder,Functional prototype,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Major depressive disorder,Pilot deployment,2,2,100.0,2.1739130434782608,92,Reported category
+Targeted disorders and applications,Obstructive sleep apnoea,Concept validation,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Obstructive sleep apnoea,Functional prototype,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Obstructive sleep apnoea,Pilot deployment,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Respiratory activity monitoring,Concept validation,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Respiratory activity monitoring,Functional prototype,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Respiratory activity monitoring,Pilot deployment,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Respiratory disease,Concept validation,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Respiratory disease,Functional prototype,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Respiratory disease,Pilot deployment,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Stress,Concept validation,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Stress,Functional prototype,1,2,50.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Stress,Pilot deployment,0,2,0.0,0.0,92,Reported category
+Targeted disorders and applications,Amyotrophic lateral sclerosis,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Amyotrophic lateral sclerosis,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Amyotrophic lateral sclerosis,Pilot deployment,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Assistive communication,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Assistive communication,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Assistive communication,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Attention-deficit/hyperactivity disorder,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Attention-deficit/hyperactivity disorder,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Attention-deficit/hyperactivity disorder,Pilot deployment,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Bipolar disorder,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Bipolar disorder,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Bipolar disorder,Pilot deployment,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Central sleep apnoea,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Central sleep apnoea,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Central sleep apnoea,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Cerebral palsy,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Cerebral palsy,Functional prototype,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Cerebral palsy,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Chronic respiratory disease,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Chronic respiratory disease,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Chronic respiratory disease,Pilot deployment,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Dysarthria,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Dysarthria,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Dysarthria,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Heart failure,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Heart failure,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Heart failure,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Huntington’s disease,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Huntington’s disease,Functional prototype,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Huntington’s disease,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Lower respiratory tract infection,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Lower respiratory tract infection,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Lower respiratory tract infection,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Neurogenic speech impairment,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Neurogenic speech impairment,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Neurogenic speech impairment,Pilot deployment,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Nocturnal sleep sounds,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Nocturnal sleep sounds,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Nocturnal sleep sounds,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Sleep quality,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Sleep quality,Functional prototype,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Sleep quality,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Sleep staging,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Sleep staging,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Sleep staging,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Sleep-disordered breathing,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Sleep-disordered breathing,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Sleep-disordered breathing,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Speech impairment,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Speech impairment,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Speech impairment,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Stroke,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Stroke,Functional prototype,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Stroke,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Stroke-related impairment,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Stroke-related impairment,Functional prototype,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Stroke-related impairment,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Suicide risk,Concept validation,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Suicide risk,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Suicide risk,Pilot deployment,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Voice pathology,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Targeted disorders and applications,Voice pathology,Functional prototype,0,1,0.0,0.0,92,Reported category
+Targeted disorders and applications,Voice pathology,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Clinical/healthcare domains,Neurological disorders,Concept validation,16,31,51.61290322580645,17.391304347826086,92,Reported category
+Clinical/healthcare domains,Neurological disorders,Functional prototype,8,31,25.806451612903224,8.695652173913043,92,Reported category
+Clinical/healthcare domains,Neurological disorders,Pilot deployment,7,31,22.58064516129032,7.608695652173914,92,Reported category
+Clinical/healthcare domains,Respiratory disorders,Concept validation,16,31,51.61290322580645,17.391304347826086,92,Reported category
+Clinical/healthcare domains,Respiratory disorders,Functional prototype,8,31,25.806451612903224,8.695652173913043,92,Reported category
+Clinical/healthcare domains,Respiratory disorders,Pilot deployment,7,31,22.58064516129032,7.608695652173914,92,Reported category
+Clinical/healthcare domains,Other disorders / healthcare applications,Concept validation,2,11,18.181818181818183,2.1739130434782608,92,Reported category
+Clinical/healthcare domains,Other disorders / healthcare applications,Functional prototype,7,11,63.63636363636363,7.608695652173914,92,Reported category
+Clinical/healthcare domains,Other disorders / healthcare applications,Pilot deployment,2,11,18.181818181818183,2.1739130434782608,92,Reported category
+Clinical/healthcare domains,Mental health,Concept validation,3,10,30.0,3.260869565217391,92,Reported category
+Clinical/healthcare domains,Mental health,Functional prototype,2,10,20.0,2.1739130434782608,92,Reported category
+Clinical/healthcare domains,Mental health,Pilot deployment,5,10,50.0,5.434782608695652,92,Reported category
+Clinical/healthcare domains,Sleep-related disorders,Concept validation,4,8,50.0,4.3478260869565215,92,Reported category
+Clinical/healthcare domains,Sleep-related disorders,Functional prototype,3,8,37.5,3.260869565217391,92,Reported category
+Clinical/healthcare domains,Sleep-related disorders,Pilot deployment,1,8,12.5,1.0869565217391304,92,Reported category
+Clinical/healthcare domains,Speech/voice and communication disorders,Concept validation,3,4,75.0,3.260869565217391,92,Reported category
+Clinical/healthcare domains,Speech/voice and communication disorders,Functional prototype,0,4,0.0,0.0,92,Reported category
+Clinical/healthcare domains,Speech/voice and communication disorders,Pilot deployment,1,4,25.0,1.0869565217391304,92,Reported category
+Clinical/healthcare domains,Cardiovascular disorders,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Clinical/healthcare domains,Cardiovascular disorders,Functional prototype,0,1,0.0,0.0,92,Reported category
+Clinical/healthcare domains,Cardiovascular disorders,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Clinical purposes,Classification,Concept validation,40,80,50.0,43.47826086956522,92,Reported category
+Clinical purposes,Classification,Functional prototype,25,80,31.25,27.173913043478258,92,Reported category
+Clinical purposes,Classification,Pilot deployment,15,80,18.75,16.304347826086957,92,Reported category
+Clinical purposes,Event detection,Concept validation,2,8,25.0,2.1739130434782608,92,Reported category
+Clinical purposes,Event detection,Functional prototype,3,8,37.5,3.260869565217391,92,Reported category
+Clinical purposes,Event detection,Pilot deployment,3,8,37.5,3.260869565217391,92,Reported category
+Clinical purposes,Severity assessment,Concept validation,2,6,33.33333333333333,2.1739130434782608,92,Reported category
+Clinical purposes,Severity assessment,Functional prototype,1,6,16.666666666666664,1.0869565217391304,92,Reported category
+Clinical purposes,Severity assessment,Pilot deployment,3,6,50.0,3.260869565217391,92,Reported category
+Clinical purposes,Monitoring,Concept validation,1,5,20.0,1.0869565217391304,92,Reported category
+Clinical purposes,Monitoring,Functional prototype,1,5,20.0,1.0869565217391304,92,Reported category
+Clinical purposes,Monitoring,Pilot deployment,3,5,60.0,3.260869565217391,92,Reported category
+Clinical purposes,Functional assessment,Concept validation,0,3,0.0,0.0,92,Reported category
+Clinical purposes,Functional assessment,Functional prototype,0,3,0.0,0.0,92,Reported category
+Clinical purposes,Functional assessment,Pilot deployment,3,3,100.0,3.260869565217391,92,Reported category
+Clinical purposes,Detection,Concept validation,0,2,0.0,0.0,92,Reported category
+Clinical purposes,Detection,Functional prototype,0,2,0.0,0.0,92,Reported category
+Clinical purposes,Detection,Pilot deployment,2,2,100.0,2.1739130434782608,92,Reported category
+Clinical purposes,Prognosis,Concept validation,0,2,0.0,0.0,92,Reported category
+Clinical purposes,Prognosis,Functional prototype,0,2,0.0,0.0,92,Reported category
+Clinical purposes,Prognosis,Pilot deployment,2,2,100.0,2.1739130434782608,92,Reported category
+Clinical purposes,Screening,Concept validation,0,2,0.0,0.0,92,Reported category
+Clinical purposes,Screening,Functional prototype,2,2,100.0,2.1739130434782608,92,Reported category
+Clinical purposes,Screening,Pilot deployment,0,2,0.0,0.0,92,Reported category
+Clinical purposes,Intervention,Concept validation,0,1,0.0,0.0,92,Reported category
+Clinical purposes,Intervention,Functional prototype,0,1,0.0,0.0,92,Reported category
+Clinical purposes,Intervention,Pilot deployment,1,1,100.0,1.0869565217391304,92,Reported category
+Clinical settings,Remote patient monitoring,Concept validation,13,29,44.827586206896555,14.130434782608695,92,Reported category
+Clinical settings,Remote patient monitoring,Functional prototype,7,29,24.137931034482758,7.608695652173914,92,Reported category
+Clinical settings,Remote patient monitoring,Pilot deployment,9,29,31.03448275862069,9.782608695652174,92,Reported category
+Clinical settings,Home monitoring,Concept validation,8,20,40.0,8.695652173913043,92,Reported category
+Clinical settings,Home monitoring,Functional prototype,5,20,25.0,5.434782608695652,92,Reported category
+Clinical settings,Home monitoring,Pilot deployment,7,20,35.0,7.608695652173914,92,Reported category
+Clinical settings,Remote screening,Concept validation,9,20,45.0,9.782608695652174,92,Reported category
+Clinical settings,Remote screening,Functional prototype,7,20,35.0,7.608695652173914,92,Reported category
+Clinical settings,Remote screening,Pilot deployment,4,20,20.0,4.3478260869565215,92,Reported category
+Clinical settings,Clinical research environment,Concept validation,1,8,12.5,1.0869565217391304,92,Reported category
+Clinical settings,Clinical research environment,Functional prototype,1,8,12.5,1.0869565217391304,92,Reported category
+Clinical settings,Clinical research environment,Pilot deployment,6,8,75.0,6.521739130434782,92,Reported category
+Clinical settings,Community screening,Concept validation,2,8,25.0,2.1739130434782608,92,Reported category
+Clinical settings,Community screening,Functional prototype,3,8,37.5,3.260869565217391,92,Reported category
+Clinical settings,Community screening,Pilot deployment,3,8,37.5,3.260869565217391,92,Reported category
+Clinical settings,Point-of-care screening,Concept validation,4,7,57.14285714285714,4.3478260869565215,92,Reported category
+Clinical settings,Point-of-care screening,Functional prototype,1,7,14.285714285714285,1.0869565217391304,92,Reported category
+Clinical settings,Point-of-care screening,Pilot deployment,2,7,28.57142857142857,2.1739130434782608,92,Reported category
+Clinical settings,Specialist clinic,Concept validation,1,6,16.666666666666664,1.0869565217391304,92,Reported category
+Clinical settings,Specialist clinic,Functional prototype,3,6,50.0,3.260869565217391,92,Reported category
+Clinical settings,Specialist clinic,Pilot deployment,2,6,33.33333333333333,2.1739130434782608,92,Reported category
+Clinical settings,Home self-assessment,Concept validation,2,5,40.0,2.1739130434782608,92,Reported category
+Clinical settings,Home self-assessment,Functional prototype,2,5,40.0,2.1739130434782608,92,Reported category
+Clinical settings,Home self-assessment,Pilot deployment,1,5,20.0,1.0869565217391304,92,Reported category
+Clinical settings,Hospital inpatient care,Concept validation,1,5,20.0,1.0869565217391304,92,Reported category
+Clinical settings,Hospital inpatient care,Functional prototype,2,5,40.0,2.1739130434782608,92,Reported category
+Clinical settings,Hospital inpatient care,Pilot deployment,2,5,40.0,2.1739130434782608,92,Reported category
+Clinical settings,Home screening,Concept validation,0,4,0.0,0.0,92,Reported category
+Clinical settings,Home screening,Functional prototype,1,4,25.0,1.0869565217391304,92,Reported category
+Clinical settings,Home screening,Pilot deployment,3,4,75.0,3.260869565217391,92,Reported category
+Clinical settings,Hospital-based screening,Concept validation,0,3,0.0,0.0,92,Reported category
+Clinical settings,Hospital-based screening,Functional prototype,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Clinical settings,Hospital-based screening,Pilot deployment,2,3,66.66666666666666,2.1739130434782608,92,Reported category
+Clinical settings,Primary care,Concept validation,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Clinical settings,Primary care,Functional prototype,2,3,66.66666666666666,2.1739130434782608,92,Reported category
+Clinical settings,Primary care,Pilot deployment,0,3,0.0,0.0,92,Reported category
+Clinical settings,Consumer digital health,Concept validation,1,2,50.0,1.0869565217391304,92,Reported category
+Clinical settings,Consumer digital health,Functional prototype,1,2,50.0,1.0869565217391304,92,Reported category
+Clinical settings,Consumer digital health,Pilot deployment,0,2,0.0,0.0,92,Reported category
+Clinical settings,Hospital outpatient care,Concept validation,0,2,0.0,0.0,92,Reported category
+Clinical settings,Hospital outpatient care,Functional prototype,1,2,50.0,1.0869565217391304,92,Reported category
+Clinical settings,Hospital outpatient care,Pilot deployment,1,2,50.0,1.0869565217391304,92,Reported category
+Clinical settings,Assistive communication,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Clinical settings,Assistive communication,Functional prototype,0,1,0.0,0.0,92,Reported category
+Clinical settings,Assistive communication,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Clinical settings,Preventive healthcare,Concept validation,1,1,100.0,1.0869565217391304,92,Reported category
+Clinical settings,Preventive healthcare,Functional prototype,0,1,0.0,0.0,92,Reported category
+Clinical settings,Preventive healthcare,Pilot deployment,0,1,0.0,0.0,92,Reported category
+Clinical settings,Not reported,Concept validation,13,17,76.47058823529412,14.130434782608695,92,Not reported
+Clinical settings,Not reported,Functional prototype,4,17,23.52941176470588,4.3478260869565215,92,Not reported
+Clinical settings,Not reported,Pilot deployment,0,17,0.0,0.0,92,Not reported
+Biosound modalities,Speech,Concept validation,16,37,43.24324324324324,17.391304347826086,92,Reported category
+Biosound modalities,Speech,Functional prototype,9,37,24.324324324324326,9.782608695652174,92,Reported category
+Biosound modalities,Speech,Pilot deployment,12,37,32.432432432432435,13.043478260869565,92,Reported category
+Biosound modalities,Voice,Concept validation,17,26,65.38461538461539,18.478260869565215,92,Reported category
+Biosound modalities,Voice,Functional prototype,5,26,19.230769230769234,5.434782608695652,92,Reported category
+Biosound modalities,Voice,Pilot deployment,4,26,15.384615384615385,4.3478260869565215,92,Reported category
+Biosound modalities,Cough,Concept validation,8,21,38.095238095238095,8.695652173913043,92,Reported category
+Biosound modalities,Cough,Functional prototype,8,21,38.095238095238095,8.695652173913043,92,Reported category
+Biosound modalities,Cough,Pilot deployment,5,21,23.809523809523807,5.434782608695652,92,Reported category
+Biosound modalities,Breathing sounds,Concept validation,7,13,53.84615384615385,7.608695652173914,92,Reported category
+Biosound modalities,Breathing sounds,Functional prototype,3,13,23.076923076923077,3.260869565217391,92,Reported category
+Biosound modalities,Breathing sounds,Pilot deployment,3,13,23.076923076923077,3.260869565217391,92,Reported category
+Biosound modalities,Respiratory sounds,Concept validation,6,13,46.15384615384615,6.521739130434782,92,Reported category
+Biosound modalities,Respiratory sounds,Functional prototype,5,13,38.46153846153847,5.434782608695652,92,Reported category
+Biosound modalities,Respiratory sounds,Pilot deployment,2,13,15.384615384615385,2.1739130434782608,92,Reported category
+Biosound modalities,Snoring sounds,Concept validation,2,6,33.33333333333333,2.1739130434782608,92,Reported category
+Biosound modalities,Snoring sounds,Functional prototype,3,6,50.0,3.260869565217391,92,Reported category
+Biosound modalities,Snoring sounds,Pilot deployment,1,6,16.666666666666664,1.0869565217391304,92,Reported category
+Biosound modalities,Non-speech sounds,Concept validation,1,3,33.33333333333333,1.0869565217391304,92,Reported category
+Biosound modalities,Non-speech sounds,Functional prototype,2,3,66.66666666666666,2.1739130434782608,92,Reported category
+Biosound modalities,Non-speech sounds,Pilot deployment,0,3,0.0,0.0,92,Reported category

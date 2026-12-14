@@ -1,0 +1,130 @@
+﻿Study ID,Validation strategy
+2,Hold-out validation
+9,Hold-out validation
+10,Hold-out validation
+11,Cross-validation
+13,Cross-validation
+18,Cross-validation
+18,Hold-out validation
+19,Cross-validation
+21,External validation
+21,Hold-out validation
+23,Cross-validation
+32,Hold-out validation
+37,Cross-validation
+37,Hold-out validation
+51,Cross-validation
+52,Cross-validation
+55,Cross-validation
+55,External validation
+55,Hold-out validation
+57,Hold-out validation
+59,Cross-validation
+59,Hold-out validation
+60,Cross-validation
+60,External validation
+60,Hold-out validation
+77,Not reported
+78,Hold-out validation
+110,Hold-out validation
+111,Hold-out validation
+121,Hold-out validation
+123,Cross-validation
+123,Hold-out validation
+131,Hold-out validation
+138,Cross-validation
+139,Hold-out validation
+142,Hold-out validation
+151,Cross-validation
+154,Cross-validation
+154,External validation
+157,Cross-validation
+157,Hold-out validation
+161,Cross-validation
+161,External validation
+161,Hold-out validation
+162,External validation
+162,Hold-out validation
+165,Cross-validation
+165,External validation
+165,Hold-out validation
+172,Not reported
+176,Cross-validation
+177,Hold-out validation
+178,Cross-validation
+178,Hold-out validation
+191,Cross-validation
+191,Federated or distributed validation
+192,Not reported
+194,Federated or distributed validation
+194,Hold-out validation
+197,Hold-out validation
+211,Hold-out validation
+222,Hold-out validation
+228,Hold-out validation
+230,Cross-validation
+232,Cross-validation
+232,Hold-out validation
+234,Hold-out validation
+235,Cross-validation
+235,Hold-out validation
+240,Cross-validation
+240,External validation
+240,Hold-out validation
+249,Cross-validation
+252,Cross-validation
+257,Cross-validation
+260,Temporal or longitudinal validation
+264,Cross-validation
+264,Hold-out validation
+264,Temporal or longitudinal validation
+266,Hold-out validation
+270,Cross-validation
+271,Federated or distributed validation
+271,Hold-out validation
+278,Cross-validation
+279,Not reported
+281,Hold-out validation
+291,External validation
+291,Hold-out validation
+292,Hold-out validation
+295,Cross-validation
+295,Federated or distributed validation
+304,Federated or distributed validation
+304,Hold-out validation
+305,Hold-out validation
+308,Cross-validation
+308,External validation
+312,Cross-validation
+320,Cross-validation
+320,Hold-out validation
+328,Hold-out validation
+336,Cross-validation
+336,Hold-out validation
+359,Not reported
+363,Cross-validation
+365,Cross-validation
+367,Cross-validation
+374,Cross-validation
+380,Cross-validation
+380,Hold-out validation
+381,Cross-validation
+381,Hold-out validation
+382,Hold-out validation
+394,Hold-out validation
+398,Not reported
+400,Hold-out validation
+402,Hold-out validation
+403,Cross-validation
+416,External validation
+416,Hold-out validation
+418,Hold-out validation
+430,Hold-out validation
+431,Hold-out validation
+444,Cross-validation
+444,External validation
+444,Hold-out validation
+445,Hold-out validation
+446,Cross-validation
+471,Hold-out validation
+472,Cross-validation

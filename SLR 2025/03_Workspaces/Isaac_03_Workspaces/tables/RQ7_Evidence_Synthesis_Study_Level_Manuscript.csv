@@ -1,0 +1,93 @@
+﻿Reference (study),Targeted disorders,Quantitative computational results,Real-time capability,Deployment strategies,Deployment maturity
+\cite{Jayachitra2021study2},COVID-19,Not reported,"Claimed, not demonstrated",Cloud,Concept validation
+\cite{Singh2022study10},Stress,None reported.,"Claimed, not demonstrated",Edge–Fog–Cloud,Concept validation
+\cite{Jiao2024study57},COVID-19,None reported.,"Claimed, not demonstrated",Cloud,Concept validation
+\cite{Gokcen2021study77},COVID-19,None reported.,"Claimed, not demonstrated",Edge,Concept validation
+\cite{Harimoorthy2021study110},Parkinson’s disease,Runtime performance: Response time = 95 s.,"Claimed, not demonstrated",Cloud,Concept validation
+\cite{Muhammad2021study121},Voice pathology,None reported.,"Claimed, not demonstrated",Edge–Cloud,Concept validation
+\cite{Costantini2022study131},COVID-19,None reported.,"Claimed, not demonstrated",Local,Concept validation
+\cite{Alkhodari2022study138},COVID-19,None reported.,"Claimed, not demonstrated",Edge,Concept validation
+\cite{Patil2024study192},Depression,None reported.,"Claimed, not demonstrated",Federated Edge,Concept validation
+\cite{Raza2021study230},Parkinson’s disease,Communication efficiency: Channel access delay ≈ 11 ms ; Scheduling capacity = up to 250 sensor nodes with blocking probability < 5.0%.,"Claimed, not demonstrated",Edge–Cloud,Concept validation
+\cite{Chetupalli2023study264},COVID-19,None reported.,"Claimed, not demonstrated",Cloud,Concept validation
+\cite{Lin2025study271},Sleep staging; Sleep-disordered breathing,None reported.,"Claimed, not demonstrated",Federated Edge,Concept validation
+\cite{Pandey2024study278},Nocturnal sleep sounds,"Model complexity: 197,355 parameters.","Claimed, not demonstrated",Cloud,Concept validation
+\cite{Kiruthika2025study279},Snoring,"Model complexity: 790,273 parameters.","Claimed, not demonstrated",Cloud,Concept validation
+\cite{Aly2022study291},COVID-19,None reported.,"Claimed, not demonstrated",Edge,Concept validation
+\cite{Ain2026study430},Dysarthria,"Model complexity: 199,873  to 87,681 parameters.","Claimed, not demonstrated",Edge,Concept validation
+\cite{Junior2026study445},Parkinson’s disease,None reported.,"Claimed, not demonstrated",Edge–Cloud,Concept validation
+\cite{Hamad2025study13},Parkinson’s disease,Runtime performance: Inference execution time = 0.04 ms.,Computational real-time demonstrated,Local,Concept validation
+\cite{Anter2023study37},Parkinson’s disease,Runtime performance: Feature selection runtime = 0.156 s; Prediction runtime = 0.344-0.516 s. Training efficiency: Convergence after fewer than 12 iterations.,Computational real-time demonstrated,Cloud,Concept validation
+\cite{Saleh2024study52},Parkinson’s disease,Runtime performance: Inference time = 0.00118 s; Training efficiency: Training time = 0.00057 s.,Computational real-time demonstrated,Edge–Cloud,Concept validation
+\cite{Amato2021study55},Parkinson’s disease,Runtime performance: Execution time = 0.047 s. Model complexity: Worst-case computational complexity = O(nf²w²).,Computational real-time demonstrated,Edge,Concept validation
+\cite{Abirami2023study157},Parkinson’s disease,Runtime performance: Prediction time = 0.00105-0.00127 s,Computational real-time demonstrated,Cloud,Concept validation
+\cite{Uddin2020study176},Emotion recognition,Runtime performance: Inference time = 0.006 s; Training efficiency: Training time = 37.08 s.,Computational real-time demonstrated,Edge,Concept validation
+\cite{Abadade2024study177},Asthma,Runtime performance: Processing time = 763 ms; Inference time = 127 ms; Total execution time = 890 ms. Resource footprint: RAM = 38 KB; Peak RAM = 12.0 KB; Flash usage = 249.6 KB.,Computational real-time demonstrated,Edge,Concept validation
+\cite{Pragadeeswaran2025study235},Parkinson’s disease,Runtime performance: Processing time = 4.386 s; Resource footprint: Energy consumption = 0.309 J; Communication efficiency: Communication latency = 0.434 ms.,Computational real-time demonstrated,Edge,Concept validation
+\cite{Jabbar2025study295},Chronic obstructive pulmonary disease,Runtime performance: Inference latency = 18.5 ms. Model complexity: 9.5 million parameters. Resource footprint: Model size = 85 MB; Training efficiency: Training time = 5.2 h.,Computational real-time demonstrated,Federated Edge,Concept validation
+\cite{Jabbar2026study402},Chronic obstructive pulmonary disease,Runtime performance: End-to-end inference latency = 75 ms to 150 ms; Model complexity = 9.2 M parameters; 2.3 GFLOPs.,Computational real-time demonstrated,Federated Edge,Concept validation
+\cite{Wang2026study418},Depression,Runtime performance: Latency = 0.0073 s to 0.0090. Model complexity: 35.96 million parameters; 0.08 GFLOPs. Resource footprint: Peak memory usage = 1037.16-1205.15 MB.,Computational real-time demonstrated,Edge,Concept validation
+\cite{Ibam2026study444},Pneumonia,Runtime performance: Latency = 135-250 ms. Resource footprint: Power = < 1 W-3.2 W. Communication efficiency: 150 KB/min. Model complexity: 2.7 M parameters.,Computational real-time demonstrated,Edge–Cloud,Concept validation
+\cite{Das2025study446},Assistive communication; Speech impairment,Runtime performance: Inference latency = 10.8-18.5 ms (CPU); Inference latency = 1.0-1.4 ms (GPU); Model complexity: 1.18 M-30.4 M parameters. Resource footprint: 4.7-122 MB,Computational real-time demonstrated,Local,Concept validation
+\cite{Guo2026study471},Parkinson’s disease,"Runtime performance: Inference time ≈ 0.4 ms. Model complexity: 56,129-743,457 parameters;",Computational real-time demonstrated,Edge,Concept validation
+\cite{Kumar2025study178},Asthma; Bronchiectasis; Bronchiolitis; Chronic obstructive pulmonary disease; Lower respiratory tract infection; Pneumonia; Upper respiratory tract infection,Communication efficiency: Upload latency = NR (reported graphically across communication rounds). Resource footprint: Energy consumption = NR (reported graphically in J per unit time).,Not reported,Federated Edge,Concept validation
+\cite{Quan2025study194},Parkinson’s disease,None reported.,Not reported,Federated Edge,Concept validation
+\cite{Pratihar2025study228},Parkinson’s disease,Communication efficiency: Communication rounds = 5–200. Training efficiency: Training time = 1 to 56 h; Training time ≈  23 h.,Not reported,Federated Edge,Concept validation
+\cite{AlKhaleefa2024study234},COVID-19,None reported.,Not reported,Cloud,Concept validation
+\cite{Jeong2024study249},Parkinson’s disease,None reported.,Not reported,Edge,Concept validation
+\cite{Altalbe2023study304},Parkinson’s disease,None reported.,Not reported,Federated Edge,Concept validation
+\cite{Thandu2024study305},COVID-19,Communication efficiency: Encryption time −47.1%; Decryption time −66.6%; Aggregation time −58.3%; Latency −33.3%; Throughput −16.6%,Not reported,Federated Edge,Concept validation
+\cite{Saha2025study336},Central sleep apnoea; Obstructive sleep apnoea,Model complexity: total parameters per network = 4.8 M-140.6 M; trainable parameters = 51.5 K-2.3M.,Not reported,Edge,Concept validation
+\cite{Ali2024study380},Adventitious respiratory sounds,"Model complexity: 1,610,466 parameters.",Not reported,Edge,Concept validation
+\cite{Shaikh2023study398},Asthma; Bronchitis; Chronic obstructive pulmonary disease; Heart failure; Pneumonia,Communication efficiency: Communication rounds = 38. Training efficiency: Training time ≈ 16 min to 23 h.,Not reported,Federated Edge,Concept validation
+\cite{BlazquezFolch2025study431},Alzheimer’s disease; Mild cognitive impairment,None reported.,Not reported,Federated Edge,Concept validation
+\cite{Torghabeh2026study472},Parkinson’s disease,None reported.,Not reported,Edge,Concept validation
+\cite{Imran2020study51},COVID-19,Runtime performance: Result turnaround time = within 2 min,"Claimed, not demonstrated",Cloud,Functional prototype
+\cite{Kim2023study78},Stroke,None reported.,"Claimed, not demonstrated",Cloud,Functional prototype
+\cite{Sueaseenak2025study162},Chronic obstructive pulmonary disease; Pneumonia; Respiratory disease,None reported.,"Claimed, not demonstrated",Cloud,Functional prototype
+\cite{Li2023study172},Bronchiectasis; Bronchiolitis; Chronic obstructive pulmonary disease; Pneumonia; Upper respiratory tract infection,None reported.,"Claimed, not demonstrated",Cloud,Functional prototype
+\cite{Ward2021study197},Cough detection,None reported.,"Claimed, not demonstrated",Edge,Functional prototype
+\cite{Torres2024study222},Snoring,None reported.,"Claimed, not demonstrated",Edge,Functional prototype
+\cite{Saleem2020study232},Sleep quality,None reported.,"Claimed, not demonstrated",Local,Functional prototype
+\cite{Kim2021study257},Stress,None reported.,"Claimed, not demonstrated",Edge–Cloud,Functional prototype
+\cite{Petrellis2021study359},Cough type classification,None reported.,"Claimed, not demonstrated",Edge–Cloud,Functional prototype
+\cite{Sajal2020study363},Parkinson’s disease,None reported.,"Claimed, not demonstrated",Cloud,Functional prototype
+\cite{Khan2025study59},Parkinson’s disease,"Runtime performance: Inference latency = 65.8 μs-10,221 μs; Resource footprint: Dynamic power consumption = 23 mW; LUTs = 576",Computational real-time demonstrated,Edge,Functional prototype
+\cite{Albini2025study123},Cough detection,Runtime performance: Processing time = 49 ms. Resource footprint: Peak RAM = 191.0 kB;  Energy consumption = 10.89 J,Computational real-time demonstrated,Edge,Functional prototype
+\cite{Al2024study151},Parkinson’s disease,"Runtime performance: Inference latency = 66,739 clock cycles at 100 MHz. Resource footprint: DSPs = 913; LUTs = 57,420.",Computational real-time demonstrated,Edge,Functional prototype
+\cite{Hoang2023study191},Cough type classification,Runtime performance: Inference time ≈ 2.5 ms; Weight averaging time = 184.68 ms; Model update time = 375.33 ms.,Computational real-time demonstrated,Federated Edge,Functional prototype
+\cite{TrongThanh2025study211},Bronchitis; Chronic obstructive pulmonary disease; Pneumonia; Upper respiratory tract infection,Runtime performance: Inference latency = 23 ms; Throughput = 718.40 GOPs. Resource footprint: Computational efficiency = 33.65 GOPs/W; Energy consumption reduction = 52.5%.,Computational real-time demonstrated,Edge,Functional prototype
+\cite{Kim2025study281},Emotion recognition,Runtime performance: Average inference latency = 68.97 ms. Resource footprint: Average power consumption = 34.92 W; Model size = 41.3 MB.,Computational real-time demonstrated,Edge,Functional prototype
+\cite{Mahmood2024study320},Bronchiectasis; Chronic obstructive pulmonary disease; Pneumonia; Upper respiratory tract infection,Runtime performance: Inference latency = 17 ms; Throughput = 815.6 GOPS; Testing time reduction = 54.7%. Resource footprint: Power consumption = 12.5 W; Energy efficiency = 65.25 GOPS/W; Power consumption reduction = 63.8%,Computational real-time demonstrated,Edge,Functional prototype
+\cite{Wu2023study382},Asthma,Runtime performance: Latency = 436.4-764.5 ms; Guttural recognition time < 50 ms; Breathing recovery time = 0.3 s to 1.4 s. Resource footprint: Extra memory = 25.8 MB; Battery drain rate = 50.0%/h. Model complexity: 0.19 M to 16 M parameters.,Computational real-time demonstrated,Edge,Functional prototype
+\cite{Imran2025study416},Emotion recognition,Runtime performance: End-to-end latency = 4.6-12.8 ms. Model complexity: 5.28 M parameters; 2.10 GFLOPs. Resource footprint: Power = 15 W to 9 W,Computational real-time demonstrated,Edge,Functional prototype
+\cite{Lauraitis2020study18},Cerebral palsy; Dementia; Huntington’s disease; Mild cognitive impairment; Parkinson’s disease; Stroke-related impairment,Training efficiency: model building time = 0.59 s,Not reported,Edge,Functional prototype
+\cite{Yamada2023study19},Alzheimer’s disease; Mild cognitive impairment,None reported.,Not reported,Cloud,Functional prototype
+\cite{Carron2021study21},Parkinson’s disease,Training efficiency: Total run time =  36.09-47.61 s.,Not reported,Cloud,Functional prototype
+\cite{Nasser2021study111},Parkinson’s disease,None reported.,Not reported,Edge–Cloud,Functional prototype
+\cite{Zhou2025study252},Depression,None reported.,Not reported,Cloud,Functional prototype
+\cite{Tiron2020study328},Obstructive sleep apnoea,None reported.,Not reported,Edge,Functional prototype
+\cite{Ghani2024study394},COVID-19,None reported.,Not reported,Edge–Cloud,Functional prototype
+\cite{Suo2022study400},Respiratory activity monitoring,None reported.,Not reported,Edge,Functional prototype
+\cite{Diao2026study403},Adventitious respiratory sounds,None reported.,Not reported,Local,Functional prototype
+\cite{Migliorelli2023study9},Amyotrophic lateral sclerosis,Model complexity: 719.116–722.986 parameters,"Claimed, not demonstrated",Cloud,Pilot deployment
+\cite{Cohen2023study23},Anxiety; Depression; Suicide risk,None reported.,"Claimed, not demonstrated",Cloud,Pilot deployment
+\cite{He2022study32},Snoring,Resource footprint: Flash memory = 91.54-363.51 kB ; RAM usage = 12.61-16.98 kB.,"Claimed, not demonstrated",Edge,Pilot deployment
+\cite{RivasNavarrete2025study165},Chronic obstructive pulmonary disease; Chronic respiratory disease,None reported.,"Claimed, not demonstrated",Edge,Pilot deployment
+\cite{AndreuPerez2021study11},COVID-19,Runtime performance: Detection latency = 6–12 s; Inference latency = 1–2 s; Training efficiency: Training time = 35 min.,Computational real-time demonstrated,Cloud,Pilot deployment
+\cite{Zhang2020study60},Parkinson’s disease,Runtime performance: Prediction time ≈ 20-1 s.,Computational real-time demonstrated,Cloud,Pilot deployment
+\cite{Mishra2024study292},Parkinson’s disease,Runtime performance: Response time = 13 s; Inference latency = 27 s.,Computational real-time demonstrated,Cloud,Pilot deployment
+\cite{Rahman2022study312},COVID-19,Runtime performance: Inference time = 0.0265-0.0687 s.,Computational real-time demonstrated,Cloud,Pilot deployment
+\cite{TranAnh2022study266},Chronic obstructive pulmonary disease; Respiratory activity monitoring,"Runtime performance: Inference latency = 286-603 ms; End-to-end processing time = 796-1,193 ms. Resource footprint: Battery autonomy > 10 h.",Operational real-time demonstrated,Edge–Cloud,Pilot deployment
+\cite{Lauraitis2020study139},Neurogenic speech impairment,Training efficiency: Model build time = 191.68-369.83 s,Not reported,Edge,Pilot deployment
+\cite{Wasserzug2023study142},Major depressive disorder,None reported.,Not reported,Cloud,Pilot deployment
+\cite{Altshuler2023study154},COVID-19,None reported.,Not reported,Edge–Cloud,Pilot deployment
+\cite{Guo2025study161},Parkinson’s disease,None reported.,Not reported,Cloud,Pilot deployment
+\cite{Santamaria2025study240},Respiratory disease,None reported.,Not reported,Cloud,Pilot deployment
+\cite{SokoSzawowska2024study260},Bipolar disorder,None reported.,Not reported,Cloud,Pilot deployment
+\cite{Chen2024study270},Major depressive disorder,None reported.,Not reported,Cloud,Pilot deployment
+\cite{Ponomarchuk2022study308},COVID-19,None reported.,Not reported,Cloud,Pilot deployment
+\cite{Huurne2023study365},Dementia; Mild cognitive impairment,None reported.,Not reported,Cloud,Pilot deployment
+\cite{Loftness2024study367},Anxiety; Attention-deficit/hyperactivity disorder; Depression,None reported.,Not reported,Local,Pilot deployment
+\cite{Possemis2024study374},Dementia; Mild cognitive impairment,None reported.,Not reported,Cloud,Pilot deployment
+\cite{Wu2024study381},Alzheimer’s disease; Mild cognitive impairment,Resource footprint: Battery drain = 60.0% after 12 h of continuous smartwatch operation.,Not reported,Edge–Cloud,Pilot deployment

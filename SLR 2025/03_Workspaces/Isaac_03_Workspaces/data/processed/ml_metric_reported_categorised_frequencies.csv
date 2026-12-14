@@ -1,0 +1,15 @@
+﻿ML metric reported,n,pct
+Accuracy,71,77.2
+Sensitivity,66,71.7
+F-score,54,58.7
+Precision,47,51.1
+Specificity,37,40.2
+AUC,33,35.9
+Other classification metrics,9,9.8
+Matthews correlation coefficient (MCC),6,6.5
+MAE,4,4.3
+RMSE,4,4.3
+Balanced accuracy,3,3.3
+MSE,2,2.2
+Correlation coefficient,1,1.1
+R-squared,1,1.1

@@ -1,0 +1,14 @@
+﻿Privacy mechanism,Observed,n,%
+Local signal processing and inference,True,25,27.173913043478258
+Local model training,True,6,6.521739130434782
+Raw-data avoidance,True,16,17.391304347826086
+Federated privacy mechanisms,True,11,11.956521739130435
+De-identification,True,10,10.869565217391305
+Access control and authentication,True,7,7.608695652173914
+Encryption and secure communication,True,3,3.260869565217391
+Secure storage,True,4,4.3478260869565215
+Data minimisation and retention,True,10,10.869565217391305
+Content filtering,True,2,2.1739130434782608
+Privacy-preserving signal processing,False,0,0.0
+Blockchain-based security,True,1,1.0869565217391304
+Not reported,True,50,54.347826086956516

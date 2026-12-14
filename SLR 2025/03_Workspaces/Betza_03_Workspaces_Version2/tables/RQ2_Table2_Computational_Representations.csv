@@ -1,0 +1,357 @@
+Biosound modality,Acquisition task,Feature set,Additional data modality,Feature representation strategy,n,Supporting references,Study IDs
+Breathing sounds,Breathing task,MFCCs,None reported,None reported,4,Al-Khaleefa et al. (2024); Tran-Anh et al. (2022); Aly et al. (2022); Suo et al. (2022),"234, 266, 291, 400"
+Breathing sounds,Breathing task,Spectral features,None reported,None reported,2,Aly et al. (2022); Suo et al. (2022),"291, 400"
+Breathing sounds,Breathing task,Spectrograms,None reported,None reported,2,Rahman et al. (2022); Suo et al. (2022),"312, 400"
+Breathing sounds,Breathing task,Cochleagram representations,Clinical / assessment data,Data / representation augmentation,1,Ponomarchuk et al. (2022),308
+Breathing sounds,Breathing task,Deep embeddings,Clinical / assessment data,Data / representation augmentation,1,Ponomarchuk et al. (2022),308
+Breathing sounds,Breathing task,MFCCs,Demographic / contextual / lifestyle data,Feature selection,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,MFCCs,Demographic / contextual / lifestyle data,Representation learning,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,Mel-spectrograms,Clinical / assessment data,Data / representation augmentation,1,Ponomarchuk et al. (2022),308
+Breathing sounds,Breathing task,Mel-spectrograms,Clinical / assessment data,None reported,1,Chetupalli et al. (2023),264
+Breathing sounds,Breathing task,Mel-spectrograms,None reported,None reported,1,Suo et al. (2022),400
+Breathing sounds,Breathing task,Nonlinear acoustic features,Demographic / contextual / lifestyle data,Feature selection,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,Nonlinear acoustic features,Demographic / contextual / lifestyle data,Representation learning,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,Phonatory features,None reported,None reported,1,Suo et al. (2022),400
+Breathing sounds,Breathing task,Raw waveforms,Demographic / contextual / lifestyle data,Feature selection,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,Raw waveforms,Demographic / contextual / lifestyle data,Representation learning,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,Spectral features,Demographic / contextual / lifestyle data,Feature selection,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,Spectral features,Demographic / contextual / lifestyle data,Representation learning,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,Temporal features,Demographic / contextual / lifestyle data,Feature selection,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,Temporal features,Demographic / contextual / lifestyle data,Representation learning,1,Alkhodari and Khandoker (2022),138
+Breathing sounds,Breathing task,Temporal features,None reported,None reported,1,Aly et al. (2022),291
+Breathing sounds,Not reported,Deep embeddings,None reported,None reported,1,Torres et al. (2024),222
+Breathing sounds,Not reported,MFCCs,Imaging / video,None reported,1,Jayachitra et al. (2021),2
+Breathing sounds,Not reported,Unspecified acoustic features,None reported,Feature selection,1,Jiao (2024),57
+Breathing sounds,Overnight recording / monitoring,MFCCs,Respiratory / sleep physiological data,None reported,1,Tiron et al. (2020),328
+Breathing sounds,Overnight recording / monitoring,Spectral features,Respiratory / sleep physiological data,None reported,1,Tiron et al. (2020),328
+Breathing sounds,Overnight recording / monitoring,Spectrograms,None reported,None reported,1,Saha et al. (2025),336
+Breathing sounds,Overnight recording / monitoring,Temporal features,Respiratory / sleep physiological data,None reported,1,Tiron et al. (2020),328
+Cough,Elicited cough,MFCCs,None reported,None reported,3,Rivas-Navarrete et al. (2025); Aly et al. (2022); Suo et al. (2022),"165, 291, 400"
+Cough,Elicited cough,Spectral features,None reported,None reported,2,Aly et al. (2022); Suo et al. (2022),"291, 400"
+Cough,Elicited cough,Spectrograms,None reported,None reported,2,Rahman et al. (2022); Suo et al. (2022),"312, 400"
+Cough,Not reported,MFCCs,Respiratory / sleep physiological data,None reported,2,Gökcen et al. (2021); Ghani et al. (2024),"77, 394"
+Cough,Continuous monitoring,MFCCs,Clinical / assessment data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,MFCCs,Demographic / contextual / lifestyle data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,MFCCs,Other physiological / vital-sign data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,MFCCs,Respiratory / sleep physiological data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Mel-spectrograms,Clinical / assessment data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Mel-spectrograms,Demographic / contextual / lifestyle data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Mel-spectrograms,Other physiological / vital-sign data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Mel-spectrograms,Respiratory / sleep physiological data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Temporal features,Clinical / assessment data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Temporal features,Demographic / contextual / lifestyle data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Temporal features,None reported,None reported,1,Altshuler et al. (2023),154
+Cough,Continuous monitoring,Temporal features,Other physiological / vital-sign data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Temporal features,Respiratory / sleep physiological data,None reported,1,Ibam and Oluwagbemi (2026),444
+Cough,Continuous monitoring,Unspecified acoustic features,None reported,None reported,1,Altshuler et al. (2023),154
+Cough,Elicited cough,Cepstral features,None reported,Feature selection,1,Costantini et al. (2022),131
+Cough,Elicited cough,Chroma features,None reported,None reported,1,Rivas-Navarrete et al. (2025),165
+Cough,Elicited cough,Cochleagram representations,Clinical / assessment data,Data / representation augmentation,1,Ponomarchuk et al. (2022),308
+Cough,Elicited cough,Deep embeddings,Clinical / assessment data,Data / representation augmentation,1,Ponomarchuk et al. (2022),308
+Cough,Elicited cough,LPC features,None reported,Embedding extraction,1,Andreu-Perez et al. (2021),11
+Cough,Elicited cough,MFCCs,None reported,Embedding extraction,1,Andreu-Perez et al. (2021),11
+Cough,Elicited cough,MFCCs,None reported,Feature selection,1,Costantini et al. (2022),131
+Cough,Elicited cough,Mel-spectrograms,Clinical / assessment data,Data / representation augmentation,1,Ponomarchuk et al. (2022),308
+Cough,Elicited cough,Mel-spectrograms,Clinical / assessment data,None reported,1,Chetupalli et al. (2023),264
+Cough,Elicited cough,Mel-spectrograms,Demographic / contextual / lifestyle data,Feature selection,1,Albini et al. (2025),123
+Cough,Elicited cough,Mel-spectrograms,Motion / behavioural / device-sensor data,Feature selection,1,Albini et al. (2025),123
+Cough,Elicited cough,Mel-spectrograms,None reported,Embedding extraction,1,Andreu-Perez et al. (2021),11
+Cough,Elicited cough,Mel-spectrograms,None reported,Feature selection,1,Costantini et al. (2022),131
+Cough,Elicited cough,Mel-spectrograms,None reported,None reported,1,Suo et al. (2022),400
+Cough,Elicited cough,Phonatory features,None reported,Feature selection,1,Costantini et al. (2022),131
+Cough,Elicited cough,Phonatory features,None reported,None reported,1,Suo et al. (2022),400
+Cough,Elicited cough,Prosodic features,None reported,Feature selection,1,Costantini et al. (2022),131
+Cough,Elicited cough,Spectral features,Demographic / contextual / lifestyle data,Feature selection,1,Albini et al. (2025),123
+Cough,Elicited cough,Spectral features,Motion / behavioural / device-sensor data,Feature selection,1,Albini et al. (2025),123
+Cough,Elicited cough,Spectral features,None reported,Feature selection,1,Costantini et al. (2022),131
+Cough,Elicited cough,Temporal features,Demographic / contextual / lifestyle data,Feature selection,1,Albini et al. (2025),123
+Cough,Elicited cough,Temporal features,Motion / behavioural / device-sensor data,Feature selection,1,Albini et al. (2025),123
+Cough,Elicited cough,Temporal features,None reported,Feature selection,1,Costantini et al. (2022),131
+Cough,Elicited cough,Temporal features,None reported,None reported,1,Aly et al. (2022),291
+Cough,Not reported,MFCCs,Clinical / assessment data,None reported,1,Gökcen et al. (2021),77
+Cough,Not reported,MFCCs,Demographic / contextual / lifestyle data,None reported,1,Gökcen et al. (2021),77
+Cough,Not reported,MFCCs,Imaging / video,None reported,1,Jayachitra et al. (2021),2
+Cough,Not reported,MFCCs,Imaging / video,Representation learning,1,Thandu and Gera (2024),305
+Cough,Not reported,MFCCs,Imaging / video,Representation transformation / projection,1,Thandu and Gera (2024),305
+Cough,Not reported,MFCCs,None reported,Embedding extraction,1,Hoang et al. (2023),191
+Cough,Not reported,MFCCs,Other physiological / vital-sign data,None reported,1,Ghani et al. (2024),394
+Cough,Not reported,Spectral features,None reported,Dimensionality reduction,1,Petrellis and Adam (2021),359
+Cough,Not reported,Spectrograms,None reported,None reported,1,Ward et al. (2021),197
+Cough,Not reported,Unspecified acoustic features,None reported,Feature selection,1,Jiao (2024),57
+Cough,Spontaneous cough,MFCCs,None reported,Representation transformation / projection,1,Imran et al. (2020),51
+Cough,Spontaneous cough,Mel-spectrograms,None reported,Representation transformation / projection,1,Imran et al. (2020),51
+Cough,Spontaneous cough,Raw waveforms,Respiratory / sleep physiological data,Learned feature extraction,1,Wu et al. (2023),382
+Cough,Spontaneous cough,Raw waveforms,Respiratory / sleep physiological data,Representation transformation / projection,1,Wu et al. (2023),382
+Non-speech sounds,Environmental sound recording,MFCCs,Other physiological / vital-sign data,None reported,1,Kim et al. (2021),257
+Non-speech sounds,Environmental sound recording,Spectral features,Other physiological / vital-sign data,None reported,1,Kim et al. (2021),257
+Non-speech sounds,Environmental sound recording,Temporal features,Other physiological / vital-sign data,None reported,1,Kim et al. (2021),257
+Non-speech sounds,Overnight recording / monitoring,MFCCs,None reported,Feature selection,1,Pandey et al. (2024),278
+Non-speech sounds,Overnight recording / monitoring,Spectral features,None reported,Feature selection,1,Pandey et al. (2024),278
+Non-speech sounds,Overnight recording / monitoring,Temporal features,None reported,Feature selection,1,Pandey et al. (2024),278
+Non-speech sounds,Throat-clearing task,Raw waveforms,Respiratory / sleep physiological data,Learned feature extraction,1,Wu et al. (2023),382
+Non-speech sounds,Throat-clearing task,Raw waveforms,Respiratory / sleep physiological data,Representation transformation / projection,1,Wu et al. (2023),382
+Non-speech sounds,Vocalisation recording,MFCCs,Other physiological / vital-sign data,None reported,1,Kim et al. (2021),257
+Non-speech sounds,Vocalisation recording,Spectral features,Other physiological / vital-sign data,None reported,1,Kim et al. (2021),257
+Non-speech sounds,Vocalisation recording,Temporal features,Other physiological / vital-sign data,None reported,1,Kim et al. (2021),257
+Respiratory sounds,Respiratory auscultation,MFCCs,None reported,None reported,6,Rivas-Navarrete et al. (2025); Li et al. (2023); Abadade et al. (2024); Kumar et al. (2025); Tran-Anh et al. (2022); Diao et al. (2026),"165, 172, 177, 178, 266, 403"
+Respiratory sounds,Respiratory auscultation,MFCCs,Demographic / contextual / lifestyle data,Representation transformation / projection,2,Trong-Thanh et al. (2025); Mahmood et al. (2024),"211, 320"
+Respiratory sounds,Respiratory auscultation,Mel-spectrograms,Demographic / contextual / lifestyle data,Representation transformation / projection,2,Trong-Thanh et al. (2025); Mahmood et al. (2024),"211, 320"
+Respiratory sounds,Respiratory auscultation,Mel-spectrograms,None reported,None reported,2,Kumar et al. (2025); Shaikh et al. (2023),"178, 398"
+Respiratory sounds,Respiratory auscultation,Raw waveforms,None reported,None reported,2,Ali et al. (2024); Diao et al. (2026),"380, 403"
+Respiratory sounds,Respiratory auscultation,Spectral features,Demographic / contextual / lifestyle data,Representation transformation / projection,2,Trong-Thanh et al. (2025); Mahmood et al. (2024),"211, 320"
+Respiratory sounds,Respiratory auscultation,Spectrograms,Demographic / contextual / lifestyle data,Representation transformation / projection,2,Trong-Thanh et al. (2025); Mahmood et al. (2024),"211, 320"
+Respiratory sounds,Respiratory auscultation,Temporal features,Demographic / contextual / lifestyle data,Representation transformation / projection,2,Trong-Thanh et al. (2025); Mahmood et al. (2024),"211, 320"
+Respiratory sounds,Respiratory auscultation,BFCCs,None reported,None reported,1,Diao et al. (2026),403
+Respiratory sounds,Respiratory auscultation,Chroma features,None reported,None reported,1,Rivas-Navarrete et al. (2025),165
+Respiratory sounds,Respiratory auscultation,Fourier–Bessel Series Expansion coefficients,None reported,None reported,1,Kumar et al. (2025),178
+Respiratory sounds,Respiratory auscultation,GFCCs,None reported,None reported,1,Diao et al. (2026),403
+Respiratory sounds,Respiratory auscultation,MFCCs,Imaging / video,None reported,1,Jabbar et al. (2026),402
+Respiratory sounds,Respiratory auscultation,MFCCs,None reported,Learned feature extraction,1,Jabbar et al. (2025),295
+Respiratory sounds,Respiratory auscultation,MFCCs,None reported,Representation learning,1,Jabbar et al. (2025),295
+Respiratory sounds,Respiratory auscultation,Mel-spectrograms,Imaging / video,None reported,1,Jabbar et al. (2026),402
+Respiratory sounds,Respiratory auscultation,Mel-spectrograms,None reported,Learned feature extraction,1,Jabbar et al. (2025),295
+Respiratory sounds,Respiratory auscultation,Mel-spectrograms,None reported,Representation learning,1,Jabbar et al. (2025),295
+Respiratory sounds,Respiratory auscultation,Spectral features,None reported,Feature selection,1,Sueaseenak et al. (2025),162
+Respiratory sounds,Respiratory auscultation,Spectral features,None reported,Learned feature extraction,1,Jabbar et al. (2025),295
+Respiratory sounds,Respiratory auscultation,Spectral features,None reported,Representation learning,1,Jabbar et al. (2025),295
+Respiratory sounds,Respiratory auscultation,Spectral features,None reported,Representation transformation / projection,1,Sueaseenak et al. (2025),162
+Respiratory sounds,Respiratory auscultation,Spectrograms,None reported,None reported,1,Kumar et al. (2025),178
+Respiratory sounds,Respiratory auscultation,Temporal features,None reported,Feature selection,1,Sueaseenak et al. (2025),162
+Respiratory sounds,Respiratory auscultation,Temporal features,None reported,Learned feature extraction,1,Jabbar et al. (2025),295
+Respiratory sounds,Respiratory auscultation,Temporal features,None reported,Representation learning,1,Jabbar et al. (2025),295
+Respiratory sounds,Respiratory auscultation,Temporal features,None reported,Representation transformation / projection,1,Sueaseenak et al. (2025),162
+Respiratory sounds,Respiratory auscultation,Wavelet representations,Demographic / contextual / lifestyle data,Representation transformation / projection,1,Trong-Thanh et al. (2025),211
+Respiratory sounds,Respiratory auscultation,Wavelet representations,None reported,Feature selection,1,Sueaseenak et al. (2025),162
+Respiratory sounds,Respiratory auscultation,Wavelet representations,None reported,Representation transformation / projection,1,Sueaseenak et al. (2025),162
+Snoring sounds,Not reported,Deep embeddings,None reported,None reported,1,Torres et al. (2024),222
+Snoring sounds,Not reported,MFCCs,None reported,Representation transformation / projection,1,Kiruthika and Prakash (2025),279
+Snoring sounds,Not reported,Mel-spectrograms,None reported,Representation transformation / projection,1,Kiruthika and Prakash (2025),279
+Snoring sounds,Not reported,Spectrograms,None reported,Representation transformation / projection,1,Kiruthika and Prakash (2025),279
+Snoring sounds,Overnight recording / monitoring,MFCCs,None reported,Dimensionality reduction,1,He et al. (2022),32
+Snoring sounds,Overnight recording / monitoring,MFCCs,None reported,Feature fusion,1,He et al. (2022),32
+Snoring sounds,Overnight recording / monitoring,MFCCs,Respiratory / sleep physiological data,None reported,1,Tiron et al. (2020),328
+Snoring sounds,Overnight recording / monitoring,Raw waveforms,Physiological / electrophysiological signals,None reported,1,Lin et al. (2025),271
+Snoring sounds,Overnight recording / monitoring,Raw waveforms,Respiratory / sleep physiological data,None reported,1,Lin et al. (2025),271
+Snoring sounds,Overnight recording / monitoring,Spectral features,None reported,Dimensionality reduction,1,He et al. (2022),32
+Snoring sounds,Overnight recording / monitoring,Spectral features,None reported,Feature fusion,1,He et al. (2022),32
+Snoring sounds,Overnight recording / monitoring,Spectral features,Respiratory / sleep physiological data,None reported,1,Tiron et al. (2020),328
+Snoring sounds,Overnight recording / monitoring,Temporal features,None reported,Dimensionality reduction,1,He et al. (2022),32
+Snoring sounds,Overnight recording / monitoring,Temporal features,None reported,Feature fusion,1,He et al. (2022),32
+Snoring sounds,Overnight recording / monitoring,Temporal features,Respiratory / sleep physiological data,None reported,1,Tiron et al. (2020),328
+Snoring sounds,Sleep recording,Temporal features,Motion / behavioural / device-sensor data,None reported,1,Saleem et al. (2020),232
+Snoring sounds,Sleep recording,Temporal features,Other physiological / vital-sign data,None reported,1,Saleem et al. (2020),232
+Speech,Reading / sentence production,MFCCs,None reported,None reported,4,Kim et al. (2023); Lauraitis et al. (2020); Ain et al. (2026); Torghabeh et al. (2026),"78, 139, 430, 472"
+Speech,Reading / sentence production,Prosodic features,None reported,None reported,3,Lauraitis et al. (2020); Pratihar and Sankar (2025); Torghabeh et al. (2026),"139, 228, 472"
+Speech,Reading / sentence production,Spectral features,None reported,None reported,3,Lauraitis et al. (2020); Pratihar and Sankar (2025); Torghabeh et al. (2026),"139, 228, 472"
+Speech,Question-response task,Prosodic features,Motion / behavioural / device-sensor data,None reported,2,Sokół-Szawłowska et al. (2024); Chen et al. (2024),"260, 270"
+Speech,Question-response task,Temporal features,Motion / behavioural / device-sensor data,None reported,2,Sokół-Szawłowska et al. (2024); Chen et al. (2024),"260, 270"
+Speech,Spontaneous/conversational speech,Nonlinear acoustic features,None reported,Feature selection,2,Harimoorthy and Thangavelu (2021); Nasser and Mahmood (2021),"110, 111"
+Speech,Spontaneous/conversational speech,Phonatory features,None reported,Feature selection,2,Harimoorthy and Thangavelu (2021); Nasser and Mahmood (2021),"110, 111"
+Speech,Spontaneous/conversational speech,Prosodic features,None reported,Feature selection,2,Harimoorthy and Thangavelu (2021); Nasser and Mahmood (2021),"110, 111"
+Speech,Word repetition / isolated words,Mel-spectrograms,None reported,None reported,2,Quan et al. (2025); Suo et al. (2022),"194, 400"
+Speech,Articulation / diadochokinesis,MFCCs,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Speech,Articulation / diadochokinesis,MFCCs,None reported,None reported,1,Ain et al. (2026),430
+Speech,Articulation / diadochokinesis,Mel-spectrograms,None reported,Feature engineering / segmentation,1,Migliorelli et al. (2023),9
+Speech,Articulation / diadochokinesis,Nonlinear acoustic features,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Speech,Articulation / diadochokinesis,Phonatory features,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Speech,Articulation / diadochokinesis,Prosodic features,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Speech,Articulation / diadochokinesis,Spectral features,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Speech,Articulation / diadochokinesis,Temporal features,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Speech,Articulation / diadochokinesis,Wavelet representations,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Speech,Clinical/conversational interview,Chroma features,Textual / linguistic data,None reported,1,Wang et al. (2026),418
+Speech,Clinical/conversational interview,MFCCs,Textual / linguistic data,Representation transformation / projection,1,Zhou et al. (2025),252
+Speech,Clinical/conversational interview,Mel-spectrograms,Textual / linguistic data,None reported,1,Wang et al. (2026),418
+Speech,Clinical/conversational interview,Phonatory features,Behavioural descriptors,Feature selection,1,Cohen et al. (2023),23
+Speech,Clinical/conversational interview,Phonatory features,Textual / linguistic data,Feature selection,1,Cohen et al. (2023),23
+Speech,Clinical/conversational interview,Prosodic features,Behavioural descriptors,Feature selection,1,Cohen et al. (2023),23
+Speech,Clinical/conversational interview,Prosodic features,Textual / linguistic data,Feature selection,1,Cohen et al. (2023),23
+Speech,Clinical/conversational interview,Prosodic features,Textual / linguistic data,Representation transformation / projection,1,Zhou et al. (2025),252
+Speech,Clinical/conversational interview,Temporal features,Behavioural descriptors,Feature selection,1,Cohen et al. (2023),23
+Speech,Clinical/conversational interview,Temporal features,Textual / linguistic data,Feature selection,1,Cohen et al. (2023),23
+Speech,Clinical/conversational interview,Temporal features,Textual / linguistic data,Representation transformation / projection,1,Zhou et al. (2025),252
+Speech,Counting task,Linguistic features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Counting task,MFCCs,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Counting task,MFCCs,None reported,None reported,1,Aly et al. (2022),291
+Speech,Counting task,Mel-spectrograms,Clinical / assessment data,None reported,1,Chetupalli et al. (2023),264
+Speech,Counting task,Phonatory features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Counting task,Prosodic features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Counting task,Spectral features,None reported,None reported,1,Aly et al. (2022),291
+Speech,Counting task,Temporal features,None reported,None reported,1,Aly et al. (2022),291
+Speech,Emotion-related speech task,Chroma features,Demographic / contextual / lifestyle data,Feature selection,1,Loftness et al. (2024),367
+Speech,Emotion-related speech task,Chroma features,Motion / behavioural / device-sensor data,Feature selection,1,Loftness et al. (2024),367
+Speech,Emotion-related speech task,MFCCs,Demographic / contextual / lifestyle data,Feature selection,1,Loftness et al. (2024),367
+Speech,Emotion-related speech task,MFCCs,Imaging / video,Embedding extraction,1,Kim et al. (2025),281
+Speech,Emotion-related speech task,MFCCs,Motion / behavioural / device-sensor data,Feature selection,1,Loftness et al. (2024),367
+Speech,Emotion-related speech task,MFCCs,None reported,Dimensionality reduction,1,Uddin and Nilsson (2020),176
+Speech,Emotion-related speech task,MFCCs,None reported,Embedding extraction,1,Uddin and Nilsson (2020),176
+Speech,Emotion-related speech task,MFCCs,Other physiological / vital-sign data,Embedding extraction,1,Kim et al. (2025),281
+Speech,Emotion-related speech task,MFCCs,Physiological / electrophysiological signals,Embedding extraction,1,Kim et al. (2025),281
+Speech,Emotion-related speech task,Mel-spectrograms,None reported,None reported,1,Singh et al. (2022),10
+Speech,Emotion-related speech task,Spectral features,Demographic / contextual / lifestyle data,Feature selection,1,Loftness et al. (2024),367
+Speech,Emotion-related speech task,Spectral features,Motion / behavioural / device-sensor data,Feature selection,1,Loftness et al. (2024),367
+Speech,Emotion-related speech task,Temporal features,Demographic / contextual / lifestyle data,Feature selection,1,Loftness et al. (2024),367
+Speech,Emotion-related speech task,Temporal features,Imaging / video,Embedding extraction,1,Kim et al. (2025),281
+Speech,Emotion-related speech task,Temporal features,Motion / behavioural / device-sensor data,Feature selection,1,Loftness et al. (2024),367
+Speech,Emotion-related speech task,Temporal features,Other physiological / vital-sign data,Embedding extraction,1,Kim et al. (2025),281
+Speech,Emotion-related speech task,Temporal features,Physiological / electrophysiological signals,Embedding extraction,1,Kim et al. (2025),281
+Speech,Not reported,Chroma features,Imaging / video,None reported,1,Patil et al. (2024),192
+Speech,Not reported,MFCCs,Imaging / video,None reported,1,Patil et al. (2024),192
+Speech,Not reported,Spectral features,Imaging / video,None reported,1,Patil et al. (2024),192
+Speech,Not reported,Temporal features,Imaging / video,None reported,1,Patil et al. (2024),192
+Speech,Phrase recitation,Cochleagram representations,Clinical / assessment data,Data / representation augmentation,1,Ponomarchuk et al. (2022),308
+Speech,Phrase recitation,Deep embeddings,Clinical / assessment data,Data / representation augmentation,1,Ponomarchuk et al. (2022),308
+Speech,Phrase recitation,Mel-spectrograms,Clinical / assessment data,Data / representation augmentation,1,Ponomarchuk et al. (2022),308
+Speech,Picture description,Linguistic features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Picture description,MFCCs,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Picture description,Phonatory features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Picture description,Phonatory features,None reported,None reported,1,Blazquez-Folch et al. (2025),431
+Speech,Picture description,Prosodic features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Picture description,Prosodic features,None reported,None reported,1,Blazquez-Folch et al. (2025),431
+Speech,Picture description,Spectral features,None reported,None reported,1,Blazquez-Folch et al. (2025),431
+Speech,Picture description,Temporal features,None reported,None reported,1,Blazquez-Folch et al. (2025),431
+Speech,Question-response task,MFCCs,Demographic / contextual / lifestyle data,None reported,1,Sokół-Szawłowska et al. (2024),260
+Speech,Question-response task,MFCCs,Motion / behavioural / device-sensor data,None reported,1,Sokół-Szawłowska et al. (2024),260
+Speech,Question-response task,MFCCs,Respiratory / sleep physiological data,None reported,1,Sokół-Szawłowska et al. (2024),260
+Speech,Question-response task,Prosodic features,Behavioural descriptors,None reported,1,Chen et al. (2024),270
+Speech,Question-response task,Prosodic features,Clinical / assessment data,None reported,1,Chen et al. (2024),270
+Speech,Question-response task,Prosodic features,Demographic / contextual / lifestyle data,None reported,1,Sokół-Szawłowska et al. (2024),260
+Speech,Question-response task,Prosodic features,Respiratory / sleep physiological data,None reported,1,Sokół-Szawłowska et al. (2024),260
+Speech,Question-response task,Prosodic features,Textual / linguistic data,None reported,1,Chen et al. (2024),270
+Speech,Question-response task,Temporal features,Behavioural descriptors,None reported,1,Chen et al. (2024),270
+Speech,Question-response task,Temporal features,Clinical / assessment data,None reported,1,Chen et al. (2024),270
+Speech,Question-response task,Temporal features,Demographic / contextual / lifestyle data,None reported,1,Sokół-Szawłowska et al. (2024),260
+Speech,Question-response task,Temporal features,Respiratory / sleep physiological data,None reported,1,Sokół-Szawłowska et al. (2024),260
+Speech,Question-response task,Temporal features,Textual / linguistic data,None reported,1,Chen et al. (2024),270
+Speech,Reading / sentence production,Cepstral features,None reported,Feature selection,1,Costantini et al. (2022),131
+Speech,Reading / sentence production,Chroma features,None reported,None reported,1,Torghabeh et al. (2026),472
+Speech,Reading / sentence production,GTCCs,Clinical / assessment data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,GTCCs,Demographic / contextual / lifestyle data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,GTCCs,Motion / behavioural / device-sensor data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,GTCCs,None reported,None reported,1,Lauraitis et al. (2020),139
+Speech,Reading / sentence production,MFCCs,Clinical / assessment data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,MFCCs,Demographic / contextual / lifestyle data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,MFCCs,Motion / behavioural / device-sensor data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,MFCCs,None reported,Feature selection,1,Costantini et al. (2022),131
+Speech,Reading / sentence production,MFCCs,None reported,Representation transformation / projection,1,Santamaria et al. (2025),240
+Speech,Reading / sentence production,Mel-spectrograms,None reported,Feature selection,1,Costantini et al. (2022),131
+Speech,Reading / sentence production,Mel-spectrograms,None reported,None reported,1,Quan et al. (2025),194
+Speech,Reading / sentence production,Phonatory features,Behavioural descriptors,Feature selection,1,Cohen et al. (2023),23
+Speech,Reading / sentence production,Phonatory features,Motion / behavioural / device-sensor data,None reported,1,Imran et al. (2025),416
+Speech,Reading / sentence production,Phonatory features,None reported,Feature selection,1,Costantini et al. (2022),131
+Speech,Reading / sentence production,Phonatory features,None reported,None reported,1,Pratihar and Sankar (2025),228
+Speech,Reading / sentence production,Phonatory features,Textual / linguistic data,Feature selection,1,Cohen et al. (2023),23
+Speech,Reading / sentence production,Prosodic features,Behavioural descriptors,Feature selection,1,Cohen et al. (2023),23
+Speech,Reading / sentence production,Prosodic features,Clinical / assessment data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,Prosodic features,Demographic / contextual / lifestyle data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,Prosodic features,Motion / behavioural / device-sensor data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,Prosodic features,Motion / behavioural / device-sensor data,None reported,1,Imran et al. (2025),416
+Speech,Reading / sentence production,Prosodic features,None reported,Feature selection,1,Costantini et al. (2022),131
+Speech,Reading / sentence production,Prosodic features,Textual / linguistic data,Feature selection,1,Cohen et al. (2023),23
+Speech,Reading / sentence production,Spectral features,Clinical / assessment data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,Spectral features,Demographic / contextual / lifestyle data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,Spectral features,Motion / behavioural / device-sensor data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,Spectral features,None reported,Feature selection,1,Costantini et al. (2022),131
+Speech,Reading / sentence production,Spectrograms,Motion / behavioural / device-sensor data,None reported,1,Imran et al. (2025),416
+Speech,Reading / sentence production,Temporal features,Behavioural descriptors,Feature selection,1,Cohen et al. (2023),23
+Speech,Reading / sentence production,Temporal features,Motion / behavioural / device-sensor data,None reported,1,Imran et al. (2025),416
+Speech,Reading / sentence production,Temporal features,None reported,Feature selection,1,Costantini et al. (2022),131
+Speech,Reading / sentence production,Temporal features,None reported,None reported,1,Torghabeh et al. (2026),472
+Speech,Reading / sentence production,Temporal features,Textual / linguistic data,Feature selection,1,Cohen et al. (2023),23
+Speech,Reading / sentence production,Wavelet Scattering Transform coefficients,Clinical / assessment data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,Wavelet Scattering Transform coefficients,Demographic / contextual / lifestyle data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,Wavelet Scattering Transform coefficients,Motion / behavioural / device-sensor data,Feature selection,1,Lauraitis et al. (2020),18
+Speech,Reading / sentence production,Wavelet representations,None reported,None reported,1,Lauraitis et al. (2020),139
+Speech,Spontaneous/conversational speech,MFCCs,Other physiological / vital-sign data,None reported,1,Kim et al. (2021),257
+Speech,Spontaneous/conversational speech,Prosodic features,None reported,None reported,1,Wasserzug et al. (2023),142
+Speech,Spontaneous/conversational speech,Raw waveforms,Motion / behavioural / device-sensor data,Feature weighting,1,Wu et al. (2024),381
+Speech,Spontaneous/conversational speech,Raw waveforms,Other physiological / vital-sign data,Feature weighting,1,Wu et al. (2024),381
+Speech,Spontaneous/conversational speech,Spectral features,Other physiological / vital-sign data,None reported,1,Kim et al. (2021),257
+Speech,Spontaneous/conversational speech,Temporal features,Motion / behavioural / device-sensor data,Feature weighting,1,Wu et al. (2024),381
+Speech,Spontaneous/conversational speech,Temporal features,Other physiological / vital-sign data,Feature weighting,1,Wu et al. (2024),381
+Speech,Spontaneous/conversational speech,Temporal features,Other physiological / vital-sign data,None reported,1,Kim et al. (2021),257
+Speech,Structured speech production,Linguistic features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Structured speech production,MFCCs,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Structured speech production,MFCCs,Physiological / electrophysiological signals,None reported,1,Das et al. (2025),446
+Speech,Structured speech production,Phonatory features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Structured speech production,Prosodic features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Verbal fluency,Linguistic features,Demographic / contextual / lifestyle data,None reported,1,Huurne et al. (2023),365
+Speech,Verbal fluency,Linguistic features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Verbal fluency,MFCCs,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Verbal fluency,Phonatory features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Verbal fluency,Phonatory features,None reported,None reported,1,Blazquez-Folch et al. (2025),431
+Speech,Verbal fluency,Prosodic features,None reported,Feature selection,1,Yamada et al. (2023),19
+Speech,Verbal fluency,Prosodic features,None reported,None reported,1,Blazquez-Folch et al. (2025),431
+Speech,Verbal fluency,Spectral features,None reported,None reported,1,Blazquez-Folch et al. (2025),431
+Speech,Verbal fluency,Temporal features,Demographic / contextual / lifestyle data,None reported,1,Huurne et al. (2023),365
+Speech,Verbal fluency,Temporal features,None reported,None reported,1,Blazquez-Folch et al. (2025),431
+Speech,Verbal recall,Linguistic features,Clinical / assessment data,None reported,1,Possemis et al. (2024),374
+Speech,Verbal recall,Linguistic features,Demographic / contextual / lifestyle data,None reported,1,Possemis et al. (2024),374
+Speech,Word repetition / isolated words,LPC-derived cepstral coefficients,None reported,Feature fusion,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,LPC-derived cepstral coefficients,None reported,Feature selection,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,MFCCs,None reported,Feature fusion,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,MFCCs,None reported,Feature selection,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,MFCCs,None reported,None reported,1,Suo et al. (2022),400
+Speech,Word repetition / isolated words,Nonlinear acoustic features,None reported,Feature fusion,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Nonlinear acoustic features,None reported,Feature selection,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Phonatory features,None reported,Feature fusion,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Phonatory features,None reported,Feature selection,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Phonatory features,None reported,None reported,1,Suo et al. (2022),400
+Speech,Word repetition / isolated words,Prosodic features,None reported,Feature fusion,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Prosodic features,None reported,Feature selection,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Spectral features,None reported,Feature fusion,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Spectral features,None reported,Feature selection,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Spectral features,None reported,None reported,1,Suo et al. (2022),400
+Speech,Word repetition / isolated words,Spectrograms,None reported,None reported,1,Suo et al. (2022),400
+Speech,Word repetition / isolated words,Temporal features,None reported,Feature fusion,1,Amato et al. (2021),55
+Speech,Word repetition / isolated words,Temporal features,None reported,Feature selection,1,Amato et al. (2021),55
+Voice,Sustained phonation,Phonatory features,None reported,Feature selection,5,Khan et al. (2025); Harimoorthy and Thangavelu (2021); Nasser and Mahmood (2021); Costantini et al. (2022); Sajal et al. (2020),"59, 110, 111, 131, 363"
+Voice,Sustained phonation,Nonlinear acoustic features,None reported,Feature selection,4,Khan et al. (2025); Harimoorthy and Thangavelu (2021); Nasser and Mahmood (2021); Sajal et al. (2020),"59, 110, 111, 363"
+Voice,Sustained phonation,Prosodic features,None reported,Feature selection,4,Harimoorthy and Thangavelu (2021); Nasser and Mahmood (2021); Costantini et al. (2022); Sajal et al. (2020),"110, 111, 131, 363"
+Voice,Not reported,Nonlinear acoustic features,None reported,Feature selection,3,Anter et al. (2023); Saleh et al. (2024); Mishra et al. (2024),"37, 52, 292"
+Voice,Not reported,Phonatory features,None reported,Feature selection,3,Anter et al. (2023); Saleh et al. (2024); Mishra et al. (2024),"37, 52, 292"
+Voice,Sustained phonation,Phonatory features,None reported,None reported,3,Pratihar and Sankar (2025); Raza et al. (2021); Guo and Tao (2026),"228, 230, 471"
+Voice,Sustained phonation,MFCCs,None reported,None reported,2,Aly et al. (2022); Guo and Tao (2026),"291, 471"
+Voice,Sustained phonation,Nonlinear acoustic features,Demographic / contextual / lifestyle data,None reported,2,Zhang et al. (2020); Jeong et al. (2024),"60, 249"
+Voice,Sustained phonation,Nonlinear acoustic features,None reported,None reported,2,Raza et al. (2021); Guo and Tao (2026),"230, 471"
+Voice,Sustained phonation,Phonatory features,Demographic / contextual / lifestyle data,None reported,2,Zhang et al. (2020); Jeong et al. (2024),"60, 249"
+Voice,Sustained phonation,Prosodic features,Demographic / contextual / lifestyle data,None reported,2,Zhang et al. (2020); Jeong et al. (2024),"60, 249"
+Voice,Sustained phonation,Prosodic features,None reported,None reported,2,Pratihar and Sankar (2025); Guo and Tao (2026),"228, 471"
+Voice,Sustained phonation,Spectral features,None reported,None reported,2,Pratihar and Sankar (2025); Aly et al. (2022),"228, 291"
+Voice,Not reported,Chroma features,None reported,Feature selection,1,Pragadeeswaran and Kannimuthu (2025),235
+Voice,Not reported,Dysphonia-related biomarkers,None reported,Feature selection,1,Saleh et al. (2024),52
+Voice,Not reported,MFCCs,None reported,Feature selection,1,Pragadeeswaran and Kannimuthu (2025),235
+Voice,Not reported,Not reported,None reported,None reported,1,Altalbe and Javed (2023),304
+Voice,Not reported,Phonatory features,None reported,Feature weighting,1,Abirami and Karthikeyan (2023),157
+Voice,Not reported,Prosodic features,None reported,Feature selection,1,Mishra et al. (2024),292
+Voice,Not reported,Prosodic features,None reported,Feature weighting,1,Abirami and Karthikeyan (2023),157
+Voice,Not reported,Spectral features,None reported,Feature selection,1,Pragadeeswaran and Kannimuthu (2025),235
+Voice,Not reported,Spectral features,None reported,Feature weighting,1,Abirami and Karthikeyan (2023),157
+Voice,Not reported,Spectrograms,None reported,Representation transformation / projection,1,Majidinia el al. (2024),151
+Voice,Not reported,Temporal features,None reported,Feature selection,1,Pragadeeswaran and Kannimuthu (2025),235
+Voice,Not reported,Unspecified acoustic features,None reported,Feature selection,1,Hamad et al. (2025),13
+Voice,Not reported,Wavelet representations,None reported,Feature selection,1,Pragadeeswaran and Kannimuthu (2025),235
+Voice,Sustained phonation,Cepstral features,None reported,Feature selection,1,Costantini et al. (2022),131
+Voice,Sustained phonation,Deep embeddings,None reported,Dimensionality reduction,1,Junior et al. (2026),445
+Voice,Sustained phonation,Dysphonia-related biomarkers,None reported,Feature selection,1,Khan et al. (2025),59
+Voice,Sustained phonation,Dysphonia-related biomarkers,None reported,None reported,1,Raza et al. (2021),230
+Voice,Sustained phonation,MFCCs,Demographic / contextual / lifestyle data,Feature selection,1,Carrón et al. (2021),21
+Voice,Sustained phonation,MFCCs,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Voice,Sustained phonation,MFCCs,Imaging / video,None reported,1,Jayachitra et al. (2021),2
+Voice,Sustained phonation,MFCCs,None reported,Feature engineering / segmentation,1,Guo et al. (2025),161
+Voice,Sustained phonation,MFCCs,None reported,Feature selection,1,Costantini et al. (2022),131
+Voice,Sustained phonation,MFCCs,None reported,Representation transformation / projection,1,Santamaria et al. (2025),240
+Voice,Sustained phonation,Mel-spectrograms,None reported,Feature selection,1,Costantini et al. (2022),131
+Voice,Sustained phonation,Mel-spectrograms,None reported,None reported,1,Quan et al. (2025),194
+Voice,Sustained phonation,Mel-spectrograms,Physiological / electrophysiological signals,Embedding extraction,1,Muhammad and Alhussein (2021),121
+Voice,Sustained phonation,Nonlinear acoustic features,Demographic / contextual / lifestyle data,Feature selection,1,Carrón et al. (2021),21
+Voice,Sustained phonation,Nonlinear acoustic features,None reported,Dimensionality reduction,1,Junior et al. (2026),445
+Voice,Sustained phonation,Phonatory features,Demographic / contextual / lifestyle data,Feature selection,1,Carrón et al. (2021),21
+Voice,Sustained phonation,Phonatory features,None reported,Dimensionality reduction,1,Junior et al. (2026),445
+Voice,Sustained phonation,Spectral features,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Voice,Sustained phonation,Spectral features,None reported,Feature selection,1,Costantini et al. (2022),131
+Voice,Sustained phonation,Spectrograms,Physiological / electrophysiological signals,Embedding extraction,1,Muhammad and Alhussein (2021),121
+Voice,Sustained phonation,Temporal features,Demographic / contextual / lifestyle data,Feature selection,1,Carrón et al. (2021),21
+Voice,Sustained phonation,Temporal features,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249
+Voice,Sustained phonation,Temporal features,None reported,Feature selection,1,Costantini et al. (2022),131
+Voice,Sustained phonation,Temporal features,None reported,None reported,1,Aly et al. (2022),291
+Voice,Sustained phonation,Wavelet representations,Demographic / contextual / lifestyle data,None reported,1,Jeong et al. (2024),249

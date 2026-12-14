@@ -1,0 +1,56 @@
+﻿Dimension,Category,n,%,Denominator,Study IDs
+Privacy mechanism,Local signal processing and inference,25,27.173913043478258,92,"32, 52, 59, 123, 151, 154, 165, 191, 197, 211, 222, 232, 266, 281, 295, 304, 328, 359, 381, 382, 398, 402, 431, 444, 445"
+Privacy mechanism,Local model training,6,6.521739130434782,92,"178, 191, 192, 194, 228, 271"
+Privacy mechanism,Raw-data avoidance,16,17.391304347826086,92,"178, 191, 192, 194, 222, 228, 271, 295, 304, 305, 328, 382, 398, 402, 431, 444"
+Privacy mechanism,Federated privacy mechanisms,11,11.956521739130435,92,"178, 191, 192, 194, 228, 271, 295, 304, 305, 398, 402"
+Privacy mechanism,De-identification,10,10.869565217391305,92,"11, 32, 142, 292, 304, 305, 312, 359, 381, 445"
+Privacy mechanism,Access control and authentication,7,7.608695652173914,92,"9, 21, 142, 235, 257, 292, 359"
+Privacy mechanism,Encryption and secure communication,3,3.260869565217391,92,"11, 305, 359"
+Privacy mechanism,Secure storage,4,4.3478260869565215,92,"9, 292, 359, 445"
+Privacy mechanism,Data minimisation and retention,10,10.869565217391305,92,"11, 123, 154, 240, 260, 266, 292, 305, 308, 359"
+Privacy mechanism,Content filtering,2,2.1739130434782608,92,"381, 382"
+Privacy mechanism,Blockchain-based security,1,1.0869565217391304,92,305
+Privacy mechanism,Not reported,50,54.347826086956516,92,"2, 10, 13, 18, 19, 23, 37, 51, 55, 57, 60, 77, 78, 110, 111, 121, 131, 138, 139, 157, 161, 162, 172, 176, 177, 230, 234, 249, 252, 264, 270, 278, 279, 291, 320, 336, 363, 365, 367, 374, 380, 394, 400, 403, 416, 418, 430, 446, 471, 472"
+Detailed privacy mechanism,Access control,5,5.434782608695652,92,"21, 142, 257, 292, 359"
+Detailed privacy mechanism,Authentication,7,7.608695652173914,92,"9, 21, 142, 235, 257, 292, 359"
+Detailed privacy mechanism,Blockchain-based security,1,1.0869565217391304,92,305
+Detailed privacy mechanism,Content filtering,2,2.1739130434782608,92,"381, 382"
+Detailed privacy mechanism,Data minimisation,4,4.3478260869565215,92,"11, 123, 154, 308"
+Detailed privacy mechanism,Data minimisation and retention,3,3.260869565217391,92,"240, 260, 266"
+Detailed privacy mechanism,Data retention management,2,2.1739130434782608,92,"305, 359"
+Detailed privacy mechanism,De-identification,10,10.869565217391305,92,"11, 32, 142, 292, 304, 305, 312, 359, 381, 445"
+Detailed privacy mechanism,Encryption,2,2.1739130434782608,92,"305, 359"
+Detailed privacy mechanism,Federated aggregation,6,6.521739130434782,92,"178, 191, 228, 271, 398, 402"
+Detailed privacy mechanism,Federated privacy mechanisms,1,1.0869565217391304,92,192
+Detailed privacy mechanism,Local data deletion,1,1.0869565217391304,92,292
+Detailed privacy mechanism,Local inference,1,1.0869565217391304,92,222
+Detailed privacy mechanism,Local model training,6,6.521739130434782,92,"178, 191, 192, 194, 228, 271"
+Detailed privacy mechanism,Local processing,25,27.173913043478258,92,"32, 52, 59, 123, 151, 154, 165, 191, 197, 211, 222, 232, 266, 281, 295, 304, 328, 359, 381, 382, 398, 402, 431, 444, 445"
+Detailed privacy mechanism,Model parameter exchange,10,10.869565217391305,92,"178, 191, 194, 228, 271, 295, 304, 305, 398, 402"
+Detailed privacy mechanism,Not reported,50,54.347826086956516,92,"2, 10, 13, 18, 19, 23, 37, 51, 55, 57, 60, 77, 78, 110, 111, 121, 131, 138, 139, 157, 161, 162, 172, 176, 177, 230, 234, 249, 252, 264, 270, 278, 279, 291, 320, 336, 363, 365, 367, 374, 380, 394, 400, 403, 416, 418, 430, 446, 471, 472"
+Detailed privacy mechanism,Raw-data avoidance,1,1.0869565217391304,92,192
+Detailed privacy mechanism,Raw-data avoidance (Zero raw-data sharing),15,16.304347826086957,92,"178, 191, 194, 222, 228, 271, 295, 304, 305, 328, 382, 398, 402, 431, 444"
+Detailed privacy mechanism,Secure communication (TLS/SSL),1,1.0869565217391304,92,11
+Detailed privacy mechanism,Secure storage,4,4.3478260869565215,92,"9, 292, 359, 445"
+Deployment strategy,Edge–Cloud,12,13.043478260869565,92,"52, 111, 121, 154, 230, 257, 266, 359, 381, 394, 444, 445"
+Deployment strategy,Cloud,31,33.69565217391305,92,"2, 9, 11, 19, 21, 23, 37, 51, 57, 60, 78, 110, 142, 157, 161, 162, 172, 234, 240, 252, 260, 264, 270, 278, 279, 292, 308, 312, 363, 365, 374"
+Deployment strategy,Edge,30,32.608695652173914,92,"18, 32, 55, 59, 77, 123, 138, 139, 151, 165, 176, 177, 197, 211, 222, 235, 249, 281, 291, 320, 328, 336, 380, 382, 400, 416, 418, 430, 471, 472"
+Deployment strategy,Edge–Fog–Cloud,1,1.0869565217391304,92,10
+Deployment strategy,Federated Edge,12,13.043478260869565,92,"178, 191, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431"
+Deployment strategy,Local,6,6.521739130434782,92,"13, 131, 232, 367, 403, 446"
+Infrastructure type,Mobile device,54,58.69565217391305,92,"9, 10, 11, 18, 19, 21, 23, 37, 51, 55, 57, 60, 77, 78, 110, 111, 131, 138, 139, 142, 154, 157, 161, 162, 165, 178, 191, 232, 234, 240, 249, 252, 257, 260, 264, 266, 270, 278, 279, 291, 292, 308, 312, 328, 359, 363, 365, 367, 374, 394, 430, 431, 445, 472"
+Infrastructure type,Local workstation,39,42.391304347826086,92,"9, 11, 13, 18, 37, 55, 59, 77, 78, 139, 176, 191, 194, 211, 232, 234, 249, 252, 260, 279, 281, 292, 295, 305, 308, 312, 320, 336, 359, 381, 398, 400, 403, 416, 418, 444, 445, 446, 471"
+Infrastructure type,Cloud server,38,41.30434782608695,92,"2, 9, 10, 11, 19, 23, 37, 51, 52, 57, 60, 78, 110, 111, 121, 142, 157, 162, 177, 191, 230, 234, 240, 252, 260, 266, 270, 278, 279, 292, 304, 312, 359, 363, 381, 402, 445, 472"
+Infrastructure type,Server,13,14.130434782608695,92,"21, 154, 161, 172, 178, 192, 257, 260, 266, 308, 365, 374, 394"
+Infrastructure type,Edge device,24,26.08695652173913,92,"52, 59, 121, 123, 151, 165, 176, 177, 178, 192, 197, 211, 222, 230, 232, 235, 266, 281, 320, 380, 402, 416, 444, 445"
+Infrastructure type,Wearable device,17,18.478260869565215,92,"32, 110, 123, 172, 178, 257, 260, 266, 270, 281, 336, 381, 382, 394, 400, 430, 444"
+Infrastructure type,Smart sensor,9,9.782608695652174,92,"121, 162, 165, 177, 235, 279, 291, 403, 430"
+Infrastructure type,Audio device,11,11.956521739130435,92,"10, 23, 37, 52, 78, 121, 165, 197, 222, 232, 416"
+Infrastructure type,Not reported,2,2.1739130434782608,92,"228, 271"
+Deployment maturity,Concept validation,43,46.73913043478261,92,"2, 10, 13, 37, 52, 55, 57, 77, 110, 121, 131, 138, 157, 176, 177, 178, 192, 194, 228, 230, 234, 235, 249, 264, 271, 278, 279, 291, 295, 304, 305, 336, 380, 398, 402, 418, 430, 431, 444, 445, 446, 471, 472"
+Deployment maturity,Functional prototype,28,30.434782608695656,92,"18, 19, 21, 51, 59, 78, 111, 123, 151, 162, 172, 191, 197, 211, 222, 232, 252, 257, 281, 320, 328, 359, 363, 382, 394, 400, 403, 416"
+Deployment maturity,Pilot deployment,21,22.82608695652174,92,"9, 11, 23, 32, 60, 139, 142, 154, 161, 165, 240, 260, 266, 270, 292, 308, 312, 365, 367, 374, 381"
+Real-time capability,"Claimed, not demonstrated",31,33.69565217391305,92,"2, 9, 10, 23, 32, 51, 57, 77, 78, 110, 121, 131, 138, 162, 165, 172, 192, 197, 222, 230, 232, 257, 264, 271, 278, 279, 291, 359, 363, 430, 445"
+Real-time capability,Computational real-time demonstrated,27,29.347826086956523,92,"11, 13, 37, 52, 55, 59, 60, 123, 151, 157, 176, 177, 191, 211, 235, 281, 292, 295, 312, 320, 382, 402, 416, 418, 444, 446, 471"
+Real-time capability,Operational real-time demonstrated,1,1.0869565217391304,92,266
+Real-time capability,Not reported,33,35.869565217391305,92,"18, 19, 21, 111, 139, 142, 154, 161, 178, 194, 228, 234, 240, 249, 252, 260, 270, 304, 305, 308, 328, 336, 365, 367, 374, 380, 381, 394, 398, 400, 403, 431, 472"

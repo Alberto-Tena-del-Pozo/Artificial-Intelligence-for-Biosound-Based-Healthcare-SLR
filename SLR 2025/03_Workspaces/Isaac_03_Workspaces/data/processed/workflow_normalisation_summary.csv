@@ -1,0 +1,49 @@
+﻿Operation RAW,Computational operation,Normalisation status,n
+alert generation,Alert generation,Canonical descriptor,14
+Biosignal acquisition,Biosound acquisition,Descriptor normalised,1
+Biosound aqcuisition,Biosound acquisition,Descriptor normalised,1
+biosignal acquisition,Biosound acquisition,Descriptor normalised,16
+biosound acquisition,Biosound acquisition,Canonical descriptor,51
+classification,Classification,Canonical descriptor,5
+data acquisition,Data acquisition,Canonical descriptor,14
+data analysis,Data analysis,Canonical descriptor,1
+data augmentation,Data augmentation,Canonical descriptor,4
+data integration,Data integration,Canonical descriptor,1
+data management,Data management,Canonical descriptor,4
+data preprocessing,Data preprocessing,Canonical descriptor,3
+biosignal storage,Data storage,Descriptor normalised,1
+data storage,Data storage,Canonical descriptor,32
+decision fusion,Decision fusion,Canonical descriptor,7
+decision making,Decision making,Canonical descriptor,3
+local decision making,Decision making,Descriptor normalised,1
+decision support,Decision support,Canonical descriptor,1
+event counting,Event counting,Canonical descriptor,1
+event detection,Event detection,Canonical descriptor,1
+explainability analysis,Explainability analysis,Canonical descriptor,1
+feature extraction,Feature extraction,Canonical descriptor,44
+feature selection,Feature selection,Canonical descriptor,13
+feature transformation,Feature transformation,Canonical descriptor,6
+model aggregation,Model aggregation,Canonical descriptor,12
+model compression,Model compression,Canonical descriptor,3
+model evaluation,Model evaluation,Canonical descriptor,5
+model testing,Model evaluation,Descriptor normalised,1
+model validation,Model evaluation,Descriptor normalised,1
+model inference,Model inference,Canonical descriptor,69
+model optimisation,Model optimisation,Canonical descriptor,3
+model storage,Model storage,Canonical descriptor,1
+model synchronisation,Model synchronisation,Canonical descriptor,11
+model training,Model training,Canonical descriptor,51
+model updating,Model updating,Canonical descriptor,11
+monitoring,Monitoring,Canonical descriptor,1
+multimodal fusion,Multimodal fusion,Canonical descriptor,3
+performance evaluation,Performance evaluation,Canonical descriptor,18
+result generation,Result generation,Canonical descriptor,20
+severity assessment,Severity assessment,Canonical descriptor,2
+signal preprocessing,Signal preprocessing,Canonical descriptor,35
+signal processing,Signal processing,Canonical descriptor,6
+signal quality assessment,Signal quality assessment,Canonical descriptor,2
+signal segmentation,Signal segmentation,Canonical descriptor,1
+speech-to-text transcription,Speech-to-text transcription,Canonical descriptor,4
+statistical analysis,Statistical analysis,Canonical descriptor,2
+visualisation,Visualisation,Canonical descriptor,16
+visualization,Visualisation,Descriptor normalised,3

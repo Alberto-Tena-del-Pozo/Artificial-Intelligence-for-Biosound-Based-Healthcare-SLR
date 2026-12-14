@@ -1,0 +1,93 @@
+﻿Study ID,Real-time capability standardized,Architectural deployment strategy standardized
+2,"Claimed, not demonstrated",Cloud
+9,"Claimed, not demonstrated",Cloud
+10,"Claimed, not demonstrated",Edge–Fog–Cloud
+11,Computational real-time demonstrated,Cloud
+13,Computational real-time demonstrated,Local
+18,Not reported,Edge
+19,Not reported,Cloud
+21,Not reported,Cloud
+23,"Claimed, not demonstrated",Cloud
+32,"Claimed, not demonstrated",Edge
+37,Computational real-time demonstrated,Cloud
+51,"Claimed, not demonstrated",Cloud
+52,Computational real-time demonstrated,Edge–Cloud
+55,Computational real-time demonstrated,Edge
+57,"Claimed, not demonstrated",Cloud
+59,Computational real-time demonstrated,Edge
+60,Computational real-time demonstrated,Cloud
+77,"Claimed, not demonstrated",Edge
+78,"Claimed, not demonstrated",Cloud
+110,"Claimed, not demonstrated",Cloud
+111,Not reported,Edge–Cloud
+121,"Claimed, not demonstrated",Edge–Cloud
+123,Computational real-time demonstrated,Edge
+131,"Claimed, not demonstrated",Local
+138,"Claimed, not demonstrated",Edge
+139,Not reported,Edge
+142,Not reported,Cloud
+151,Computational real-time demonstrated,Edge
+154,Not reported,Edge–Cloud
+157,Computational real-time demonstrated,Cloud
+161,Not reported,Cloud
+162,"Claimed, not demonstrated",Cloud
+165,"Claimed, not demonstrated",Edge
+172,"Claimed, not demonstrated",Cloud
+176,Computational real-time demonstrated,Edge
+177,Computational real-time demonstrated,Edge
+178,Not reported,Federated Edge
+191,Computational real-time demonstrated,Federated Edge
+192,"Claimed, not demonstrated",Federated Edge
+194,Not reported,Federated Edge
+197,"Claimed, not demonstrated",Edge
+211,Computational real-time demonstrated,Edge
+222,"Claimed, not demonstrated",Edge
+228,Not reported,Federated Edge
+230,"Claimed, not demonstrated",Edge–Cloud
+232,"Claimed, not demonstrated",Local
+234,Not reported,Cloud
+235,Computational real-time demonstrated,Edge
+240,Not reported,Cloud
+249,Not reported,Edge
+252,Not reported,Cloud
+257,"Claimed, not demonstrated",Edge–Cloud
+260,Not reported,Cloud
+264,"Claimed, not demonstrated",Cloud
+266,Operational real-time demonstrated,Edge–Cloud
+270,Not reported,Cloud
+271,"Claimed, not demonstrated",Federated Edge
+278,"Claimed, not demonstrated",Cloud
+279,"Claimed, not demonstrated",Cloud
+281,Computational real-time demonstrated,Edge
+291,"Claimed, not demonstrated",Edge
+292,Computational real-time demonstrated,Cloud
+295,Computational real-time demonstrated,Federated Edge
+304,Not reported,Federated Edge
+305,Not reported,Federated Edge
+308,Not reported,Cloud
+312,Computational real-time demonstrated,Cloud
+320,Computational real-time demonstrated,Edge
+328,Not reported,Edge
+336,Not reported,Edge
+359,"Claimed, not demonstrated",Edge–Cloud
+363,"Claimed, not demonstrated",Cloud
+365,Not reported,Cloud
+367,Not reported,Local
+374,Not reported,Cloud
+380,Not reported,Edge
+381,Not reported,Edge–Cloud
+382,Computational real-time demonstrated,Edge
+394,Not reported,Edge–Cloud
+398,Not reported,Federated Edge
+400,Not reported,Edge
+402,Computational real-time demonstrated,Federated Edge
+403,Not reported,Local
+416,Computational real-time demonstrated,Edge
+418,Computational real-time demonstrated,Edge
+430,"Claimed, not demonstrated",Edge
+431,Not reported,Federated Edge
+444,Computational real-time demonstrated,Edge–Cloud
+445,"Claimed, not demonstrated",Edge–Cloud
+446,Computational real-time demonstrated,Local
+471,Computational real-time demonstrated,Edge
+472,Not reported,Edge

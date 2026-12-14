@@ -1,0 +1,229 @@
+﻿Deployment maturity,Architectural deployment strategy,Analytical dimension,Representation,Category,Group studies,Studies reporting category,Percentage within group,Percentage of corpus,Study IDs,Integrity status
+Concept validation,Cloud,Clinical / healthcare domains,Multi-label,Neurological disorders,9,3,33.33333333333333,3.260869565217391,"37, 110, 157",PASS
+Concept validation,Cloud,Clinical / healthcare domains,Multi-label,Respiratory disorders,9,4,44.44444444444444,4.3478260869565215,"2, 57, 234, 264",PASS
+Concept validation,Cloud,Clinical / healthcare domains,Multi-label,Sleep-related disorders,9,2,22.22222222222222,2.1739130434782608,"278, 279",PASS
+Concept validation,Cloud,Targeted disorders,Multi-label,COVID-19,9,4,44.44444444444444,4.3478260869565215,"2, 57, 234, 264",PASS
+Concept validation,Cloud,Targeted disorders,Multi-label,Nocturnal sleep sounds,9,1,11.11111111111111,1.0869565217391304,278,PASS
+Concept validation,Cloud,Targeted disorders,Multi-label,Parkinson’s disease,9,3,33.33333333333333,3.260869565217391,"37, 110, 157",PASS
+Concept validation,Cloud,Targeted disorders,Multi-label,Snoring,9,1,11.11111111111111,1.0869565217391304,279,PASS
+Concept validation,Cloud,Biosound modalities,Multi-label,Breathing sounds,9,4,44.44444444444444,4.3478260869565215,"2, 57, 234, 264",PASS
+Concept validation,Cloud,Biosound modalities,Multi-label,Cough,9,3,33.33333333333333,3.260869565217391,"2, 57, 264",PASS
+Concept validation,Cloud,Biosound modalities,Multi-label,Non-speech sounds,9,1,11.11111111111111,1.0869565217391304,278,PASS
+Concept validation,Cloud,Biosound modalities,Multi-label,Snoring sounds,9,1,11.11111111111111,1.0869565217391304,279,PASS
+Concept validation,Cloud,Biosound modalities,Multi-label,Speech,9,2,22.22222222222222,2.1739130434782608,"110, 264",PASS
+Concept validation,Cloud,Biosound modalities,Multi-label,Voice,9,4,44.44444444444444,4.3478260869565215,"2, 37, 110, 157",PASS
+Concept validation,Cloud,Real-time capability,Single-label,"Claimed, not demonstrated",9,6,66.66666666666666,6.521739130434782,"2, 57, 110, 264, 278, 279",PASS
+Concept validation,Cloud,Real-time capability,Single-label,Computational real-time demonstrated,9,2,22.22222222222222,2.1739130434782608,"37, 157",PASS
+Concept validation,Cloud,Real-time capability,Single-label,Not reported,9,1,11.11111111111111,1.0869565217391304,234,PASS
+Concept validation,Edge,Clinical / healthcare domains,Multi-label,Mental health,14,1,7.142857142857142,1.0869565217391304,418,PASS
+Concept validation,Edge,Clinical / healthcare domains,Multi-label,Neurological disorders,14,5,35.714285714285715,5.434782608695652,"55, 235, 249, 471, 472",PASS
+Concept validation,Edge,Clinical / healthcare domains,Multi-label,Other disorders / healthcare applications,14,1,7.142857142857142,1.0869565217391304,176,PASS
+Concept validation,Edge,Clinical / healthcare domains,Multi-label,Respiratory disorders,14,5,35.714285714285715,5.434782608695652,"77, 138, 177, 291, 380",PASS
+Concept validation,Edge,Clinical / healthcare domains,Multi-label,Sleep-related disorders,14,1,7.142857142857142,1.0869565217391304,336,PASS
+Concept validation,Edge,Clinical / healthcare domains,Multi-label,Speech/voice and communication disorders,14,1,7.142857142857142,1.0869565217391304,430,PASS
+Concept validation,Edge,Targeted disorders,Multi-label,Adventitious respiratory sounds,14,1,7.142857142857142,1.0869565217391304,380,PASS
+Concept validation,Edge,Targeted disorders,Multi-label,Asthma,14,1,7.142857142857142,1.0869565217391304,177,PASS
+Concept validation,Edge,Targeted disorders,Multi-label,Central sleep apnoea,14,1,7.142857142857142,1.0869565217391304,336,PASS
+Concept validation,Edge,Targeted disorders,Multi-label,COVID-19,14,3,21.428571428571427,3.260869565217391,"77, 138, 291",PASS
+Concept validation,Edge,Targeted disorders,Multi-label,Depression,14,1,7.142857142857142,1.0869565217391304,418,PASS
+Concept validation,Edge,Targeted disorders,Multi-label,Dysarthria,14,1,7.142857142857142,1.0869565217391304,430,PASS
+Concept validation,Edge,Targeted disorders,Multi-label,Emotion recognition,14,1,7.142857142857142,1.0869565217391304,176,PASS
+Concept validation,Edge,Targeted disorders,Multi-label,Obstructive sleep apnoea,14,1,7.142857142857142,1.0869565217391304,336,PASS
+Concept validation,Edge,Targeted disorders,Multi-label,Parkinson’s disease,14,5,35.714285714285715,5.434782608695652,"55, 235, 249, 471, 472",PASS
+Concept validation,Edge,Biosound modalities,Multi-label,Breathing sounds,14,3,21.428571428571427,3.260869565217391,"138, 291, 336",PASS
+Concept validation,Edge,Biosound modalities,Multi-label,Cough,14,2,14.285714285714285,2.1739130434782608,"77, 291",PASS
+Concept validation,Edge,Biosound modalities,Multi-label,Respiratory sounds,14,2,14.285714285714285,2.1739130434782608,"177, 380",PASS
+Concept validation,Edge,Biosound modalities,Multi-label,Speech,14,7,50.0,7.608695652173914,"55, 176, 249, 291, 418, 430, 472",PASS
+Concept validation,Edge,Biosound modalities,Multi-label,Voice,14,4,28.57142857142857,4.3478260869565215,"235, 249, 291, 471",PASS
+Concept validation,Edge,Real-time capability,Single-label,"Claimed, not demonstrated",14,4,28.57142857142857,4.3478260869565215,"77, 138, 291, 430",PASS
+Concept validation,Edge,Real-time capability,Single-label,Computational real-time demonstrated,14,6,42.857142857142854,6.521739130434782,"55, 176, 177, 235, 418, 471",PASS
+Concept validation,Edge,Real-time capability,Single-label,Not reported,14,4,28.57142857142857,4.3478260869565215,"249, 336, 380, 472",PASS
+Concept validation,Edge–Cloud,Clinical / healthcare domains,Multi-label,Neurological disorders,5,3,60.0,3.260869565217391,"52, 230, 445",PASS
+Concept validation,Edge–Cloud,Clinical / healthcare domains,Multi-label,Respiratory disorders,5,1,20.0,1.0869565217391304,444,PASS
+Concept validation,Edge–Cloud,Clinical / healthcare domains,Multi-label,Speech/voice and communication disorders,5,1,20.0,1.0869565217391304,121,PASS
+Concept validation,Edge–Cloud,Targeted disorders,Multi-label,Parkinson’s disease,5,3,60.0,3.260869565217391,"52, 230, 445",PASS
+Concept validation,Edge–Cloud,Targeted disorders,Multi-label,Pneumonia,5,1,20.0,1.0869565217391304,444,PASS
+Concept validation,Edge–Cloud,Targeted disorders,Multi-label,Voice pathology,5,1,20.0,1.0869565217391304,121,PASS
+Concept validation,Edge–Cloud,Biosound modalities,Multi-label,Cough,5,1,20.0,1.0869565217391304,444,PASS
+Concept validation,Edge–Cloud,Biosound modalities,Multi-label,Voice,5,4,80.0,4.3478260869565215,"52, 121, 230, 445",PASS
+Concept validation,Edge–Cloud,Real-time capability,Single-label,"Claimed, not demonstrated",5,3,60.0,3.260869565217391,"121, 230, 445",PASS
+Concept validation,Edge–Cloud,Real-time capability,Single-label,Computational real-time demonstrated,5,2,40.0,2.1739130434782608,"52, 444",PASS
+Concept validation,Edge–Fog–Cloud,Clinical / healthcare domains,Multi-label,Mental health,1,1,100.0,1.0869565217391304,10,PASS
+Concept validation,Edge–Fog–Cloud,Targeted disorders,Multi-label,Stress,1,1,100.0,1.0869565217391304,10,PASS
+Concept validation,Edge–Fog–Cloud,Biosound modalities,Multi-label,Speech,1,1,100.0,1.0869565217391304,10,PASS
+Concept validation,Edge–Fog–Cloud,Real-time capability,Single-label,"Claimed, not demonstrated",1,1,100.0,1.0869565217391304,10,PASS
+Concept validation,Federated Edge,Clinical / healthcare domains,Multi-label,Cardiovascular disorders,11,1,9.090909090909092,1.0869565217391304,398,PASS
+Concept validation,Federated Edge,Clinical / healthcare domains,Multi-label,Mental health,11,1,9.090909090909092,1.0869565217391304,192,PASS
+Concept validation,Federated Edge,Clinical / healthcare domains,Multi-label,Neurological disorders,11,4,36.36363636363637,4.3478260869565215,"194, 228, 304, 431",PASS
+Concept validation,Federated Edge,Clinical / healthcare domains,Multi-label,Respiratory disorders,11,5,45.45454545454545,5.434782608695652,"178, 295, 305, 398, 402",PASS
+Concept validation,Federated Edge,Clinical / healthcare domains,Multi-label,Sleep-related disorders,11,1,9.090909090909092,1.0869565217391304,271,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Alzheimer’s disease,11,1,9.090909090909092,1.0869565217391304,431,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Asthma,11,2,18.181818181818183,2.1739130434782608,"178, 398",PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Bronchiectasis,11,1,9.090909090909092,1.0869565217391304,178,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Bronchiolitis,11,1,9.090909090909092,1.0869565217391304,178,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Bronchitis,11,1,9.090909090909092,1.0869565217391304,398,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Chronic obstructive pulmonary disease,11,4,36.36363636363637,4.3478260869565215,"178, 295, 398, 402",PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,COVID-19,11,1,9.090909090909092,1.0869565217391304,305,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Depression,11,1,9.090909090909092,1.0869565217391304,192,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Heart failure,11,1,9.090909090909092,1.0869565217391304,398,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Lower respiratory tract infection,11,1,9.090909090909092,1.0869565217391304,178,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Mild cognitive impairment,11,1,9.090909090909092,1.0869565217391304,431,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Parkinson’s disease,11,3,27.27272727272727,3.260869565217391,"194, 228, 304",PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Pneumonia,11,2,18.181818181818183,2.1739130434782608,"178, 398",PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Sleep staging,11,1,9.090909090909092,1.0869565217391304,271,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Sleep-disordered breathing,11,1,9.090909090909092,1.0869565217391304,271,PASS
+Concept validation,Federated Edge,Targeted disorders,Multi-label,Upper respiratory tract infection,11,1,9.090909090909092,1.0869565217391304,178,PASS
+Concept validation,Federated Edge,Biosound modalities,Multi-label,Cough,11,1,9.090909090909092,1.0869565217391304,305,PASS
+Concept validation,Federated Edge,Biosound modalities,Multi-label,Respiratory sounds,11,4,36.36363636363637,4.3478260869565215,"178, 295, 398, 402",PASS
+Concept validation,Federated Edge,Biosound modalities,Multi-label,Snoring sounds,11,1,9.090909090909092,1.0869565217391304,271,PASS
+Concept validation,Federated Edge,Biosound modalities,Multi-label,Speech,11,4,36.36363636363637,4.3478260869565215,"192, 194, 228, 431",PASS
+Concept validation,Federated Edge,Biosound modalities,Multi-label,Voice,11,3,27.27272727272727,3.260869565217391,"194, 228, 304",PASS
+Concept validation,Federated Edge,Real-time capability,Single-label,"Claimed, not demonstrated",11,2,18.181818181818183,2.1739130434782608,"192, 271",PASS
+Concept validation,Federated Edge,Real-time capability,Single-label,Computational real-time demonstrated,11,2,18.181818181818183,2.1739130434782608,"295, 402",PASS
+Concept validation,Federated Edge,Real-time capability,Single-label,Not reported,11,7,63.63636363636363,7.608695652173914,"178, 194, 228, 304, 305, 398, 431",PASS
+Concept validation,Local,Clinical / healthcare domains,Multi-label,Neurological disorders,3,1,33.33333333333333,1.0869565217391304,13,PASS
+Concept validation,Local,Clinical / healthcare domains,Multi-label,Other disorders / healthcare applications,3,1,33.33333333333333,1.0869565217391304,446,PASS
+Concept validation,Local,Clinical / healthcare domains,Multi-label,Respiratory disorders,3,1,33.33333333333333,1.0869565217391304,131,PASS
+Concept validation,Local,Clinical / healthcare domains,Multi-label,Speech/voice and communication disorders,3,1,33.33333333333333,1.0869565217391304,446,PASS
+Concept validation,Local,Targeted disorders,Multi-label,Assistive communication,3,1,33.33333333333333,1.0869565217391304,446,PASS
+Concept validation,Local,Targeted disorders,Multi-label,COVID-19,3,1,33.33333333333333,1.0869565217391304,131,PASS
+Concept validation,Local,Targeted disorders,Multi-label,Parkinson’s disease,3,1,33.33333333333333,1.0869565217391304,13,PASS
+Concept validation,Local,Targeted disorders,Multi-label,Speech impairment,3,1,33.33333333333333,1.0869565217391304,446,PASS
+Concept validation,Local,Biosound modalities,Multi-label,Cough,3,1,33.33333333333333,1.0869565217391304,131,PASS
+Concept validation,Local,Biosound modalities,Multi-label,Speech,3,2,66.66666666666666,2.1739130434782608,"131, 446",PASS
+Concept validation,Local,Biosound modalities,Multi-label,Voice,3,2,66.66666666666666,2.1739130434782608,"13, 131",PASS
+Concept validation,Local,Real-time capability,Single-label,"Claimed, not demonstrated",3,1,33.33333333333333,1.0869565217391304,131,PASS
+Concept validation,Local,Real-time capability,Single-label,Computational real-time demonstrated,3,2,66.66666666666666,2.1739130434782608,"13, 446",PASS
+Functional prototype,Cloud,Clinical / healthcare domains,Multi-label,Mental health,8,1,12.5,1.0869565217391304,252,PASS
+Functional prototype,Cloud,Clinical / healthcare domains,Multi-label,Neurological disorders,8,4,50.0,4.3478260869565215,"19, 21, 78, 363",PASS
+Functional prototype,Cloud,Clinical / healthcare domains,Multi-label,Respiratory disorders,8,3,37.5,3.260869565217391,"51, 162, 172",PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Alzheimer’s disease,8,1,12.5,1.0869565217391304,19,PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Bronchiectasis,8,1,12.5,1.0869565217391304,172,PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Bronchiolitis,8,1,12.5,1.0869565217391304,172,PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Chronic obstructive pulmonary disease,8,2,25.0,2.1739130434782608,"162, 172",PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,COVID-19,8,1,12.5,1.0869565217391304,51,PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Depression,8,1,12.5,1.0869565217391304,252,PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Mild cognitive impairment,8,1,12.5,1.0869565217391304,19,PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Parkinson’s disease,8,2,25.0,2.1739130434782608,"21, 363",PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Pneumonia,8,2,25.0,2.1739130434782608,"162, 172",PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Respiratory disease,8,1,12.5,1.0869565217391304,162,PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Stroke,8,1,12.5,1.0869565217391304,78,PASS
+Functional prototype,Cloud,Targeted disorders,Multi-label,Upper respiratory tract infection,8,1,12.5,1.0869565217391304,172,PASS
+Functional prototype,Cloud,Biosound modalities,Multi-label,Cough,8,1,12.5,1.0869565217391304,51,PASS
+Functional prototype,Cloud,Biosound modalities,Multi-label,Respiratory sounds,8,2,25.0,2.1739130434782608,"162, 172",PASS
+Functional prototype,Cloud,Biosound modalities,Multi-label,Speech,8,3,37.5,3.260869565217391,"19, 78, 252",PASS
+Functional prototype,Cloud,Biosound modalities,Multi-label,Voice,8,2,25.0,2.1739130434782608,"21, 363",PASS
+Functional prototype,Cloud,Real-time capability,Single-label,"Claimed, not demonstrated",8,5,62.5,5.434782608695652,"51, 78, 162, 172, 363",PASS
+Functional prototype,Cloud,Real-time capability,Single-label,Not reported,8,3,37.5,3.260869565217391,"19, 21, 252",PASS
+Functional prototype,Edge,Clinical / healthcare domains,Multi-label,Neurological disorders,13,3,23.076923076923077,3.260869565217391,"18, 59, 151",PASS
+Functional prototype,Edge,Clinical / healthcare domains,Multi-label,Other disorders / healthcare applications,13,5,38.46153846153847,5.434782608695652,"123, 197, 281, 400, 416",PASS
+Functional prototype,Edge,Clinical / healthcare domains,Multi-label,Respiratory disorders,13,3,23.076923076923077,3.260869565217391,"211, 320, 382",PASS
+Functional prototype,Edge,Clinical / healthcare domains,Multi-label,Sleep-related disorders,13,2,15.384615384615385,2.1739130434782608,"222, 328",PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Asthma,13,1,7.6923076923076925,1.0869565217391304,382,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Bronchiectasis,13,1,7.6923076923076925,1.0869565217391304,320,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Bronchitis,13,1,7.6923076923076925,1.0869565217391304,211,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Cerebral palsy,13,1,7.6923076923076925,1.0869565217391304,18,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Chronic obstructive pulmonary disease,13,2,15.384615384615385,2.1739130434782608,"211, 320",PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Cough detection,13,2,15.384615384615385,2.1739130434782608,"123, 197",PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Dementia,13,1,7.6923076923076925,1.0869565217391304,18,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Emotion recognition,13,2,15.384615384615385,2.1739130434782608,"281, 416",PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Huntington’s disease,13,1,7.6923076923076925,1.0869565217391304,18,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Mild cognitive impairment,13,1,7.6923076923076925,1.0869565217391304,18,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Obstructive sleep apnoea,13,1,7.6923076923076925,1.0869565217391304,328,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Parkinson’s disease,13,3,23.076923076923077,3.260869565217391,"18, 59, 151",PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Pneumonia,13,2,15.384615384615385,2.1739130434782608,"211, 320",PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Respiratory activity monitoring,13,1,7.6923076923076925,1.0869565217391304,400,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Snoring,13,1,7.6923076923076925,1.0869565217391304,222,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Stroke-related impairment,13,1,7.6923076923076925,1.0869565217391304,18,PASS
+Functional prototype,Edge,Targeted disorders,Multi-label,Upper respiratory tract infection,13,2,15.384615384615385,2.1739130434782608,"211, 320",PASS
+Functional prototype,Edge,Biosound modalities,Multi-label,Breathing sounds,13,3,23.076923076923077,3.260869565217391,"222, 328, 400",PASS
+Functional prototype,Edge,Biosound modalities,Multi-label,Cough,13,4,30.76923076923077,4.3478260869565215,"123, 197, 382, 400",PASS
+Functional prototype,Edge,Biosound modalities,Multi-label,Non-speech sounds,13,1,7.6923076923076925,1.0869565217391304,382,PASS
+Functional prototype,Edge,Biosound modalities,Multi-label,Respiratory sounds,13,2,15.384615384615385,2.1739130434782608,"211, 320",PASS
+Functional prototype,Edge,Biosound modalities,Multi-label,Snoring sounds,13,2,15.384615384615385,2.1739130434782608,"222, 328",PASS
+Functional prototype,Edge,Biosound modalities,Multi-label,Speech,13,4,30.76923076923077,4.3478260869565215,"18, 281, 400, 416",PASS
+Functional prototype,Edge,Biosound modalities,Multi-label,Voice,13,2,15.384615384615385,2.1739130434782608,"59, 151",PASS
+Functional prototype,Edge,Real-time capability,Single-label,"Claimed, not demonstrated",13,2,15.384615384615385,2.1739130434782608,"197, 222",PASS
+Functional prototype,Edge,Real-time capability,Single-label,Computational real-time demonstrated,13,8,61.53846153846154,8.695652173913043,"59, 123, 151, 211, 281, 320, 382, 416",PASS
+Functional prototype,Edge,Real-time capability,Single-label,Not reported,13,3,23.076923076923077,3.260869565217391,"18, 328, 400",PASS
+Functional prototype,Edge–Cloud,Clinical / healthcare domains,Multi-label,Mental health,4,1,25.0,1.0869565217391304,257,PASS
+Functional prototype,Edge–Cloud,Clinical / healthcare domains,Multi-label,Neurological disorders,4,1,25.0,1.0869565217391304,111,PASS
+Functional prototype,Edge–Cloud,Clinical / healthcare domains,Multi-label,Other disorders / healthcare applications,4,1,25.0,1.0869565217391304,359,PASS
+Functional prototype,Edge–Cloud,Clinical / healthcare domains,Multi-label,Respiratory disorders,4,1,25.0,1.0869565217391304,394,PASS
+Functional prototype,Edge–Cloud,Targeted disorders,Multi-label,Cough type classification,4,1,25.0,1.0869565217391304,359,PASS
+Functional prototype,Edge–Cloud,Targeted disorders,Multi-label,COVID-19,4,1,25.0,1.0869565217391304,394,PASS
+Functional prototype,Edge–Cloud,Targeted disorders,Multi-label,Parkinson’s disease,4,1,25.0,1.0869565217391304,111,PASS
+Functional prototype,Edge–Cloud,Targeted disorders,Multi-label,Stress,4,1,25.0,1.0869565217391304,257,PASS
+Functional prototype,Edge–Cloud,Biosound modalities,Multi-label,Cough,4,2,50.0,2.1739130434782608,"359, 394",PASS
+Functional prototype,Edge–Cloud,Biosound modalities,Multi-label,Non-speech sounds,4,1,25.0,1.0869565217391304,257,PASS
+Functional prototype,Edge–Cloud,Biosound modalities,Multi-label,Speech,4,2,50.0,2.1739130434782608,"111, 257",PASS
+Functional prototype,Edge–Cloud,Biosound modalities,Multi-label,Voice,4,1,25.0,1.0869565217391304,111,PASS
+Functional prototype,Edge–Cloud,Real-time capability,Single-label,"Claimed, not demonstrated",4,2,50.0,2.1739130434782608,"257, 359",PASS
+Functional prototype,Edge–Cloud,Real-time capability,Single-label,Not reported,4,2,50.0,2.1739130434782608,"111, 394",PASS
+Functional prototype,Federated Edge,Clinical / healthcare domains,Multi-label,Other disorders / healthcare applications,1,1,100.0,1.0869565217391304,191,PASS
+Functional prototype,Federated Edge,Targeted disorders,Multi-label,Cough type classification,1,1,100.0,1.0869565217391304,191,PASS
+Functional prototype,Federated Edge,Biosound modalities,Multi-label,Cough,1,1,100.0,1.0869565217391304,191,PASS
+Functional prototype,Federated Edge,Real-time capability,Single-label,Computational real-time demonstrated,1,1,100.0,1.0869565217391304,191,PASS
+Functional prototype,Local,Clinical / healthcare domains,Multi-label,Respiratory disorders,2,1,50.0,1.0869565217391304,403,PASS
+Functional prototype,Local,Clinical / healthcare domains,Multi-label,Sleep-related disorders,2,1,50.0,1.0869565217391304,232,PASS
+Functional prototype,Local,Targeted disorders,Multi-label,Adventitious respiratory sounds,2,1,50.0,1.0869565217391304,403,PASS
+Functional prototype,Local,Targeted disorders,Multi-label,Sleep quality,2,1,50.0,1.0869565217391304,232,PASS
+Functional prototype,Local,Biosound modalities,Multi-label,Respiratory sounds,2,1,50.0,1.0869565217391304,403,PASS
+Functional prototype,Local,Biosound modalities,Multi-label,Snoring sounds,2,1,50.0,1.0869565217391304,232,PASS
+Functional prototype,Local,Real-time capability,Single-label,"Claimed, not demonstrated",2,1,50.0,1.0869565217391304,232,PASS
+Functional prototype,Local,Real-time capability,Single-label,Not reported,2,1,50.0,1.0869565217391304,403,PASS
+Pilot deployment,Cloud,Clinical / healthcare domains,Multi-label,Mental health,14,4,28.57142857142857,4.3478260869565215,"23, 142, 260, 270",PASS
+Pilot deployment,Cloud,Clinical / healthcare domains,Multi-label,Neurological disorders,14,6,42.857142857142854,6.521739130434782,"9, 60, 161, 292, 365, 374",PASS
+Pilot deployment,Cloud,Clinical / healthcare domains,Multi-label,Respiratory disorders,14,4,28.57142857142857,4.3478260869565215,"11, 240, 308, 312",PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Amyotrophic lateral sclerosis,14,1,7.142857142857142,1.0869565217391304,9,PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Anxiety,14,1,7.142857142857142,1.0869565217391304,23,PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Bipolar disorder,14,1,7.142857142857142,1.0869565217391304,260,PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,COVID-19,14,3,21.428571428571427,3.260869565217391,"11, 308, 312",PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Dementia,14,2,14.285714285714285,2.1739130434782608,"365, 374",PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Depression,14,1,7.142857142857142,1.0869565217391304,23,PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Major depressive disorder,14,2,14.285714285714285,2.1739130434782608,"142, 270",PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Mild cognitive impairment,14,2,14.285714285714285,2.1739130434782608,"365, 374",PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Parkinson’s disease,14,3,21.428571428571427,3.260869565217391,"60, 161, 292",PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Respiratory disease,14,1,7.142857142857142,1.0869565217391304,240,PASS
+Pilot deployment,Cloud,Targeted disorders,Multi-label,Suicide risk,14,1,7.142857142857142,1.0869565217391304,23,PASS
+Pilot deployment,Cloud,Biosound modalities,Multi-label,Breathing sounds,14,2,14.285714285714285,2.1739130434782608,"308, 312",PASS
+Pilot deployment,Cloud,Biosound modalities,Multi-label,Cough,14,3,21.428571428571427,3.260869565217391,"11, 308, 312",PASS
+Pilot deployment,Cloud,Biosound modalities,Multi-label,Speech,14,9,64.28571428571429,9.782608695652174,"9, 23, 142, 240, 260, 270, 308, 365, 374",PASS
+Pilot deployment,Cloud,Biosound modalities,Multi-label,Voice,14,4,28.57142857142857,4.3478260869565215,"60, 161, 240, 292",PASS
+Pilot deployment,Cloud,Real-time capability,Single-label,"Claimed, not demonstrated",14,2,14.285714285714285,2.1739130434782608,"9, 23",PASS
+Pilot deployment,Cloud,Real-time capability,Single-label,Computational real-time demonstrated,14,4,28.57142857142857,4.3478260869565215,"11, 60, 292, 312",PASS
+Pilot deployment,Cloud,Real-time capability,Single-label,Not reported,14,8,57.14285714285714,8.695652173913043,"142, 161, 240, 260, 270, 308, 365, 374",PASS
+Pilot deployment,Edge,Clinical / healthcare domains,Multi-label,Respiratory disorders,3,1,33.33333333333333,1.0869565217391304,165,PASS
+Pilot deployment,Edge,Clinical / healthcare domains,Multi-label,Sleep-related disorders,3,1,33.33333333333333,1.0869565217391304,32,PASS
+Pilot deployment,Edge,Clinical / healthcare domains,Multi-label,Speech/voice and communication disorders,3,1,33.33333333333333,1.0869565217391304,139,PASS
+Pilot deployment,Edge,Targeted disorders,Multi-label,Chronic obstructive pulmonary disease,3,1,33.33333333333333,1.0869565217391304,165,PASS
+Pilot deployment,Edge,Targeted disorders,Multi-label,Chronic respiratory disease,3,1,33.33333333333333,1.0869565217391304,165,PASS
+Pilot deployment,Edge,Targeted disorders,Multi-label,Neurogenic speech impairment,3,1,33.33333333333333,1.0869565217391304,139,PASS
+Pilot deployment,Edge,Targeted disorders,Multi-label,Snoring,3,1,33.33333333333333,1.0869565217391304,32,PASS
+Pilot deployment,Edge,Biosound modalities,Multi-label,Cough,3,1,33.33333333333333,1.0869565217391304,165,PASS
+Pilot deployment,Edge,Biosound modalities,Multi-label,Respiratory sounds,3,1,33.33333333333333,1.0869565217391304,165,PASS
+Pilot deployment,Edge,Biosound modalities,Multi-label,Snoring sounds,3,1,33.33333333333333,1.0869565217391304,32,PASS
+Pilot deployment,Edge,Biosound modalities,Multi-label,Speech,3,1,33.33333333333333,1.0869565217391304,139,PASS
+Pilot deployment,Edge,Real-time capability,Single-label,"Claimed, not demonstrated",3,2,66.66666666666666,2.1739130434782608,"32, 165",PASS
+Pilot deployment,Edge,Real-time capability,Single-label,Not reported,3,1,33.33333333333333,1.0869565217391304,139,PASS
+Pilot deployment,Edge–Cloud,Clinical / healthcare domains,Multi-label,Neurological disorders,3,1,33.33333333333333,1.0869565217391304,381,PASS
+Pilot deployment,Edge–Cloud,Clinical / healthcare domains,Multi-label,Other disorders / healthcare applications,3,1,33.33333333333333,1.0869565217391304,266,PASS
+Pilot deployment,Edge–Cloud,Clinical / healthcare domains,Multi-label,Respiratory disorders,3,2,66.66666666666666,2.1739130434782608,"154, 266",PASS
+Pilot deployment,Edge–Cloud,Targeted disorders,Multi-label,Alzheimer’s disease,3,1,33.33333333333333,1.0869565217391304,381,PASS
+Pilot deployment,Edge–Cloud,Targeted disorders,Multi-label,Chronic obstructive pulmonary disease,3,1,33.33333333333333,1.0869565217391304,266,PASS
+Pilot deployment,Edge–Cloud,Targeted disorders,Multi-label,COVID-19,3,1,33.33333333333333,1.0869565217391304,154,PASS
+Pilot deployment,Edge–Cloud,Targeted disorders,Multi-label,Mild cognitive impairment,3,1,33.33333333333333,1.0869565217391304,381,PASS
+Pilot deployment,Edge–Cloud,Targeted disorders,Multi-label,Respiratory activity monitoring,3,1,33.33333333333333,1.0869565217391304,266,PASS
+Pilot deployment,Edge–Cloud,Biosound modalities,Multi-label,Breathing sounds,3,1,33.33333333333333,1.0869565217391304,266,PASS
+Pilot deployment,Edge–Cloud,Biosound modalities,Multi-label,Cough,3,1,33.33333333333333,1.0869565217391304,154,PASS
+Pilot deployment,Edge–Cloud,Biosound modalities,Multi-label,Respiratory sounds,3,1,33.33333333333333,1.0869565217391304,266,PASS
+Pilot deployment,Edge–Cloud,Biosound modalities,Multi-label,Speech,3,1,33.33333333333333,1.0869565217391304,381,PASS
+Pilot deployment,Edge–Cloud,Real-time capability,Single-label,Operational real-time demonstrated,3,1,33.33333333333333,1.0869565217391304,266,PASS
+Pilot deployment,Edge–Cloud,Real-time capability,Single-label,Not reported,3,2,66.66666666666666,2.1739130434782608,"154, 381",PASS
+Pilot deployment,Local,Clinical / healthcare domains,Multi-label,Mental health,1,1,100.0,1.0869565217391304,367,PASS
+Pilot deployment,Local,Clinical / healthcare domains,Multi-label,Other disorders / healthcare applications,1,1,100.0,1.0869565217391304,367,PASS
+Pilot deployment,Local,Targeted disorders,Multi-label,Anxiety,1,1,100.0,1.0869565217391304,367,PASS
+Pilot deployment,Local,Targeted disorders,Multi-label,Attention-deficit/hyperactivity disorder,1,1,100.0,1.0869565217391304,367,PASS
+Pilot deployment,Local,Targeted disorders,Multi-label,Depression,1,1,100.0,1.0869565217391304,367,PASS
+Pilot deployment,Local,Biosound modalities,Multi-label,Speech,1,1,100.0,1.0869565217391304,367,PASS
+Pilot deployment,Local,Real-time capability,Single-label,Not reported,1,1,100.0,1.0869565217391304,367,PASS

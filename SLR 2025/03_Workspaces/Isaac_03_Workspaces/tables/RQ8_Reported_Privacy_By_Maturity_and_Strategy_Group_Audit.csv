@@ -1,0 +1,16 @@
+﻿Deployment maturity,Deployment strategy,Studies,Percentage of corpus,Studies reporting privacy mechanisms,Studies not reporting privacy mechanisms,Studies reporting privacy mechanisms (%),Studies not reporting privacy mechanisms (%),Substantive privacy memberships,Observed substantive privacy categories,Represented in manuscript table,Study IDs,Reported study IDs,Not reported study IDs,Integrity status
+Concept validation,Cloud,9,9.782608695652174,0,9,0.0,100.0,0,0,False,"2, 37, 57, 110, 157, 234, 264, 278, 279",,"2, 37, 57, 110, 157, 234, 264, 278, 279",PASS
+Concept validation,Edge,14,15.217391304347828,1,13,7.142857142857142,92.85714285714286,1,1,True,"55, 77, 138, 176, 177, 235, 249, 291, 336, 380, 418, 430, 471, 472",235,"55, 77, 138, 176, 177, 249, 291, 336, 380, 418, 430, 471, 472",PASS
+Concept validation,Edge–Cloud,5,5.434782608695652,3,2,60.0,40.0,6,4,True,"52, 121, 230, 444, 445","52, 444, 445","121, 230",PASS
+Concept validation,Edge–Fog–Cloud,1,1.0869565217391304,0,1,0.0,100.0,0,0,False,10,,10,PASS
+Concept validation,Federated Edge,11,11.956521739130435,11,0,100.0,0.0,36,8,True,"178, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431","178, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431",,PASS
+Concept validation,Local,3,3.260869565217391,0,3,0.0,100.0,0,0,False,"13, 131, 446",,"13, 131, 446",PASS
+Functional prototype,Cloud,8,8.695652173913043,1,7,12.5,87.5,1,1,True,"19, 21, 51, 78, 162, 172, 252, 363",21,"19, 51, 78, 162, 172, 252, 363",PASS
+Functional prototype,Edge,13,14.130434782608695,9,4,69.23076923076923,30.76923076923077,14,4,True,"18, 59, 123, 151, 197, 211, 222, 281, 320, 328, 382, 400, 416","59, 123, 151, 197, 211, 222, 281, 328, 382","18, 320, 400, 416",PASS
+Functional prototype,Edge–Cloud,4,4.3478260869565215,2,2,50.0,50.0,7,6,True,"111, 257, 359, 394","257, 359","111, 394",PASS
+Functional prototype,Federated Edge,1,1.0869565217391304,1,0,100.0,0.0,4,4,True,191,191,,PASS
+Functional prototype,Local,2,2.1739130434782608,1,1,50.0,50.0,1,1,True,"232, 403",232,403,PASS
+Pilot deployment,Cloud,14,15.217391304347828,8,6,57.14285714285714,42.857142857142854,15,5,True,"9, 11, 23, 60, 142, 161, 240, 260, 270, 292, 308, 312, 365, 374","9, 11, 142, 240, 260, 292, 308, 312","23, 60, 161, 270, 365, 374",PASS
+Pilot deployment,Edge,3,3.260869565217391,2,1,66.66666666666666,33.33333333333333,3,2,True,"32, 139, 165","32, 165",139,PASS
+Pilot deployment,Edge–Cloud,3,3.260869565217391,3,0,100.0,0.0,7,4,True,"154, 266, 381","154, 266, 381",,PASS
+Pilot deployment,Local,1,1.0869565217391304,0,1,0.0,100.0,0,0,False,367,,367,PASS

@@ -1,0 +1,13 @@
+﻿Operation stage,On-device,Edge,Cloud,Local workstation,Federated nodes,Server,Federated server,Blockchain network,Fog
+Acquisition,69,0,0,0,0,0,0,0,0
+Inference,0,33,27,16,5,5,0,0,0
+Feature engineering,0,14,20,15,2,6,0,0,1
+Training,0,0,12,33,12,0,4,0,0
+Preprocessing,1,20,12,7,3,5,0,0,1
+Decision-making,11,10,17,3,0,4,0,0,0
+Storage,6,3,16,3,4,7,0,1,0
+Evaluation,1,0,5,18,3,0,0,0,0
+Model updating,0,0,3,0,9,0,10,1,0
+Fusion,0,2,3,2,1,0,3,0,0
+Other,0,0,3,0,0,2,0,0,0
+Explainability,0,0,1,0,0,0,0,0,0

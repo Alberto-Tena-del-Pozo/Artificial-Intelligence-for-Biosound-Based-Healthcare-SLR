@@ -1,0 +1,7 @@
+﻿Study ID,Database,Database standardized,Normalisation rule
+176,Berlin emotional speech database,Berlin Emotional Speech Database (EMO-DB),Explicit nominal equivalence
+416,Berlin EMO-DB,Berlin Emotional Speech Database (EMO-DB),Explicit nominal equivalence
+403,KAUH Respiratory Sound Dataset,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,Explicit nominal equivalence
+154,Private hospital cough dataset,Private hospital cough dataset [study 154],Study-specific generic database label
+308,Private hospital cough dataset,Private hospital cough dataset [study 308],Study-specific generic database label
+230,Parkinson's telemonitoring dataset,UCI Parkinson's Telemonitoring Dataset,Explicit nominal equivalence

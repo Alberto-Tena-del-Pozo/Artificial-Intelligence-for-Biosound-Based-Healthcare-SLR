@@ -1,0 +1,128 @@
+﻿Study ID,Biosound modality standardized,Acquisition task standardized,BibTeX key
+18,Speech,Reading / sentence production,Lauraitis2020study18
+23,Speech,Reading / sentence production,Cohen2023study23
+78,Speech,Reading / sentence production,Kim2023study78
+131,Speech,Reading / sentence production,Costantini2022study131
+139,Speech,Reading / sentence production,Lauraitis2020study139
+194,Speech,Reading / sentence production,Quan2025study194
+228,Speech,Reading / sentence production,Pratihar2025study228
+240,Speech,Reading / sentence production,Santamaria2025study240
+416,Speech,Reading / sentence production,Imran2025study416
+430,Speech,Reading / sentence production,Ain2026study430
+472,Speech,Reading / sentence production,Torghabeh2026study472
+110,Speech,Spontaneous/conversational speech,Harimoorthy2021study110
+111,Speech,Spontaneous/conversational speech,Nasser2021study111
+142,Speech,Spontaneous/conversational speech,Wasserzug2023study142
+257,Speech,Spontaneous/conversational speech,Kim2021study257
+381,Speech,Spontaneous/conversational speech,Wu2024study381
+10,Speech,Emotion-related speech task,Singh2022study10
+176,Speech,Emotion-related speech task,Uddin2020study176
+281,Speech,Emotion-related speech task,Kim2025study281
+367,Speech,Emotion-related speech task,Loftness2024study367
+9,Speech,Articulation / diadochokinesis,Migliorelli2023study9
+249,Speech,Articulation / diadochokinesis,Jeong2024study249
+430,Speech,Articulation / diadochokinesis,Ain2026study430
+23,Speech,Clinical/conversational interview,Cohen2023study23
+252,Speech,Clinical/conversational interview,Zhou2025study252
+418,Speech,Clinical/conversational interview,Wang2026study418
+19,Speech,Counting task,Yamada2023study19
+264,Speech,Counting task,Chetupalli2023study264
+291,Speech,Counting task,Aly2022study291
+19,Speech,Verbal fluency,Yamada2023study19
+365,Speech,Verbal fluency,Huurne2023study365
+431,Speech,Verbal fluency,BlazquezFolch2025study431
+55,Speech,Word repetition / isolated words,Amato2021study55
+194,Speech,Word repetition / isolated words,Quan2025study194
+400,Speech,Word repetition / isolated words,Suo2022study400
+19,Speech,Picture description,Yamada2023study19
+431,Speech,Picture description,BlazquezFolch2025study431
+260,Speech,Question-response task,SokoSzawowska2024study260
+270,Speech,Question-response task,Chen2024study270
+19,Speech,Structured speech production,Yamada2023study19
+446,Speech,Structured speech production,Das2025study446
+308,Speech,Phrase recitation,Ponomarchuk2022study308
+374,Speech,Verbal recall,Possemis2024study374
+192,Speech,Not reported,Patil2024study192
+2,Voice,Sustained phonation,Jayachitra2021study2
+21,Voice,Sustained phonation,Carron2021study21
+59,Voice,Sustained phonation,Khan2025study59
+60,Voice,Sustained phonation,Zhang2020study60
+110,Voice,Sustained phonation,Harimoorthy2021study110
+111,Voice,Sustained phonation,Nasser2021study111
+121,Voice,Sustained phonation,Muhammad2021study121
+131,Voice,Sustained phonation,Costantini2022study131
+161,Voice,Sustained phonation,Guo2025study161
+194,Voice,Sustained phonation,Quan2025study194
+228,Voice,Sustained phonation,Pratihar2025study228
+230,Voice,Sustained phonation,Raza2021study230
+240,Voice,Sustained phonation,Santamaria2025study240
+249,Voice,Sustained phonation,Jeong2024study249
+291,Voice,Sustained phonation,Aly2022study291
+363,Voice,Sustained phonation,Sajal2020study363
+445,Voice,Sustained phonation,Junior2026study445
+471,Voice,Sustained phonation,Guo2026study471
+13,Voice,Not reported,Hamad2025study13
+37,Voice,Not reported,Anter2023study37
+52,Voice,Not reported,Saleh2024study52
+151,Voice,Not reported,Al2024study151
+157,Voice,Not reported,Abirami2023study157
+235,Voice,Not reported,Pragadeeswaran2025study235
+292,Voice,Not reported,Mishra2024study292
+304,Voice,Not reported,Altalbe2023study304
+11,Cough,Elicited cough,AndreuPerez2021study11
+123,Cough,Elicited cough,Albini2025study123
+131,Cough,Elicited cough,Costantini2022study131
+165,Cough,Elicited cough,RivasNavarrete2025study165
+264,Cough,Elicited cough,Chetupalli2023study264
+291,Cough,Elicited cough,Aly2022study291
+308,Cough,Elicited cough,Ponomarchuk2022study308
+312,Cough,Elicited cough,Rahman2022study312
+400,Cough,Elicited cough,Suo2022study400
+154,Cough,Continuous monitoring,Altshuler2023study154
+444,Cough,Continuous monitoring,Ibam2026study444
+51,Cough,Spontaneous cough,Imran2020study51
+382,Cough,Spontaneous cough,Wu2023study382
+2,Cough,Not reported,Jayachitra2021study2
+57,Cough,Not reported,Jiao2024study57
+77,Cough,Not reported,Gokcen2021study77
+191,Cough,Not reported,Hoang2023study191
+197,Cough,Not reported,Ward2021study197
+305,Cough,Not reported,Thandu2024study305
+359,Cough,Not reported,Petrellis2021study359
+394,Cough,Not reported,Ghani2024study394
+138,Breathing sounds,Breathing task,Alkhodari2022study138
+234,Breathing sounds,Breathing task,AlKhaleefa2024study234
+264,Breathing sounds,Breathing task,Chetupalli2023study264
+266,Breathing sounds,Breathing task,TranAnh2022study266
+291,Breathing sounds,Breathing task,Aly2022study291
+308,Breathing sounds,Breathing task,Ponomarchuk2022study308
+312,Breathing sounds,Breathing task,Rahman2022study312
+400,Breathing sounds,Breathing task,Suo2022study400
+328,Breathing sounds,Overnight recording / monitoring,Tiron2020study328
+336,Breathing sounds,Overnight recording / monitoring,Saha2025study336
+2,Breathing sounds,Not reported,Jayachitra2021study2
+57,Breathing sounds,Not reported,Jiao2024study57
+222,Breathing sounds,Not reported,Torres2024study222
+162,Respiratory sounds,Respiratory auscultation,Sueaseenak2025study162
+165,Respiratory sounds,Respiratory auscultation,RivasNavarrete2025study165
+172,Respiratory sounds,Respiratory auscultation,Li2023study172
+177,Respiratory sounds,Respiratory auscultation,Abadade2024study177
+178,Respiratory sounds,Respiratory auscultation,Kumar2025study178
+211,Respiratory sounds,Respiratory auscultation,TrongThanh2025study211
+266,Respiratory sounds,Respiratory auscultation,TranAnh2022study266
+295,Respiratory sounds,Respiratory auscultation,Jabbar2025study295
+320,Respiratory sounds,Respiratory auscultation,Mahmood2024study320
+380,Respiratory sounds,Respiratory auscultation,Ali2024study380
+398,Respiratory sounds,Respiratory auscultation,Shaikh2023study398
+402,Respiratory sounds,Respiratory auscultation,Jabbar2026study402
+403,Respiratory sounds,Respiratory auscultation,Diao2026study403
+32,Snoring sounds,Overnight recording / monitoring,He2022study32
+271,Snoring sounds,Overnight recording / monitoring,Lin2025study271
+328,Snoring sounds,Overnight recording / monitoring,Tiron2020study328
+232,Snoring sounds,Sleep recording,Saleem2020study232
+222,Snoring sounds,Not reported,Torres2024study222
+279,Snoring sounds,Not reported,Kiruthika2025study279
+257,Non-speech sounds,Environmental sound recording,Kim2021study257
+278,Non-speech sounds,Overnight recording / monitoring,Pandey2024study278
+382,Non-speech sounds,Throat-clearing task,Wu2023study382
+257,Non-speech sounds,Vocalisation recording,Kim2021study257

@@ -1,0 +1,16 @@
+﻿Deployment maturity,Deployment strategy,Total studies,Computational outcomes reported,Computational outcomes not reported,Reporting prevalence (%)
+Concept validation,Edge,14,9,5,64.28571428571429
+Concept validation,Federated Edge,11,6,5,54.54545454545454
+Concept validation,Cloud,9,5,4,55.55555555555556
+Concept validation,Edge–Cloud,5,3,2,60.0
+Concept validation,Local,3,2,1,66.66666666666666
+Concept validation,Edge–Fog–Cloud,1,0,1,0.0
+Functional prototype,Edge,13,9,4,69.23076923076923
+Functional prototype,Cloud,8,2,6,25.0
+Functional prototype,Edge–Cloud,4,0,4,0.0
+Functional prototype,Local,2,0,2,0.0
+Functional prototype,Federated Edge,1,1,0,100.0
+Pilot deployment,Cloud,14,5,9,35.714285714285715
+Pilot deployment,Edge,3,2,1,66.66666666666666
+Pilot deployment,Edge–Cloud,3,2,1,66.66666666666666
+Pilot deployment,Local,1,0,1,0.0

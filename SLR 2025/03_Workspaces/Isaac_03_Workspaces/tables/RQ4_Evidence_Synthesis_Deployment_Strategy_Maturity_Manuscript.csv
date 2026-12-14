@@ -1,0 +1,16 @@
+﻿Architectural deployment strategy,Deployment maturity,Demonstrated real-time capability
+Cloud,Pilot deployment (n=14),Computational real-time demonstrated (n=4)
+Cloud,Concept validation (n=9),Computational real-time demonstrated (n=2)
+Cloud,Functional prototype (n=8),--
+Edge,Concept validation (n=14),Computational real-time demonstrated (n=6)
+Edge,Functional prototype (n=13),Computational real-time demonstrated (n=8)
+Edge,Pilot deployment (n=3),--
+Edge–Cloud,Concept validation (n=5),Computational real-time demonstrated (n=2)
+Edge–Cloud,Functional prototype (n=4),--
+Edge–Cloud,Pilot deployment (n=3),Operational real-time demonstrated (n=1)
+Federated Edge,Concept validation (n=11),Computational real-time demonstrated (n=2)
+Federated Edge,Functional prototype (n=1),Computational real-time demonstrated (n=1)
+Local,Concept validation (n=3),Computational real-time demonstrated (n=2)
+Local,Functional prototype (n=2),--
+Local,Pilot deployment (n=1),--
+Edge–Fog–Cloud,Concept validation (n=1),--

@@ -1,0 +1,134 @@
+Study ID,RAW cell,RAW component,Targeted disorder standardized,Clinical/Healthcare domain
+2,COVID-19,COVID-19,COVID-19,Respiratory disorders
+9,Amyotrophic Lateral Sclerosis,Amyotrophic Lateral Sclerosis,Amyotrophic lateral sclerosis,Neurological disorders
+10,Stress,Stress,Stress,Mental health
+11,COVID-19,COVID-19,COVID-19,Respiratory disorders
+13,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+18,Parkinson’s disease; Huntington’s disease; Mild Cognitive Impairment; Dementia; Cerebral palsy; Stroke-related impairment,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+18,Parkinson’s disease; Huntington’s disease; Mild Cognitive Impairment; Dementia; Cerebral palsy; Stroke-related impairment,Huntington’s disease,Huntington’s disease,Neurological disorders
+18,Parkinson’s disease; Huntington’s disease; Mild Cognitive Impairment; Dementia; Cerebral palsy; Stroke-related impairment,Mild Cognitive Impairment,Mild cognitive impairment,Neurological disorders
+18,Parkinson’s disease; Huntington’s disease; Mild Cognitive Impairment; Dementia; Cerebral palsy; Stroke-related impairment,Dementia,Dementia,Neurological disorders
+18,Parkinson’s disease; Huntington’s disease; Mild Cognitive Impairment; Dementia; Cerebral palsy; Stroke-related impairment,Cerebral palsy,Cerebral palsy,Neurological disorders
+18,Parkinson’s disease; Huntington’s disease; Mild Cognitive Impairment; Dementia; Cerebral palsy; Stroke-related impairment,Stroke-related impairment,Stroke-related impairment,Neurological disorders
+19,Alzheimer’s disease; Mild Cognitive Impairment,Alzheimer’s disease,Alzheimer’s disease,Neurological disorders
+19,Alzheimer’s disease; Mild Cognitive Impairment,Mild Cognitive Impairment,Mild cognitive impairment,Neurological disorders
+21,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+23,Depression; Anxiety; Suicide risk,Depression,Depression,Mental health
+23,Depression; Anxiety; Suicide risk,Anxiety,Anxiety,Mental health
+23,Depression; Anxiety; Suicide risk,Suicide risk,Suicide risk,Mental health
+32,Snoring,Snoring,Snoring,Sleep-related disorders
+37,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+51,COVID-19,COVID-19,COVID-19,Respiratory disorders
+52,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+55,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+57,COVID-19,COVID-19,COVID-19,Respiratory disorders
+59,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+60,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+77,COVID-19,COVID-19,COVID-19,Respiratory disorders
+78,Stroke,Stroke,Stroke,Neurological disorders
+110,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+111,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+121,Voice pathology,Voice pathology,Voice pathology,Speech/voice and communication disorders
+123,Cough detection,Cough detection,Cough detection,Other disorders / healthcare applications
+131,COVID-19,COVID-19,COVID-19,Respiratory disorders
+138,COVID-19,COVID-19,COVID-19,Respiratory disorders
+139,Neurogenic speech impairment,Neurogenic speech impairment,Neurogenic speech impairment,Speech/voice and communication disorders
+142,Major Depressive Disorder ,Major Depressive Disorder,Major depressive disorder,Mental health
+151,Parkinson’s disease,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+154,COVID-19,COVID-19,COVID-19,Respiratory disorders
+157,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+161,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+162,Pneumonia; Chronic Obstructive Pulmonary Disease; Respiratory disease,Pneumonia,Pneumonia,Respiratory disorders
+162,Pneumonia; Chronic Obstructive Pulmonary Disease; Respiratory disease,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+162,Pneumonia; Chronic Obstructive Pulmonary Disease; Respiratory disease,Respiratory disease,Respiratory disease,Respiratory disorders
+165,Chronic respiratory disease; Chronic Obstructive Pulmonary Disease,Chronic respiratory disease,Chronic respiratory disease,Respiratory disorders
+165,Chronic respiratory disease; Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+172,Bronchiectasis; Bronchiolitis; Chronic Obstructive Pulmonary Disease; Pneumonia; Upper Respiratory Tract Infection,Bronchiectasis,Bronchiectasis,Respiratory disorders
+172,Bronchiectasis; Bronchiolitis; Chronic Obstructive Pulmonary Disease; Pneumonia; Upper Respiratory Tract Infection,Bronchiolitis,Bronchiolitis,Respiratory disorders
+172,Bronchiectasis; Bronchiolitis; Chronic Obstructive Pulmonary Disease; Pneumonia; Upper Respiratory Tract Infection,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+172,Bronchiectasis; Bronchiolitis; Chronic Obstructive Pulmonary Disease; Pneumonia; Upper Respiratory Tract Infection,Pneumonia,Pneumonia,Respiratory disorders
+172,Bronchiectasis; Bronchiolitis; Chronic Obstructive Pulmonary Disease; Pneumonia; Upper Respiratory Tract Infection,Upper Respiratory Tract Infection,Upper respiratory tract infection,Respiratory disorders
+176,Emotion recognition,Emotion recognition,Emotion recognition,Other disorders / healthcare applications
+177,Asthma,Asthma,Asthma,Respiratory disorders
+178,Chronic Obstructive Pulmonary Disease; Asthma; Bronchiectasis; Bronchiolitis; Pneumonia; Upper Respiratory Tract Infection; Lower Respiratory Tract Infection,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+178,Chronic Obstructive Pulmonary Disease; Asthma; Bronchiectasis; Bronchiolitis; Pneumonia; Upper Respiratory Tract Infection; Lower Respiratory Tract Infection,Asthma,Asthma,Respiratory disorders
+178,Chronic Obstructive Pulmonary Disease; Asthma; Bronchiectasis; Bronchiolitis; Pneumonia; Upper Respiratory Tract Infection; Lower Respiratory Tract Infection,Bronchiectasis,Bronchiectasis,Respiratory disorders
+178,Chronic Obstructive Pulmonary Disease; Asthma; Bronchiectasis; Bronchiolitis; Pneumonia; Upper Respiratory Tract Infection; Lower Respiratory Tract Infection,Bronchiolitis,Bronchiolitis,Respiratory disorders
+178,Chronic Obstructive Pulmonary Disease; Asthma; Bronchiectasis; Bronchiolitis; Pneumonia; Upper Respiratory Tract Infection; Lower Respiratory Tract Infection,Pneumonia,Pneumonia,Respiratory disorders
+178,Chronic Obstructive Pulmonary Disease; Asthma; Bronchiectasis; Bronchiolitis; Pneumonia; Upper Respiratory Tract Infection; Lower Respiratory Tract Infection,Upper Respiratory Tract Infection,Upper respiratory tract infection,Respiratory disorders
+178,Chronic Obstructive Pulmonary Disease; Asthma; Bronchiectasis; Bronchiolitis; Pneumonia; Upper Respiratory Tract Infection; Lower Respiratory Tract Infection,Lower Respiratory Tract Infection,Lower respiratory tract infection,Respiratory disorders
+191,Cough type classification,Cough type classification,Cough type classification,Other disorders / healthcare applications
+192,Depression,Depression,Depression,Mental health
+194,Parkinson’s disease.,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+197,Cough detection,Cough detection,Cough detection,Other disorders / healthcare applications
+211,Chronic Obstructive Pulmonary Disease; Pneumonia; Bronchitis; Upper Respiratory Tract Infection,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+211,Chronic Obstructive Pulmonary Disease; Pneumonia; Bronchitis; Upper Respiratory Tract Infection,Pneumonia,Pneumonia,Respiratory disorders
+211,Chronic Obstructive Pulmonary Disease; Pneumonia; Bronchitis; Upper Respiratory Tract Infection,Bronchitis,Bronchitis,Respiratory disorders
+211,Chronic Obstructive Pulmonary Disease; Pneumonia; Bronchitis; Upper Respiratory Tract Infection,Upper Respiratory Tract Infection,Upper respiratory tract infection,Respiratory disorders
+222,Snoring,Snoring,Snoring,Sleep-related disorders
+228,Parkinson’s disease;,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+230,Parkinson’s disease.,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+232,Sleep quality,Sleep quality,Sleep quality,Sleep-related disorders
+234,COVID-19,COVID-19,COVID-19,Respiratory disorders
+235,Parkinson’s disease,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+240,Respiratory disease,Respiratory disease,Respiratory disease,Respiratory disorders
+249,Parkinson’s disease,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+252,Depression,Depression,Depression,Mental health
+257,Stress,Stress,Stress,Mental health
+260,Bipolar disorder,Bipolar disorder,Bipolar disorder,Mental health
+264,COVID-19,COVID-19,COVID-19,Respiratory disorders
+266,Chronic Obstructive Pulmonary Disease; Respiratory activity monitoring,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+266,Chronic Obstructive Pulmonary Disease; Respiratory activity monitoring,Respiratory activity monitoring,Respiratory activity monitoring,Other disorders / healthcare applications
+270,Major Depressive Disorder,Major Depressive Disorder,Major depressive disorder,Mental health
+271,Sleep-disordered breathing; Sleep staging,Sleep-disordered breathing,Sleep-disordered breathing,Sleep-related disorders
+271,Sleep-disordered breathing; Sleep staging,Sleep staging,Sleep staging,Sleep-related disorders
+278,Nocturnal sleep sounds,Nocturnal sleep sounds,Nocturnal sleep sounds,Sleep-related disorders
+279,Snoring,Snoring,Snoring,Sleep-related disorders
+281,Emotion recognition,Emotion recognition,Emotion recognition,Other disorders / healthcare applications
+291,COVID-19,COVID-19,COVID-19,Respiratory disorders
+292,Parkinson’s Disease,Parkinson’s Disease,Parkinson’s disease,Neurological disorders
+295,Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+304,Parkinson’s disease,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+305,COVID-19,COVID-19,COVID-19,Respiratory disorders
+308,COVID-19,COVID-19,COVID-19,Respiratory disorders
+312,COVID-19,COVID-19,COVID-19,Respiratory disorders
+320,Chronic Obstructive Pulmonary Disease; Pneumonia; Bronchiectasis; Upper Respiratory Tract Infection,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+320,Chronic Obstructive Pulmonary Disease; Pneumonia; Bronchiectasis; Upper Respiratory Tract Infection,Pneumonia,Pneumonia,Respiratory disorders
+320,Chronic Obstructive Pulmonary Disease; Pneumonia; Bronchiectasis; Upper Respiratory Tract Infection,Bronchiectasis,Bronchiectasis,Respiratory disorders
+320,Chronic Obstructive Pulmonary Disease; Pneumonia; Bronchiectasis; Upper Respiratory Tract Infection,Upper Respiratory Tract Infection,Upper respiratory tract infection,Respiratory disorders
+328,Obstructive Sleep Apnoea,Obstructive Sleep Apnoea,Obstructive sleep apnoea,Sleep-related disorders
+336,Obstructive Sleep Apnoea; Central Sleep Apnoea,Obstructive Sleep Apnoea,Obstructive sleep apnoea,Sleep-related disorders
+336,Obstructive Sleep Apnoea; Central Sleep Apnoea,Central Sleep Apnoea,Central sleep apnoea,Sleep-related disorders
+359,Cough type classification,Cough type classification,Cough type classification,Other disorders / healthcare applications
+363,Parkinson’s disease,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+365,Mild Cognitive Impairment; Dementia,Mild Cognitive Impairment,Mild cognitive impairment,Neurological disorders
+365,Mild Cognitive Impairment; Dementia,Dementia,Dementia,Neurological disorders
+367,Anxiety; Depression; Attention-Deficit/Hyperactivity Disorder,Anxiety,Anxiety,Mental health
+367,Anxiety; Depression; Attention-Deficit/Hyperactivity Disorder,Depression,Depression,Mental health
+367,Anxiety; Depression; Attention-Deficit/Hyperactivity Disorder,Attention-Deficit/Hyperactivity Disorder,Attention-deficit/hyperactivity disorder,Other disorders / healthcare applications
+374,Mild Cognitive Impairment; Dementia,Mild Cognitive Impairment,Mild cognitive impairment,Neurological disorders
+374,Mild Cognitive Impairment; Dementia,Dementia,Dementia,Neurological disorders
+380,Adventitious respiratory sounds,Adventitious respiratory sounds,Adventitious respiratory sounds,Respiratory disorders
+381,Alzheimer’s disease; Mild Cognitive Impairment,Alzheimer’s disease,Alzheimer’s disease,Neurological disorders
+381,Alzheimer’s disease; Mild Cognitive Impairment,Mild Cognitive Impairment,Mild cognitive impairment,Neurological disorders
+382,Asthma,Asthma,Asthma,Respiratory disorders
+394,COVID-19,COVID-19,COVID-19,Respiratory disorders
+398,Asthma; Heart failure; Pneumonia; Bronchitis; Chronic Obstructive Pulmonary Disease,Asthma,Asthma,Respiratory disorders
+398,Asthma; Heart failure; Pneumonia; Bronchitis; Chronic Obstructive Pulmonary Disease,Heart failure,Heart failure,Cardiovascular disorders
+398,Asthma; Heart failure; Pneumonia; Bronchitis; Chronic Obstructive Pulmonary Disease,Pneumonia,Pneumonia,Respiratory disorders
+398,Asthma; Heart failure; Pneumonia; Bronchitis; Chronic Obstructive Pulmonary Disease,Bronchitis,Bronchitis,Respiratory disorders
+398,Asthma; Heart failure; Pneumonia; Bronchitis; Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+400,Respiratory activity monitoring,Respiratory activity monitoring,Respiratory activity monitoring,Other disorders / healthcare applications
+402,Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Chronic obstructive pulmonary disease,Respiratory disorders
+403,Adventitious respiratory sounds,Adventitious respiratory sounds,Adventitious respiratory sounds,Respiratory disorders
+416,Emotion recognition,Emotion recognition,Emotion recognition,Other disorders / healthcare applications
+418,Depression,Depression,Depression,Mental health
+430,Dysarthria,Dysarthria,Dysarthria,Speech/voice and communication disorders
+431,Mild Cognitive Impairment; Alzheimer's disease,Mild Cognitive Impairment,Mild cognitive impairment,Neurological disorders
+431,Mild Cognitive Impairment; Alzheimer's disease,Alzheimer's disease,Alzheimer’s disease,Neurological disorders
+444,Pneumonia,Pneumonia,Pneumonia,Respiratory disorders
+445,Parkinson’s disease,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+446,Assistive communication; Speech impairment,Assistive communication,Assistive communication,Other disorders / healthcare applications
+446,Assistive communication; Speech impairment,Speech impairment,Speech impairment,Speech/voice and communication disorders
+471,Parkinson’s disease,Parkinson’s disease,Parkinson’s disease,Neurological disorders
+472,Parkinson’s disease,Parkinson’s disease,Parkinson’s disease,Neurological disorders

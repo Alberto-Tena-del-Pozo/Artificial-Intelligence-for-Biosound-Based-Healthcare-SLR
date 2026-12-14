@@ -1,0 +1,5 @@
+﻿Real-time capability,Total studies,Computational outcomes reported,Computational outcomes not reported,Computational outcomes reported (%),Computational outcomes not reported (%),Reported study IDs,Not reported study IDs
+"Claimed, not demonstrated",31,8,23,25.806451612903224,74.19354838709677,"9, 32, 51, 110, 230, 278, 279, 430","2, 10, 23, 57, 77, 78, 121, 131, 138, 162, 165, 172, 192, 197, 222, 232, 257, 264, 271, 291, 359, 363, 445"
+Computational real-time demonstrated,27,27,0,100.0,0.0,"11, 13, 37, 52, 55, 59, 60, 123, 151, 157, 176, 177, 191, 211, 235, 281, 292, 295, 312, 320, 382, 402, 416, 418, 444, 446, 471",
+Operational real-time demonstrated,1,1,0,100.0,0.0,266,
+Not reported,33,10,23,30.303030303030305,69.6969696969697,"18, 21, 139, 178, 228, 305, 336, 380, 381, 398","19, 111, 142, 154, 161, 194, 234, 240, 249, 252, 260, 270, 304, 308, 328, 365, 367, 374, 394, 400, 403, 431, 472"

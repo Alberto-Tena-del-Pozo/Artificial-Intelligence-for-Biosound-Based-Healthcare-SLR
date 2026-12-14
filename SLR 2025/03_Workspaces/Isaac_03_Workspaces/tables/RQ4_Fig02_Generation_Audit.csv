@@ -1,0 +1,2 @@
+﻿Figure,Analytical representation,Analytical corpus,Architectural layers displayed,Infrastructure types displayed,Total matrix cells,Non-zero cells,Zero-frequency cells,Maximum cell frequency,Total study-layer-infrastructure memberships,Matrix matches source cross-tabulation,Cell-level co-reporting counts verified,Plotting matrix exported,PDF exported,EPS exported,Integrity status
+Fig_RQ4_02_Layer_by_Infrastructure,Study-level co-reporting,92,9,9,81,56,25,52,530,True,True,True,True,True,PASS

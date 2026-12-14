@@ -1,0 +1,476 @@
+﻿Study ID,Operation stage,Architectural layer group
+2,Training,Cloud
+2,Evaluation,Cloud
+9,Acquisition,On-device
+9,Storage,Cloud
+9,Feature engineering,Local workstation
+9,Training,Local workstation
+9,Evaluation,Local workstation
+9,Inference,Local workstation
+10,Acquisition,On-device
+10,Preprocessing,Fog
+10,Feature engineering,Fog
+10,Training,Cloud
+10,Inference,Cloud
+10,Fusion,Cloud
+10,Decision-making,Cloud
+10,Storage,Cloud
+11,Acquisition,On-device
+11,Preprocessing,Cloud
+11,Feature engineering,Cloud
+11,Inference,Cloud
+11,Decision-making,Cloud
+11,Storage,Cloud
+11,Training,Local workstation
+13,Preprocessing,Local workstation
+13,Feature engineering,Local workstation
+13,Training,Local workstation
+13,Evaluation,Local workstation
+18,Acquisition,On-device
+18,Storage,On-device
+18,Inference,Edge
+18,Feature engineering,Local workstation
+18,Training,Local workstation
+18,Evaluation,Local workstation
+19,Acquisition,On-device
+19,Preprocessing,Cloud
+21,Acquisition,On-device
+21,Storage,Server
+21,Feature engineering,Server
+21,Inference,Server
+21,Decision-making,Server
+23,Acquisition,On-device
+23,Storage,Cloud
+23,Feature engineering,Cloud
+32,Acquisition,On-device
+32,Preprocessing,Edge
+32,Feature engineering,Edge
+32,Inference,Edge
+32,Decision-making,Edge
+37,Acquisition,On-device
+37,Feature engineering,Cloud
+37,Inference,Cloud
+37,Decision-making,Cloud
+37,Training,Local workstation
+37,Evaluation,Local workstation
+51,Acquisition,On-device
+51,Preprocessing,Cloud
+51,Feature engineering,Cloud
+51,Inference,Cloud
+51,Decision-making,Cloud
+52,Acquisition,On-device
+52,Preprocessing,Edge
+52,Feature engineering,Edge
+52,Inference,Edge
+52,Training,Cloud
+52,Inference,Cloud
+55,Acquisition,On-device
+55,Inference,Edge
+55,Feature engineering,Local workstation
+55,Training,Local workstation
+55,Evaluation,Local workstation
+57,Acquisition,On-device
+57,Storage,Cloud
+57,Feature engineering,Cloud
+57,Inference,Cloud
+57,Decision-making,Cloud
+59,Preprocessing,Local workstation
+59,Feature engineering,Local workstation
+59,Training,Local workstation
+59,Evaluation,Local workstation
+59,Inference,Edge
+60,Acquisition,On-device
+60,Storage,Cloud
+60,Preprocessing,Cloud
+60,Feature engineering,Cloud
+60,Inference,Cloud
+60,Decision-making,Cloud
+77,Preprocessing,Local workstation
+77,Feature engineering,Local workstation
+77,Fusion,Local workstation
+77,Training,Local workstation
+77,Inference,Local workstation
+77,Acquisition,On-device
+77,Inference,Edge
+78,Acquisition,On-device
+78,Decision-making,On-device
+78,Preprocessing,Cloud
+78,Feature engineering,Cloud
+78,Inference,Cloud
+78,Decision-making,Cloud
+78,Storage,Cloud
+78,Model updating,Cloud
+78,Training,Cloud
+110,Acquisition,On-device
+110,Feature engineering,Cloud
+110,Inference,Cloud
+110,Decision-making,Cloud
+111,Acquisition,On-device
+111,Decision-making,On-device
+111,Feature engineering,Edge
+111,Feature engineering,Cloud
+111,Inference,Cloud
+121,Acquisition,On-device
+121,Preprocessing,Edge
+121,Feature engineering,Edge
+121,Feature engineering,Cloud
+121,Fusion,Cloud
+121,Inference,Cloud
+121,Storage,Cloud
+121,Decision-making,Cloud
+123,Preprocessing,Edge
+123,Feature engineering,Edge
+123,Inference,Edge
+123,Storage,Edge
+131,Acquisition,On-device
+138,Acquisition,On-device
+139,Acquisition,On-device
+139,Inference,Edge
+139,Decision-making,Edge
+139,Feature engineering,Local workstation
+139,Training,Local workstation
+142,Acquisition,On-device
+142,Feature engineering,Cloud
+142,Inference,Cloud
+151,Preprocessing,Edge
+151,Feature engineering,Edge
+151,Inference,Edge
+154,Acquisition,On-device
+154,Preprocessing,Edge
+154,Inference,Server
+157,Acquisition,On-device
+157,Preprocessing,Cloud
+157,Feature engineering,Cloud
+157,Training,Cloud
+157,Inference,Cloud
+157,Decision-making,Cloud
+161,Acquisition,On-device
+161,Storage,Server
+162,Acquisition,On-device
+162,Preprocessing,Cloud
+162,Feature engineering,Cloud
+162,Inference,Cloud
+162,Decision-making,Cloud
+162,Storage,Cloud
+165,Acquisition,On-device
+165,Preprocessing,Edge
+165,Feature engineering,Edge
+165,Inference,Edge
+165,Fusion,Edge
+165,Decision-making,Edge
+172,Acquisition,On-device
+172,Storage,On-device
+172,Preprocessing,Server
+172,Feature engineering,Server
+172,Inference,Server
+172,Decision-making,Server
+176,Acquisition,On-device
+176,Feature engineering,Edge
+176,Inference,Edge
+176,Feature engineering,Local workstation
+176,Training,Local workstation
+176,Inference,Local workstation
+177,Feature engineering,Edge
+177,Inference,Edge
+177,Preprocessing,Cloud
+177,Feature engineering,Cloud
+177,Training,Cloud
+177,Evaluation,Cloud
+178,Acquisition,On-device
+178,Training,Federated nodes
+178,Model updating,Federated nodes
+178,Model updating,Federated server
+191,Acquisition,On-device
+191,Inference,Edge
+191,Feature engineering,Federated nodes
+191,Training,Federated nodes
+191,Model updating,Federated nodes
+191,Model updating,Federated server
+192,Preprocessing,Federated nodes
+192,Feature engineering,Federated nodes
+192,Training,Federated nodes
+192,Inference,Federated nodes
+192,Fusion,Federated nodes
+192,Model updating,Federated nodes
+192,Model updating,Federated server
+192,Fusion,Federated server
+194,Training,Federated nodes
+194,Model updating,Federated nodes
+194,Evaluation,Federated nodes
+194,Model updating,Federated server
+194,Training,Federated server
+197,Acquisition,On-device
+197,Feature engineering,Edge
+197,Inference,Edge
+197,Preprocessing,Edge
+197,Decision-making,Edge
+211,Preprocessing,Edge
+211,Feature engineering,Edge
+211,Inference,Edge
+211,Training,Local workstation
+222,Acquisition,On-device
+222,Preprocessing,Edge
+222,Inference,Edge
+222,Decision-making,Edge
+228,Preprocessing,Federated nodes
+228,Training,Federated nodes
+228,Inference,Federated nodes
+228,Model updating,Federated server
+228,Training,Federated server
+228,Fusion,Federated server
+230,Acquisition,On-device
+230,Preprocessing,Edge
+230,Inference,Edge
+230,Storage,Edge
+230,Storage,Cloud
+230,Other,Cloud
+230,Decision-making,Cloud
+230,Inference,Cloud
+232,Acquisition,On-device
+232,Decision-making,On-device
+232,Storage,Local workstation
+232,Preprocessing,Local workstation
+232,Training,Local workstation
+232,Inference,Local workstation
+232,Evaluation,Local workstation
+232,Decision-making,Local workstation
+234,Acquisition,On-device
+234,Preprocessing,Cloud
+234,Feature engineering,Cloud
+234,Inference,Cloud
+234,Feature engineering,Local workstation
+234,Training,Local workstation
+234,Inference,Local workstation
+235,Acquisition,On-device
+235,Preprocessing,Edge
+235,Feature engineering,Edge
+235,Inference,Edge
+240,Acquisition,On-device
+240,Preprocessing,On-device
+240,Preprocessing,Cloud
+240,Feature engineering,Cloud
+249,Acquisition,On-device
+249,Feature engineering,Local workstation
+249,Training,Local workstation
+249,Inference,Local workstation
+249,Evaluation,Local workstation
+252,Acquisition,On-device
+252,Decision-making,On-device
+252,Inference,Cloud
+252,Other,Cloud
+252,Training,Local workstation
+252,Evaluation,Local workstation
+257,Acquisition,On-device
+257,Decision-making,On-device
+257,Storage,Edge
+257,Decision-making,Edge
+257,Storage,Server
+260,Acquisition,On-device
+260,Storage,Server
+260,Preprocessing,Server
+260,Feature engineering,Server
+260,Inference,Cloud
+260,Decision-making,Cloud
+260,Decision-making,Local workstation
+264,Acquisition,On-device
+266,Acquisition,On-device
+266,Storage,On-device
+266,Decision-making,On-device
+266,Evaluation,On-device
+266,Preprocessing,Edge
+266,Inference,Edge
+266,Decision-making,Edge
+266,Training,Cloud
+266,Inference,Cloud
+266,Storage,Cloud
+266,Storage,Server
+270,Acquisition,On-device
+270,Feature engineering,Cloud
+270,Other,Cloud
+271,Storage,Federated nodes
+271,Training,Federated nodes
+271,Inference,Federated nodes
+271,Model updating,Federated nodes
+271,Training,Federated server
+271,Model updating,Federated server
+278,Acquisition,On-device
+278,Inference,Cloud
+278,Storage,Cloud
+278,Decision-making,Cloud
+278,Feature engineering,Cloud
+278,Training,Cloud
+278,Evaluation,Cloud
+279,Acquisition,On-device
+279,Decision-making,On-device
+279,Training,Local workstation
+279,Training,Cloud
+281,Acquisition,On-device
+281,Inference,Edge
+281,Fusion,Edge
+281,Training,Local workstation
+291,Acquisition,On-device
+292,Acquisition,On-device
+292,Decision-making,On-device
+292,Storage,On-device
+292,Storage,Cloud
+292,Preprocessing,Cloud
+292,Training,Cloud
+292,Inference,Cloud
+292,Decision-making,Cloud
+292,Feature engineering,Local workstation
+292,Training,Local workstation
+292,Inference,Local workstation
+295,Storage,Federated nodes
+295,Training,Federated nodes
+295,Model updating,Federated nodes
+295,Model updating,Federated server
+295,Fusion,Federated server
+304,Training,Federated nodes
+304,Model updating,Federated nodes
+304,Evaluation,Federated nodes
+304,Training,Federated server
+304,Model updating,Federated server
+305,Storage,Federated nodes
+305,Training,Federated nodes
+305,Storage,Blockchain network
+305,Model updating,Blockchain network
+305,Training,Local workstation
+305,Inference,Local workstation
+308,Acquisition,On-device
+308,Decision-making,On-device
+308,Storage,Server
+308,Preprocessing,Server
+308,Feature engineering,Server
+308,Inference,Server
+308,Decision-making,Server
+308,Training,Local workstation
+312,Acquisition,On-device
+312,Decision-making,On-device
+312,Feature engineering,Cloud
+312,Inference,Cloud
+312,Decision-making,Cloud
+312,Preprocessing,Local workstation
+312,Training,Local workstation
+312,Inference,Local workstation
+312,Evaluation,Local workstation
+320,Inference,Edge
+320,Feature engineering,Local workstation
+320,Training,Local workstation
+320,Inference,Local workstation
+320,Evaluation,Local workstation
+328,Acquisition,On-device
+328,Preprocessing,Edge
+328,Feature engineering,Edge
+328,Inference,Edge
+328,Decision-making,Edge
+336,Acquisition,On-device
+336,Storage,On-device
+336,Inference,Edge
+336,Training,Local workstation
+336,Inference,Local workstation
+336,Fusion,Local workstation
+336,Evaluation,Local workstation
+359,Preprocessing,Edge
+359,Feature engineering,Edge
+359,Decision-making,Edge
+359,Storage,Cloud
+359,Feature engineering,Local workstation
+359,Training,Local workstation
+359,Evaluation,Local workstation
+359,Decision-making,Local workstation
+363,Acquisition,On-device
+363,Storage,Cloud
+363,Inference,Cloud
+363,Decision-making,Cloud
+363,Model updating,Cloud
+363,Feature engineering,Local workstation
+363,Training,Local workstation
+363,Inference,Local workstation
+363,Evaluation,Local workstation
+365,Acquisition,On-device
+365,Preprocessing,Server
+365,Other,Server
+365,Feature engineering,Server
+367,Acquisition,On-device
+367,Storage,On-device
+374,Acquisition,On-device
+374,Preprocessing,Server
+374,Other,Server
+374,Feature engineering,Server
+380,Inference,Edge
+381,Acquisition,On-device
+381,Preprocessing,Edge
+381,Inference,Edge
+381,Inference,Cloud
+381,Training,Local workstation
+382,Acquisition,On-device
+382,Preprocessing,Edge
+382,Inference,Edge
+394,Acquisition,On-device
+394,Decision-making,On-device
+394,Preprocessing,Edge
+394,Storage,Server
+394,Inference,Server
+394,Decision-making,Server
+398,Training,Federated nodes
+398,Model updating,Federated nodes
+398,Model updating,Federated server
+398,Preprocessing,Local workstation
+398,Training,Local workstation
+400,Acquisition,On-device
+400,Storage,Local workstation
+400,Inference,Edge
+402,Preprocessing,Federated nodes
+402,Training,Federated nodes
+402,Inference,Federated nodes
+402,Model updating,Federated nodes
+402,Training,Cloud
+402,Evaluation,Cloud
+402,Inference,Edge
+403,Acquisition,On-device
+403,Storage,Local workstation
+403,Training,Local workstation
+403,Inference,Local workstation
+403,Evaluation,Local workstation
+416,Acquisition,On-device
+416,Preprocessing,Local workstation
+416,Feature engineering,Local workstation
+416,Training,Local workstation
+416,Inference,Local workstation
+416,Inference,Edge
+418,Training,Local workstation
+418,Evaluation,Local workstation
+430,Inference,Edge
+431,Acquisition,On-device
+431,Storage,Federated nodes
+431,Training,Federated nodes
+431,Inference,Federated nodes
+431,Evaluation,Federated nodes
+431,Model updating,Federated server
+444,Acquisition,On-device
+444,Preprocessing,Edge
+444,Inference,Edge
+444,Decision-making,Edge
+444,Inference,Cloud
+444,Explainability,Cloud
+444,Model updating,Cloud
+444,Training,Local workstation
+445,Acquisition,On-device
+445,Preprocessing,Edge
+445,Storage,Cloud
+445,Inference,Cloud
+445,Fusion,Cloud
+445,Training,Local workstation
+445,Evaluation,Local workstation
+446,Training,Local workstation
+446,Inference,Local workstation
+446,Evaluation,Local workstation
+471,Inference,Local workstation
+471,Inference,Edge
+472,Preprocessing,Cloud
+472,Feature engineering,Cloud
+472,Training,Cloud
+472,Inference,Cloud
+472,Evaluation,Cloud
+472,Inference,Edge
+472,Acquisition,On-device

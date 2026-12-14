@@ -1,0 +1,11 @@
+﻿Architectural layer,Architectural layer group,Observed,Studies,Percentage of corpus
+On-device,On-device,True,69,75.0
+Edge,Edge,True,40,43.47826086956522
+Fog,Fog,True,1,1.0869565217391304
+Local workstation,Local workstation,True,36,39.130434782608695
+Cloud,Cloud,True,37,40.21739130434783
+Server,Server,True,11,11.956521739130435
+Federated nodes,Federated nodes,True,12,13.043478260869565
+Federated server,Federated server,True,10,10.869565217391305
+Blockchain network,Blockchain network,True,1,1.0869565217391304
+Not reported,Not reported,False,0,0.0

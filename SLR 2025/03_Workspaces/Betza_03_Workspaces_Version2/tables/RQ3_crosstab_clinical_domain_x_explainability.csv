@@ -1,0 +1,8 @@
+Clinical/Healthcare domain,Dedicated XAI methods,Intrinsic interpretability mechanisms,No explainability
+Cardiovascular disorders,0,0,1
+Mental health,2,1,7
+Neurological disorders,4,6,21
+Other disorders / healthcare applications,2,1,8
+Respiratory disorders,2,6,23
+Sleep-related disorders,0,0,8
+Speech/voice and communication disorders,2,0,2

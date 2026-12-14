@@ -1,0 +1,172 @@
+﻿Study ID,Title,Are the study aims or research questions stated?,Is the targeted healthcare application domain described?,Is the main contribution of the proposed method or system described?,Does the manuscript explain why biosound signals are used for the targeted healthcare application?,Does the manuscript justify the proposed computational architecture in relation to the intended healthcare application?,Is the origin of the dataset(s) reported?,Is the type of biosound data described?,Is the data validation strategy described?,Is the computational architecture or intended deployment environment described?,Are quantitative study results reported and interpreted?,Does the manuscript discuss the main study findings?,Does the manuscript discuss the study limitations?,Are the study results compared with those of related studies or state-of-the-art methods?,Does the discussion identify future research directions or practical implications for healthcare applications?,Total Score,Final Decision,Validated Score
+2.0,"A cognitive IoT-based framework for effective diagnosis of 
+COVID-19 using multimodal data.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+9.0,"A deep learning-based telemonitoring application to
+ automatically assess oral diadochokinesis in patients w
+ith bulbar amyotrophic lateral sclerosis",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+10.0,"A Facial and Vocal Expression Based Comprehensive
+Framework for Real-Time Student Stress Monitoring in
+ an IoT-Fog-Cloud Environment",1.0,1.0,1.0,1.0,1.0,0.5,1.0,0.5,1.0,1.0,1.0,1.0,1.0,1.0,13.0,Include (read full article),13.0
+11.0,"A Generic Deep Learning Based Cough Analysis System
+ From Clinically Validated Samples for Point-of-Need Covid-19 Test and Severity Levels",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+13.0,"A Hybrid Feature Selection and Machine Learning Approach
+ for Parkinson’s Disease Detection from Voice Signals in IoT-Enabled 6G Networks",1.0,1.0,1.0,0.5,0.5,1.0,1.0,1.0,0.5,1.0,1.0,0.0,1.0,1.0,11.5,Include (read full article),11.5
+18.0,"A Mobile Application for Smart Computer-Aided 
+Self-Administered Testing of Cognition, Speech, and Motor Impairment.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+19.0,"A mobile application using automatic speech analysis for
+ classifying Alzheimer's disease and mild cognitive impairment",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+21.0,"A mobile-assisted voice condition analysis system for
+ Parkinson’s disease: assessment of usability conditions",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+23.0,"A multimodal dialog approach to mental state characterization
+ in clinically depressed, anxious, and suicidal populations.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+32.0,"A Novel Snore Detection and Suppression Method for 
+a Flexible Patch With MEMS Microphone and Accelerometer",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,0.5,1.0,13.0,Include (read full article),13.0
+37.0,"A robust intelligence regression model for monitoring 
+Parkinson's disease based on speech signals",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+51.0,"AI4COVID-19: AI enabled preliminary diagnosis for 
+COVID-19 from cough samples via an app.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+52.0,"AIoT-based embedded systems optimization using feature
+ selection for Parkinson's disease diagnosis through speech disorders",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+55.0,"An algorithm for Parkinson's disease speech classification 
+based on isolated words analysis.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+57.0,"An efficient disease prediction framework based on 
+optimized machine learning models for a smart healthcare application",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+59.0,"An FPGA Prototype for Parkinson’s Disease Detection 
+using Machine Learning on Voice Signal",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+60.0,"An Intelligent Mobile-Enabled System for
+ Diagnosing Parkinson Disease: Development and Validation of a Speech Impairment Detection System.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+77.0,"Artificial intelligence-based covid-19 detection using 
+cough records",1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,0.5,0.0,1.0,12.0,Include (read full article),12.0
+78.0,"Artificial Intelligence-Based Speech Analysis System for
+ Medical Support",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,0.0,1.0,12.5,Include (read full article),12.5
+110.0,"Cloud-assisted Parkinson disease identification system
+ for remote patient monitoring and diagnosis in the smart healthcare applications",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+111.0,"Cloud-Based Parkinson’s Disease Diagnosis Using 
+Machine Learning",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+121.0,"Convergence of Artificial Intelligence and Internet of Things
+ in Smart Healthcare: A Case Study of Voice Pathology Detection",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+123.0,"Cough-E: A multimodal, privacy-preserving cough detection 
+algorithm for the edge",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+131.0,"Deep learning and machine learning-based voice analysis
+ for the detection of COVID-19: A proposal and comparison of architectures.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+138.0,"Detection of COVID-19 in smartphone-based breathing
+ recordings: A pre-screening deep learning tool.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+139.0,"Detection of Speech Impairments Using Cepstrum, 
+Auditory Spectrogram and Wavelet Time Scattering Domain Features",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+142.0,"Development and validation of a machine learning-based
+ vocal predictive model for major depressive disorder",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,13.5,Include (read full article),13.5
+151.0,"Diagnosis of Parkinson's Disease Using Convolutional 
+Neural Network-Based Audio Signal Processing on FPGA",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.5,12.5,Include (read full article),12.5
+154.0,"Digital cough monitoring - A potential predictive acoustic
+ biomarker of clinical outcomes in hospitalized COVID-19 patients.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,13.5,Include (read full article),13.5
+157.0,"Digital Twin-Based Healthcare System (DTHS) for Earlier
+ Parkinson Disease Identification and Diagnosis Using Optimized Fuzzy Based k-Nearest Neighbor Classifier Model",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,13.0,Include (read full article),13.0
+161.0,"Early detection of Parkinson's disease: Machine learning-based
+ prediction of UPDRS Part III scores in de novo patients using smartphone assessments",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+162.0,"Early Diagnosis of Pneumonia and Chronic Obstructive 
+Pulmonary Disease with a Smart Stethoscope with Cloud Server-Embedded Machine Learning in the  Post-COVID-19 Era.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+165.0,"Edge Computing System for Automatic Detection of 
+Chronic Respiratory Diseases Using Audio Analysis.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+172.0,"Electret-based flexible pressure sensor for respiratory diseases
+ auxiliary diagnosis system using machine learning technique",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,13.0,Include (read full article),13.0
+176.0,"Emotion recognition using speech and neural structured 
+learning to facilitate edge intelligence",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,13.0,Include (read full article),13.0
+177.0,"Empowering Healthcare: TinyML for Precise Lung 
+Disease Classification",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+178.0,"Empowering Remote Healthcare With Federated Learning 
+for Early Diagnosis of Pulmonary Disease",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,13.0,Include (read full article),13.0
+191.0,Federated few-shot learning for cough classification with edge devices,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+192.0,"Federated learning and deep learning framework for
+ MRI image and speech signal-based multi-modal depression detection.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,1.0,1.0,1.0,13.5,Include (read full article),13.5
+194.0,"FedOcw: optimized federated learning for cross-lingual
+ speech-based Parkinson's disease detection.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+197.0,FluNet: An AI-Enabled Influenza-Like Warning System.,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,13.5,Include (read full article),13.5
+211.0,"Hierarchical Embedded System Based on FPGA for 
+Classification of Respiratory Diseases",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+222.0,In-Home Sleep Monitoring using Edge Intelligence,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,0.5,1.0,13.0,Include (read full article),13.0
+228.0,"Integrative Federated Learning Framework for 
+Multimodal Parkinson’s Disease Biomarker Fusion †",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,13.5,Include (read full article),13.5
+230.0,Intelligent IoT Framework for Indoor Healthcare Monitoring of Parkinson's Disease Patient,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+232.0,"IoT Healthcare: Design of Smart and Cost-Effective Sleep 
+Quality Monitoring System",1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,13.0,Include (read full article),13.0
+234.0,"IoT-Based Framework for COVID-19 Detection Using 
+Machine Learning Techniques",1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,1.0,1.0,1.0,13.5,Include (read full article),13.5
+235.0,"JLeNeT: Jaccard LeNet for Parkinson's disease detection 
+and severity level classification using voice signal in IoT environment.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,0.0,1.0,1.0,12.5,Include (read full article),12.5
+240.0,"Longitudinal voice monitoring in a decentralized Bring 
+Your Own Device trial for respiratory illness detection",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+249.0,"Machine learning-based classification of Parkinson's disease 
+using acoustic features: Insights from multilingual speech tasks",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+252.0,"mDRA: A Multimodal Depression Risk Assessment Model
+ Using Audio and Text",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+257.0,"Modeling of Child Stress-State Identification Based
+ on Biometric Information in Mobile Environment",1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,1.0,1.0,0.5,0.5,1.0,12.5,Include (read full article),12.5
+260.0,"MoodMon: novel optimization of bipolar disorder
+ monitoring through patient-driven voice parameter submission and AI technology.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+264.0,"Multi-Modal Point-of-Care Diagnostics for COVID-19
+ Based on Acoustics and Symptoms.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+266.0,"Multi-task learning neural networks for breath sound
+ detection and classification in pervasive healthcare",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+270.0,"Multimodal digital assessment of depression with 
+actigraphy and app in Hong Kong Chinese",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+271.0,"Multimodal Fusion Multi-Task Learning Network Based on
+ Federated Averaging for SDB Severity Diagnosis",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+278.0,"Nocturnal sleep sounds classification with artificial
+ neural network for sleep monitoring",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+279.0,"Novel CNN-GRU Framework For Snoring Event Prediction - 
+Vibrating Alert",1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,1.0,0.0,1.0,1.0,12.5,Include (read full article),12.5
+281.0,"OMER-NPU: on-device multimodal emotion recognition 
+on neural processing unit for low latency and power consumption",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,0.5,1.0,13.0,Include (read full article),13.0
+291.0,"Pay attention to the speech: COVID-19 diagnosis using
+ machine learning and crowdsourced respiratory and speech recordings",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+292.0,"PD-DETECTOR: A sustainable and computationally 
+intelligent mobile application model for Parkinson's disease severity assessment",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.5,12.5,Include (read full article),12.5
+295.0,"Personalized federated adaptive transformer ensemble 
+(FATE) model for COPD detection utilizing spatial and temporal features in respiratory sound analysis",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+304.0,"Privacy Preserved Brain Disorder Diagnosis 
+Using Federated Learning",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,13.5,Include (read full article),13.5
+305.0,"Privacy-Centric Multi-Class Detection of COVID 19 Through
+ Breathing Sounds and Chest X-Ray Images: Blockchain and Optimized Neural Networks",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+308.0,"Project Achoo: A Practical Model and Application for 
+COVID-19 Detection From Recordings of Breath, Voice, and Cough",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+312.0,"QUCoughScope: An Intelligent Application to Detect 
+COVID-19 Patients Using Cough and Breath Sounds",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+320.0,"Resilient embedded system for classification
+ respiratory diseases in a real time",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+328.0,"Screening for obstructive sleep apnea with novel hybrid a
+coustic smartphone app technology.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+336.0,"Separating obstructive and central respiratory events 
+during sleep using breathing sounds: Utilizing transfer learning on deep convolutional networks",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,13.5,Include (read full article),13.5
+359.0,"Symptom tracking and experimentation platform for
+ covid-19 or similar infections",1.0,1.0,1.0,1.0,1.0,0.5,1.0,0.5,1.0,1.0,1.0,0.5,1.0,1.0,12.5,Include (read full article),12.5
+363.0,"Telemonitoring Parkinson’s disease using machine learning
+ by combining tremor and voice analysis",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+365.0,"The Accuracy of Speech and Linguistic Analysis in Early
+ Diagnostics of Neurocognitive Disorders in a Memory Clinic Setting",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+367.0,"The ChAMP App: A Scalable mHealth Technology for
+ Detecting Digital Phenotypes of Early Childhood Mental Health",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+374.0,"The Reliability and Clinical Validation of Automatically-Derived 
+Verbal Memory Features of the Verbal Learning Test in Early Diagnostics of Cognitive Impairment",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+380.0,"Towards the Development of the Clinical Decision 
+Support System for the Identification of Respiration Diseases via Lung Sound Classification Using  1D-CNN.",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+381.0,"Ubi-AD: Towards Ubiquitous, Passive Alzheimer Detection
+ using the Smartwatch",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+382.0,"Ubi-Asthma: Toward Ubiquitous Asthma Detection 
+Using the Smartwatch",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1.0,13.0,Include (read full article),13.0
+394.0,"Wearable bracelet and machine learning for remote diagnosis
+ and pandemic infection detection",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+398.0,"Weighted aggregation through probability based ranking: 
+An optimized federated learning architecture to classify respiratory diseases",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+400.0,"Wide-Bandwidth Nanocomposite-Sensor Integrated 
+Smart Mask for Tracking Multiphase Respiratory Activities",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+402.0,A Contextual Multimodal Federated Transformer with dual distillation for decentralized chronic obstructive pulmonary disease related lung pathology classification,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+403.0,A Dual-Stream Signal Processing Framework for Velcro Crackle Detection in Idiopathic Pulmonary Fibrosis Using Electronic Stethoscope Instrumentation,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+416.0,AuraVox: mmWave-Augmented Audio Pipeline for Nonintrusive Emotion Sensing in Complex IoT Environments,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+418.0,BCMA-MBF: Research on depression prediction based on bidirectional cross-modal attention with multi-task linear fusion,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+430.0,Explainable AI (XAI) for Dysarthric Speech Detection Using Sequential Attention and Convolutional-Temporal Frameworks on Consumer Healthcare Devices,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0,13.5,Include (read full article),13.5
+431.0,Federated learning for cognitive impairment detection using speech data.,1.0,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+444.0,Multimodal Deep Learning for Pneumonia Detection Using Wearable Sensors: Toward an Edge-Cloud Framework,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+445.0,Multimodal diagnosis of Parkinson’s disease with an internet-based collaborative agent architecture of medical language models,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+446.0,Optimizing Deep Neural Networks for EEG-Based Speech Recognition: A Multimodal Approach to Assistive Communication,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+471.0,Voice-based Parkinson's disease detection: a clinically validated lightweight framework via multi-task knowledge distillation,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0
+472.0,Voice-driven Parkinson’s detection using bidirectional long short-term memory and attention on mobile-recorded speech,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,14.0,Include (read full article),14.0

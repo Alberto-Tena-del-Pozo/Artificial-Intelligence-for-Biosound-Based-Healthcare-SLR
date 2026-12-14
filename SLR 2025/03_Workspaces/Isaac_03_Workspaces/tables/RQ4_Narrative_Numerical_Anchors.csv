@@ -1,0 +1,106 @@
+﻿Analytical dimension,Category,Representation,n,Percentage of corpus,Denominator,Reporting status
+Architectural deployment strategy,Cloud,Single-label,31,33.69565217391305,92,Substantive category
+Architectural deployment strategy,Edge,Single-label,30,32.608695652173914,92,Substantive category
+Architectural deployment strategy,Edge–Cloud,Single-label,12,13.043478260869565,92,Substantive category
+Architectural deployment strategy,Federated Edge,Single-label,12,13.043478260869565,92,Substantive category
+Architectural deployment strategy,Local,Single-label,6,6.521739130434782,92,Substantive category
+Architectural deployment strategy,Edge–Fog–Cloud,Single-label,1,1.0869565217391304,92,Substantive category
+Computational operations,Biosound acquisition,Multi-label,69,75.0,92,Substantive category
+Computational operations,Model inference,Multi-label,69,75.0,92,Substantive category
+Computational operations,Model training,Multi-label,51,55.434782608695656,92,Substantive category
+Computational operations,Feature extraction,Multi-label,44,47.82608695652174,92,Substantive category
+Computational operations,Signal preprocessing,Multi-label,35,38.04347826086957,92,Substantive category
+Computational operations,Data storage,Multi-label,33,35.869565217391305,92,Substantive category
+Computational operations,Result generation,Multi-label,20,21.73913043478261,92,Substantive category
+Computational operations,Performance evaluation,Multi-label,18,19.565217391304348,92,Substantive category
+Computational operations,Visualisation,Multi-label,18,19.565217391304348,92,Substantive category
+Computational operations,Alert generation,Multi-label,14,15.217391304347828,92,Substantive category
+Computational operations,Data acquisition,Multi-label,14,15.217391304347828,92,Substantive category
+Computational operations,Feature selection,Multi-label,13,14.130434782608695,92,Substantive category
+Computational operations,Model aggregation,Multi-label,12,13.043478260869565,92,Substantive category
+Computational operations,Model synchronisation,Multi-label,11,11.956521739130435,92,Substantive category
+Computational operations,Model updating,Multi-label,11,11.956521739130435,92,Substantive category
+Computational operations,Decision fusion,Multi-label,7,7.608695652173914,92,Substantive category
+Computational operations,Model evaluation,Multi-label,7,7.608695652173914,92,Substantive category
+Computational operations,Feature transformation,Multi-label,6,6.521739130434782,92,Substantive category
+Computational operations,Signal processing,Multi-label,6,6.521739130434782,92,Substantive category
+Computational operations,Classification,Multi-label,5,5.434782608695652,92,Substantive category
+Computational operations,Data augmentation,Multi-label,4,4.3478260869565215,92,Substantive category
+Computational operations,Data management,Multi-label,4,4.3478260869565215,92,Substantive category
+Computational operations,Decision making,Multi-label,4,4.3478260869565215,92,Substantive category
+Computational operations,Speech-to-text transcription,Multi-label,4,4.3478260869565215,92,Substantive category
+Computational operations,Data preprocessing,Multi-label,3,3.260869565217391,92,Substantive category
+Computational operations,Model compression,Multi-label,3,3.260869565217391,92,Substantive category
+Computational operations,Model optimisation,Multi-label,3,3.260869565217391,92,Substantive category
+Computational operations,Multimodal fusion,Multi-label,3,3.260869565217391,92,Substantive category
+Computational operations,Severity assessment,Multi-label,2,2.1739130434782608,92,Substantive category
+Computational operations,Signal quality assessment,Multi-label,2,2.1739130434782608,92,Substantive category
+Computational operations,Statistical analysis,Multi-label,2,2.1739130434782608,92,Substantive category
+Computational operations,Data analysis,Multi-label,1,1.0869565217391304,92,Substantive category
+Computational operations,Data integration,Multi-label,1,1.0869565217391304,92,Substantive category
+Computational operations,Decision support,Multi-label,1,1.0869565217391304,92,Substantive category
+Computational operations,Event counting,Multi-label,1,1.0869565217391304,92,Substantive category
+Computational operations,Event detection,Multi-label,1,1.0869565217391304,92,Substantive category
+Computational operations,Explainability analysis,Multi-label,1,1.0869565217391304,92,Substantive category
+Computational operations,Model storage,Multi-label,1,1.0869565217391304,92,Substantive category
+Computational operations,Monitoring,Multi-label,1,1.0869565217391304,92,Substantive category
+Computational operations,Signal segmentation,Multi-label,1,1.0869565217391304,92,Substantive category
+Operation stages,Acquisition,Multi-label,69,75.0,92,Substantive category
+Operation stages,Inference,Multi-label,69,75.0,92,Substantive category
+Operation stages,Feature engineering,Multi-label,52,56.52173913043478,92,Substantive category
+Operation stages,Training,Multi-label,52,56.52173913043478,92,Substantive category
+Operation stages,Preprocessing,Multi-label,48,52.17391304347826,92,Substantive category
+Operation stages,Decision-making,Multi-label,35,38.04347826086957,92,Substantive category
+Operation stages,Storage,Multi-label,34,36.95652173913043,92,Substantive category
+Operation stages,Evaluation,Multi-label,27,29.347826086956523,92,Substantive category
+Operation stages,Model updating,Multi-label,15,16.304347826086957,92,Substantive category
+Operation stages,Fusion,Multi-label,10,10.869565217391305,92,Substantive category
+Operation stages,Other,Multi-label,5,5.434782608695652,92,Substantive category
+Operation stages,Explainability,Multi-label,1,1.0869565217391304,92,Substantive category
+Architectural layers,On-device,Multi-label,69,75.0,92,Substantive category
+Architectural layers,Edge,Multi-label,40,43.47826086956522,92,Substantive category
+Architectural layers,Cloud,Multi-label,37,40.21739130434783,92,Substantive category
+Architectural layers,Local workstation,Multi-label,36,39.130434782608695,92,Substantive category
+Architectural layers,Federated nodes,Multi-label,12,13.043478260869565,92,Substantive category
+Architectural layers,Server,Multi-label,11,11.956521739130435,92,Substantive category
+Architectural layers,Federated server,Multi-label,10,10.869565217391305,92,Substantive category
+Architectural layers,Blockchain network,Multi-label,1,1.0869565217391304,92,Substantive category
+Architectural layers,Fog,Multi-label,1,1.0869565217391304,92,Substantive category
+Infrastructure types,Mobile device,Multi-label,54,58.69565217391305,92,Substantive category
+Infrastructure types,Local workstation,Multi-label,39,42.391304347826086,92,Substantive category
+Infrastructure types,Cloud server,Multi-label,38,41.30434782608695,92,Substantive category
+Infrastructure types,Edge device,Multi-label,24,26.08695652173913,92,Substantive category
+Infrastructure types,Wearable device,Multi-label,17,18.478260869565215,92,Substantive category
+Infrastructure types,Server,Multi-label,13,14.130434782608695,92,Substantive category
+Infrastructure types,Audio device,Multi-label,11,11.956521739130435,92,Substantive category
+Infrastructure types,Smart sensor,Multi-label,9,9.782608695652174,92,Substantive category
+Infrastructure types,Not reported,Multi-label,2,2.1739130434782608,92,Not reported
+Computational capabilities,Not reported,Multi-label,62,67.3913043478261,92,Not reported
+Computational capabilities,GPU-accelerated,Multi-label,27,29.347826086956523,92,Substantive category
+Computational capabilities,CPU-based,Multi-label,2,2.1739130434782608,92,Substantive category
+Computational capabilities,NPU-accelerated,Multi-label,2,2.1739130434782608,92,Substantive category
+Deployment maturity,Concept validation,Single-label,43,46.73913043478261,92,Substantive category
+Deployment maturity,Functional prototype,Single-label,28,30.434782608695656,92,Substantive category
+Deployment maturity,Pilot deployment,Single-label,21,22.82608695652174,92,Substantive category
+Real-time capability,Not reported,Single-label,33,35.869565217391305,92,Not reported
+Real-time capability,"Claimed, not demonstrated",Single-label,31,33.69565217391305,92,Substantive category
+Real-time capability,Computational real-time demonstrated,Single-label,27,29.347826086956523,92,Substantive category
+Real-time capability,Operational real-time demonstrated,Single-label,1,1.0869565217391304,92,Substantive category
+Computational performance,Not reported,Multi-label,46,50.0,92,Not reported
+Computational performance,Runtime performance,Multi-label,30,32.608695652173914,92,Substantive category
+Computational performance,Resource footprint,Multi-label,18,19.565217391304348,92,Substantive category
+Computational performance,Model complexity,Multi-label,15,16.304347826086957,92,Substantive category
+Computational performance,Training efficiency,Multi-label,10,10.869565217391305,92,Substantive category
+Computational performance,Communication efficiency,Multi-label,7,7.608695652173914,92,Substantive category
+Privacy mechanisms,Not reported,Multi-label,50,54.347826086956516,92,Not reported
+Privacy mechanisms,Local processing,Multi-label,25,27.173913043478258,92,Substantive category
+Privacy mechanisms,Raw-data avoidance,Multi-label,16,17.391304347826086,92,Substantive category
+Privacy mechanisms,Federated privacy mechanisms,Multi-label,11,11.956521739130435,92,Substantive category
+Privacy mechanisms,Data minimisation and retention,Multi-label,10,10.869565217391305,92,Substantive category
+Privacy mechanisms,De-identification,Multi-label,10,10.869565217391305,92,Substantive category
+Privacy mechanisms,Access control and authentication,Multi-label,7,7.608695652173914,92,Substantive category
+Privacy mechanisms,Local model training,Multi-label,6,6.521739130434782,92,Substantive category
+Privacy mechanisms,Secure storage,Multi-label,4,4.3478260869565215,92,Substantive category
+Privacy mechanisms,Encryption and secure communication,Multi-label,3,3.260869565217391,92,Substantive category
+Privacy mechanisms,Content filtering,Multi-label,2,2.1739130434782608,92,Substantive category
+Privacy mechanisms,Blockchain-based security,Multi-label,1,1.0869565217391304,92,Substantive category

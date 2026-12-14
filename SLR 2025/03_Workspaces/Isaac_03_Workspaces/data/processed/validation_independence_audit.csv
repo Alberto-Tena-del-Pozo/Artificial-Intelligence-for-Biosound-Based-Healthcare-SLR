@@ -1,0 +1,93 @@
+﻿Study ID,Validation RAW,Subject independence explicitly identified,Speaker independence explicitly identified,Validation independence
+2,Hold-out validation (75%/25%).,False,False,Not explicitly subject-independent
+9,Hold-out validation (80/20); Not explicitly subject-independent.,False,False,Not explicitly subject-independent
+10,Hold-out validation.,False,False,Not explicitly subject-independent
+11,Stratified 10-fold cross-validation (sample-level folds; data pooled from two centres).,False,False,Not explicitly subject-independent
+13,2-fold cross-validation; 5-fold cross-validation; 10-fold cross-validation.,False,False,Not explicitly subject-independent
+18,"10-fold cross-validation; Subject-independent hold-out validation (multimodal hybrid model); Hold-out validation (speech BiLSTM model, overlapping subjects).",True,False,Subject-independent evaluation
+19,Nested Leave-One-Out Cross-Validation (LOOCV); Subject-independent evaluation.,True,False,Subject-independent evaluation
+21,Repeated stratified hold-out validation (75/25); Cross-dataset validation.; Subject-independent evaluation.,True,False,Subject-independent evaluation
+23,Leave-One-Subject-Out (LOSO) cross-validation. Subject-independent evaluation.,True,False,Subject-independent evaluation
+32,Hold-out validation (80/20).,False,False,Not explicitly subject-independent
+37,Hold-out validation (70/30); 10-fold cross-validation,False,False,Not explicitly subject-independent
+51,5-fold cross-validation.,False,False,Not explicitly subject-independent
+52,Leave-One-Out Cross-Validation (LOOCV); Stratified 5-fold cross-validation.,False,False,Not explicitly subject-independent
+55,Speaker-independent hold-out validation (70/30); 10-fold cross-validation; Repeated evaluation over five random train-test splits; Cross-corpus validation on an independent external dataset.,False,True,Subject-independent evaluation
+57,Hold-out validation (75/25).,False,False,Not explicitly subject-independent
+59,Hold-out validation (70/30); 10-fold cross-validation.,False,False,Not explicitly subject-independent
+60,5-fold cross-validation; External validation on an independent hospital cohort; Hold-out validation (4:1:1).,False,False,Not explicitly subject-independent
+77,None reported,False,False,Not explicitly subject-independent
+78,Hold-out validation; Independent test-set validation.,False,False,Not explicitly subject-independent
+110,Random hold-out validation.,False,False,Not explicitly subject-independent
+111,Hold-out validation (70/30).,False,False,Not explicitly subject-independent
+121,Hold-out validation.,False,False,Not explicitly subject-independent
+123,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation; Subject-independent hold-out validation.,True,False,Subject-independent evaluation
+131,Subject-independent hold-out validation (85/15).,True,False,Subject-independent evaluation
+138,Subject-independent Leave-One-Out Cross-Validation (LOOCV).,True,False,Subject-independent evaluation
+139,Hold-out validation (70/30 split).,False,False,Not explicitly subject-independent
+142,Repeated random sub-sampling validation (10 iterations; 80/20 split),False,False,Not explicitly subject-independent
+151,10-fold cross-validation.,False,False,Not explicitly subject-independent
+154,Repeated 5-fold cross-validation; External validation.,False,False,Not explicitly subject-independent
+157,Hold-out validation; 3-fold cross-validation.,False,False,Not explicitly subject-independent
+161,Hold-out validation (80/20); 5-fold cross-validation; External validation on an independent cohort.,False,False,Not explicitly subject-independent
+162,Hold-out validation (80/20); External Validation,False,False,Not explicitly subject-independent
+165,Subject-independent hold-out validation (70/30); 5-fold cross-validation; External validation.,True,False,Subject-independent evaluation
+172,None reported,False,False,Not explicitly subject-independent
+176,5-fold cross-validation.,False,False,Not explicitly subject-independent
+177,Hold-out validation (72/10/18).,False,False,Not explicitly subject-independent
+178,Hold-out validation (80/20); 5-fold cross-validation.,False,False,Not explicitly subject-independent
+191,"Cross-validation (novel-class splits: two of eight cough types held out per split); Federated validation (five simulated local clients, each with local base and novel sets).",False,False,Not explicitly subject-independent
+192,None reported,False,False,Not explicitly subject-independent
+194,Hold-out validation (non-overlapping local training and test sets per client); Federated validation (per-client evaluation on local test nodes across five multilingual scenarios).,False,False,Not explicitly subject-independent
+197,Independent hold-out validation.,False,False,Not explicitly subject-independent
+211,Hold-out validation (60/20/20).,False,False,Not explicitly subject-independent
+222,Hold-out validation (60/20/20).,False,False,Not explicitly subject-independent
+228,Hold-out validation (80/20);,False,False,Not explicitly subject-independent
+230,"Repeated cross-validation (1,000 iterations)",False,False,Not explicitly subject-independent
+232,"Repeated random hold-out validation (2/3 training, 1/3 testing; 10 repetitions); 10-fold cross-validation.",False,False,Not explicitly subject-independent
+234,Hold-out validation (70/30).,False,False,Not explicitly subject-independent
+235,Hold-out validation; k-fold cross-validation,False,False,Not explicitly subject-independent
+240,Participant-independent hold-out validation (80/20); Three-times repeated stratified 5-fold cross-validation; Independent validation on separate participant cohorts.,True,False,Subject-independent evaluation
+249,10-fold cross-validation,False,False,Not explicitly subject-independent
+252,Participant-independent 3-fold cross-validation,True,False,Subject-independent evaluation
+257,10-fold cross-validation,False,False,Not explicitly subject-independent
+260,"Prospective real-world clinical validation against psychiatrist clinical evaluations (HDRS, YMRS, CGI).",False,False,Not explicitly subject-independent
+264,Stratified subject-independent 5-fold cross-validation; Subject-independent hold-out validation (80/20); Temporal validation on post-development sets.,True,False,Subject-independent evaluation
+266,Patient-independent hold-out validation (70/20/10),True,False,Subject-independent evaluation
+270,Leave-One-Out Cross-Validation (LOOCV).,False,False,Not explicitly subject-independent
+271,Patient-level hold-out validation (80/10/10); Cross-site validation; Repeated validation (5 runs with different random seeds).,False,False,Not explicitly subject-independent
+278,5-fold cross-validation,False,False,Not explicitly subject-independent
+279,Not reported,False,False,Not explicitly subject-independent
+281,Hold-out validation.,False,False,Not explicitly subject-independent
+291,Hold-out validation (80/20); External validation.,False,False,Not explicitly subject-independent
+292,Hold-out validation (80/20).,False,False,Not explicitly subject-independent
+295,Stratified cross-validation; Patient-level cross-site federated validation across 10 simulated healthcare institutions.,False,False,Not explicitly subject-independent
+304,Hold-out validation (75/25); Cross-node federated validation across two simulated clients.,False,False,Not explicitly subject-independent
+305,Hold-out validation (80/20/10).,False,False,Not explicitly subject-independent
+308,10-fold cross-validation; External validation on an independent real-world mobile application dataset; 5-fold cross-validation.,False,False,Not explicitly subject-independent
+312,5-fold cross-validation,False,False,Not explicitly subject-independent
+320,Hold-out validation (80/20); 4-fold cross-validation (training set),False,False,Not explicitly subject-independent
+328,Independent hold-out validation,False,False,Not explicitly subject-independent
+336,Hold-out validation (test set of 661 events; remaining events split 90/10 for training and validation); 3-fold cross-validation,False,False,Not explicitly subject-independent
+359,None reported,False,False,Not explicitly subject-independent
+363,10-fold cross-validation.,False,False,Not explicitly subject-independent
+365,Leave-One-Out Cross-Validation (LOOCV).,False,False,Not explicitly subject-independent
+367,Stratified 2-fold shuffled cross-validation.,False,False,Not explicitly subject-independent
+374,Leave-One-Out Cross-Validation (LOOCV).,False,False,Not explicitly subject-independent
+380,Hold-out validation (70/30); 5-fold cross-validation; 10-fold cross-validation.,False,False,Not explicitly subject-independent
+381,5-fold cross-validation; Hold-out validation.,False,False,Not explicitly subject-independent
+382,Hold-out validation (75/25).,False,False,Not explicitly subject-independent
+394,Hold-out validation (85/15).,False,False,Not explicitly subject-independent
+398,Not reported,False,False,Not explicitly subject-independent
+400,Hold-out validation (70/30).,False,False,Not explicitly subject-independent
+402,Repetead Hold-out validation,False,False,Not explicitly subject-independent
+403,5-fold cross-validation.,False,False,Not explicitly subject-independent
+416,Hold-out validation (80/10/10); External validation,False,False,Not explicitly subject-independent
+418,Hold-out validation.,False,False,Not explicitly subject-independent
+430,Hold-out validation (80/20).,False,False,Not explicitly subject-independent
+431,Hold-out validation (70/30).,False,False,Not explicitly subject-independent
+444,Hold-out validation; 5-fold stratified cross-validation; External validation,False,False,Not explicitly subject-independent
+445,Subject-disjoint hold-out validation.,True,False,Subject-independent evaluation
+446,Participant-independent 5-fold cross-validation.,True,False,Subject-independent evaluation
+471,Stratified hold-out validation (60/20/20).,False,False,Not explicitly subject-independent
+472,Stratified speaker-independent 5-fold cross-validation.,False,True,Subject-independent evaluation

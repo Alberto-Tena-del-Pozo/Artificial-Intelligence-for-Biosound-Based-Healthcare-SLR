@@ -1,0 +1,7 @@
+Architectural deployment strategy,Dedicated XAI methods,Intrinsic interpretability mechanisms,No explainability
+Cloud,1,7,23
+Edge,3,5,22
+Edge–Cloud,3,0,9
+Edge–Fog–Cloud,0,0,1
+Federated Edge,1,1,10
+Local,2,1,3

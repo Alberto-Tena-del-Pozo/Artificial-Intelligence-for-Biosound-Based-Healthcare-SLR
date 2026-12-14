@@ -1,0 +1,5 @@
+﻿Relationship,Privacy categories,Computational categories,Verified cells,Exact study-level frequency correspondence,Integrity status
+privacy_deployment,12,6,72,True,PASS
+privacy_infrastructure,12,9,108,True,PASS
+privacy_maturity,12,3,36,True,PASS
+privacy_realtime,12,4,48,True,PASS

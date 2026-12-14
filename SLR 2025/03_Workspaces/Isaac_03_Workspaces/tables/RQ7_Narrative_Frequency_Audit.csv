@@ -1,0 +1,3 @@
+﻿Dimension,Unique studies,Study-category memberships,Observed categories,Single-label dimension,Corpus denominator,Frequency correspondence verified,Integrity status
+Computational performance,92,126,6,False,92,True,PASS
+Real-time capability,92,92,4,True,92,True,PASS

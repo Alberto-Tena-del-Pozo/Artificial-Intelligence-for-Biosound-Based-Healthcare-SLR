@@ -1,0 +1,7 @@
+﻿Architectural deployment strategy standardized,Mobile device,Local workstation,Cloud server,Edge device,Wearable device,Server,Audio device,Smart sensor,Not reported
+Cloud,29,11,24,0,4,7,3,2,0
+Edge,11,15,2,14,7,0,4,5,0
+Edge–Cloud,7,4,8,6,5,4,2,1,0
+Federated Edge,3,5,3,3,1,2,0,0,2
+Local,3,4,0,1,0,0,1,1,0
+Edge–Fog–Cloud,1,0,1,0,0,0,1,0,0

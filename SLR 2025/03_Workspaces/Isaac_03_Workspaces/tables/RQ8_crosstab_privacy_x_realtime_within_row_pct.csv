@@ -1,0 +1,13 @@
+﻿Privacy mechanism,"Claimed, not demonstrated",Computational real-time demonstrated,Operational real-time demonstrated,Not reported
+Local signal processing and inference,28.000000000000004,44.0,4.0,24.0
+Raw-data avoidance,18.75,31.25,0.0,50.0
+Federated privacy mechanisms,18.181818181818183,27.27272727272727,0.0,54.54545454545454
+Data minimisation and retention,10.0,30.0,10.0,50.0
+De-identification,30.0,30.0,0.0,40.0
+Access control and authentication,42.857142857142854,28.57142857142857,0.0,28.57142857142857
+Local model training,33.33333333333333,16.666666666666664,0.0,50.0
+Secure storage,75.0,25.0,0.0,0.0
+Encryption and secure communication,33.33333333333333,33.33333333333333,0.0,33.33333333333333
+Content filtering,0.0,50.0,0.0,50.0
+Blockchain-based security,0.0,0.0,0.0,100.0
+Not reported,40.0,24.0,0.0,36.0

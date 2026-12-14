@@ -1,0 +1,9 @@
+﻿Dataset,Filename,Workspace,Analytical structure,Rows,Unique studies,Corpus coverage (%),Excluded studies present,Exact Study ID correspondence,Integrity status
+df,data_extraction_processed_RQ4_RQ8.csv,Local,Single-label,92,92,100.0,0,True,PASS
+privacy_detailed,privacy_mechanism_long.csv,Local,Multi-label,157,92,100.0,0,True,PASS
+privacy,privacy_mechanism_categorised.csv,Local,Multi-label,145,92,100.0,0,True,PASS
+deployment,architectural_deployment_strategy_prepared.csv,Shared,Single-label,92,92,100.0,0,True,PASS
+maturity,deployment_maturity_prepared.csv,Local,Single-label,92,92,100.0,0,True,PASS
+infra,infrastructure_type_long.csv,Local,Multi-label,207,92,100.0,0,True,PASS
+realtime,realtime_capability_prepared.csv,Local,Single-label,92,92,100.0,0,True,PASS
+disorder,targeted_disorder_long.csv,Shared,Multi-label,133,92,100.0,0,True,PASS

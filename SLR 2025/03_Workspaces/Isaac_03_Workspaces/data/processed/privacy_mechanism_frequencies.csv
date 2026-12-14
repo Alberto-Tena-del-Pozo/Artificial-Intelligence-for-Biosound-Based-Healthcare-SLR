@@ -1,0 +1,22 @@
+﻿Privacy mechanism,n,pct
+Not reported,50,54.3
+Local processing,25,27.2
+Raw-data avoidance (Zero raw-data sharing),15,16.3
+De-identification,10,10.9
+Model parameter exchange,10,10.9
+Authentication,7,7.6
+Federated aggregation,6,6.5
+Local model training,6,6.5
+Access control,5,5.4
+Data minimisation,4,4.3
+Secure storage,4,4.3
+Data minimisation and retention,3,3.3
+Content filtering,2,2.2
+Data retention management,2,2.2
+Encryption,2,2.2
+Blockchain-based security,1,1.1
+Federated privacy mechanisms,1,1.1
+Local data deletion,1,1.1
+Local inference,1,1.1
+Raw-data avoidance,1,1.1
+Secure communication (TLS/SSL),1,1.1

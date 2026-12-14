@@ -1,0 +1,8 @@
+﻿Clinical/Healthcare domain,Remote patient monitoring,Remote screening,Home monitoring,Not reported,Community screening,Clinical research environment,Point-of-care screening,Specialist clinic,Home self-assessment,Hospital inpatient care,Home screening,Primary care,Hospital-based screening,Hospital outpatient care,Consumer digital health,Assistive communication,Preventive healthcare
+Neurological disorders,12,6,8,6,1,3,1,6,3,1,0,1,0,2,0,0,0
+Respiratory disorders,10,11,3,7,5,1,6,0,2,3,3,1,2,0,0,0,0
+Other disorders / healthcare applications,2,0,3,1,2,1,0,0,0,1,0,1,1,0,1,1,0
+Mental health,5,2,0,2,0,1,0,0,0,0,0,0,0,0,0,0,1
+Sleep-related disorders,0,0,7,1,0,2,0,0,0,1,1,0,0,0,0,0,0
+Speech/voice and communication disorders,1,1,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0
+Cardiovascular disorders,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0

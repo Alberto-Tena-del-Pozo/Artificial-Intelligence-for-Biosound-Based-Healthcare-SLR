@@ -1,0 +1,7 @@
+﻿Architectural deployment strategy,Total studies,Computational real-time demonstrated,Operational real-time demonstrated,"Claimed, not demonstrated",Not reported,Studies with demonstrated real-time capability,Has demonstrated real-time capability,Eligible strategy,Eligibility decision,Study IDs
+Cloud,31,6,0,13,12,6,True,True,Included: real-time demonstration reported,"2, 9, 11, 19, 21, 23, 37, 51, 57, 60, 78, 110, 142, 157, 161, 162, 172, 234, 240, 252, 260, 264, 270, 278, 279, 292, 308, 312, 363, 365, 374"
+Edge,30,14,0,8,8,14,True,True,Included: real-time demonstration reported,"18, 32, 55, 59, 77, 123, 138, 139, 151, 165, 176, 177, 197, 211, 222, 235, 249, 281, 291, 320, 328, 336, 380, 382, 400, 416, 418, 430, 471, 472"
+Edge–Cloud,12,2,1,5,4,3,True,True,Included: real-time demonstration reported,"52, 111, 121, 154, 230, 257, 266, 359, 381, 394, 444, 445"
+Federated Edge,12,3,0,2,7,3,True,True,Included: real-time demonstration reported,"178, 191, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431"
+Local,6,2,0,2,2,2,True,True,Included: real-time demonstration reported,"13, 131, 232, 367, 403, 446"
+Edge–Fog–Cloud,1,0,0,1,0,0,False,True,Included: no real-time demonstration reported,10

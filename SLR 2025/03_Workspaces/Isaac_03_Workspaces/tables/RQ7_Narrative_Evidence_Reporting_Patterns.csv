@@ -1,0 +1,5 @@
+﻿Evidence reporting pattern,n,%,Denominator,Study IDs
+Computational outcomes and real-time demonstration,28,30.434782608695656,92,"11, 13, 37, 52, 55, 59, 60, 123, 151, 157, 176, 177, 191, 211, 235, 266, 281, 292, 295, 312, 320, 382, 402, 416, 418, 444, 446, 471"
+Computational outcomes without reported real-time demonstration,18,19.565217391304348,92,"9, 18, 21, 32, 51, 110, 139, 178, 228, 230, 278, 279, 305, 336, 380, 381, 398, 430"
+Real-time demonstration without reported computational outcomes,0,0.0,92,
+Neither reported,46,50.0,92,"2, 10, 19, 23, 57, 77, 78, 111, 121, 131, 138, 142, 154, 161, 162, 165, 172, 192, 194, 197, 222, 232, 234, 240, 249, 252, 257, 260, 264, 270, 271, 291, 304, 308, 328, 359, 363, 365, 367, 374, 394, 400, 403, 431, 445, 472"

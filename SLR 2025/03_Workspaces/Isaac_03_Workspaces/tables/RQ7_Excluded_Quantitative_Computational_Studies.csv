@@ -1,0 +1,73 @@
+Study ID,Reference (study),Quantitative computational result(s),Computational evidence assessment
+2,Jayachitra et al. (2021),Not reported,Exclude — not reported
+9,Migliorelli et al. (2023),"Model complexity: 719,000–722,000 parameters.",Review — unrecognised numerical expression
+10,Singh et al. (2022),None reported.,Exclude — no numerical measurement
+11,Andreu-Perez et al. (2021),Runtime performance: Cough detection latency = 6–12 s; Test result generation latency = 1–2 s.,Review — metric with numerical value
+18,Lauraitis et al. (2020),None reported.,Exclude — no numerical measurement
+19,Yamada et al. (2023),None reported.,Exclude — no numerical measurement
+21,Carrón et al. (2021),Training efficiency: Offline evaluation runtime = 40.91–1380.89 s.,Review — metric with numerical value
+23,Cohen et al. (2023),None reported.,Exclude — no numerical measurement
+32,He et al. (2022),Model complexity: Compression ratio = 99.41%. Resource footprint: Flash memory = 363.51 kB to 91.54 kB after INT8 quantisation; RAM usage = 16.98 kB to 12.61 kB.,Review — metric with numerical value
+37,Anter et al. (2023),Runtime performance: Feature selection runtime = 0.156 s; Prediction runtime = 0.344 s (Motor-UPDRS); Prediction runtime = 0.516 s (Total-UPDRS). Training efficiency: Convergence after fewer than 12 iterations.,Review — metric with numerical value
+52,Saleh et al. (2024),Runtime performance: Inference time = 0.00118 s. Model complexity: Feature dimensionality = 22 to 10 acoustic variables (~55% reduction). Training efficiency: Training time = 0.00057 s.,Review — metric with numerical value
+55,Amato et al. (2021),Runtime performance: Execution time = 0.047 s for feature selection and classification of a new subject; Execution time = 0.065 s (early fusion); Execution time = 3.37–6.23 s (late fusion). Model complexity: Worst-case computational complexity = O(nf²w²).,Review — metric with numerical value
+57,Jiao (2024),None reported.,Exclude — no numerical measurement
+60,Zhang et al. (2020),Runtime performance: Prediction time = 20–30 s to approximately 1 s.,Review — metric with numerical value
+77,Gökcen et al. (2021),None reported.,Exclude — no numerical measurement
+78,Kim et al. (2023),None reported.,Exclude — no numerical measurement
+110,Harimoorthy and Thangavelu (2021),Runtime performance: Response time = 95 s.,Review — metric with numerical value
+111,Nasser and Mahmood (2021),None reported.,Exclude — no numerical measurement
+121,Muhammad and Alhussein (2021),None reported.,Exclude — no numerical measurement
+131,Costantini et al. (2022),None reported.,Exclude — no numerical measurement
+138,Alkhodari and Khandoker (2022),None reported.,Exclude — no numerical measurement
+139,Lauraitis et al. (2020),Training efficiency: Training time = 191.68 s.,Review — metric with numerical value
+142,Wasserzug et al. (2023),None reported.,Exclude — no numerical measurement
+151,Majidinia el al. (2024),"Runtime performance: Inference latency = 66,739 clock cycles.; Resource footprint: DSPs = 913; LUTs = 57,420; Registers = 79,312.",Review — metric with numerical value
+154,Altshuler et al. (2023),None reported.,Exclude — no numerical measurement
+157,Abirami and Karthikeyan (2023),Runtime performance: Prediction time = 0.00127 s (DS1); Prediction time = 0.00105 s (DS2).,Review — metric with numerical value
+161,Guo et al. (2025),None reported.,Exclude — no numerical measurement
+162,Sueaseenak et al. (2025),None reported.,Exclude — no numerical measurement
+165,Rivas-Navarrete et al. (2025),None reported.,Exclude — no numerical measurement
+172,Li et al. (2023),None reported.,Exclude — no numerical measurement
+176,Uddin and Nilsson (2020),Runtime performance: Inference time = 0.006 s per audio clip; Training efficiency: Training time = 37.08 s per fold (271 audio clips).,Review — metric with numerical value
+192,Patil et al. (2024),None reported.,Exclude — no numerical measurement
+194,Quan et al. (2025),None reported.,Exclude — no numerical measurement
+197,Ward et al. (2021),None reported.,Exclude — no numerical measurement
+208,Battu et al. (2025),None reported.,Exclude — no numerical measurement
+222,Torres et al. (2024),None reported.,Exclude — no numerical measurement
+228,Pratihar and Sankar (2025),Communication efficiency: Communication rounds = 5–200. Training efficiency: Training time = approximately 1–56 h depending on communication rounds; Training time = approximately 23 h (100 communication rounds).,Review — metric with numerical value
+232,Saleem et al. (2020),None reported.,Exclude — no numerical measurement
+234,Al-Khaleefa et al. (2024),None reported.,Exclude — no numerical measurement
+240,Santamaria et al. (2025),None reported.,Exclude — no numerical measurement
+249,Jeong et al. (2024),None reported.,Exclude — no numerical measurement
+252,Zhou et al. (2025),None reported.,Exclude — no numerical measurement
+257,Kim et al. (2021),None reported.,Exclude — no numerical measurement
+260,Sokół-Szawłowska et al. (2024),None reported.,Exclude — no numerical measurement
+264,Chetupalli et al. (2023),None reported.,Exclude — no numerical measurement
+270,Chen et al. (2024),None reported.,Exclude — no numerical measurement
+271,Lin et al. (2025),None reported.,Exclude — no numerical measurement
+278,Pandey et al. (2024),"Model complexity: 197,355 parameters.",Review — unrecognised numerical expression
+279,Kiruthika and Prakash (2025),"Model complexity: 790,273 trainable parameters.",Review — unrecognised numerical expression
+291,Aly et al. (2022),None reported.,Exclude — no numerical measurement
+292,Mishra et al. (2024),Runtime performance: Response time = 13 s (smartphone); Inference latency = 27 s (cloud).,Review — metric with numerical value
+304,Altalbe and Javed (2023),None reported.,Exclude — no numerical measurement
+305,Thandu and Gera (2024),Runtime performance: Latency reduction = 33.33%; Throughput increase = 16.6%; Encryption time reduction = 47.07% compared with CKKS; Decryption time reduction = 66.6% compared with CKKS. Communication efficiency: Aggregation time reduction = 58.3%.,Review — metric with numerical value
+308,Ponomarchuk et al. (2022),None reported.,Exclude — no numerical measurement
+312,Rahman et al. (2022),Runtime performance: Inference time = 0.0389 s/sample (symptomatic cough pipeline); Inference time = 0.0687 s/sample (asymptomatic breath pipeline).,Review — metric with numerical value
+328,Tiron et al. (2020),None reported.,Exclude — no numerical measurement
+336,Saha et al. (2025),None reported.,Exclude — no numerical measurement
+359,Petrellis and Adam (2021),None reported.,Exclude — no numerical measurement
+363,Sajal et al. (2020),None reported.,Exclude — no numerical measurement
+365,Huurne et al. (2023),None reported.,Exclude — no numerical measurement
+367,Loftness et al. (2024),None reported.,Exclude — no numerical measurement
+374,Possemis et al. (2024),None reported.,Exclude — no numerical measurement
+380,Ali et al. (2024),"Model complexity: 1,610,466 parameters.",Review — unrecognised numerical expression
+381,Wu et al. (2024),Resource footprint: Battery drain = 60% after 12 h of continuous smartwatch operation.,Review — unrecognised numerical expression
+394,Ghani et al. (2024),None reported.,Exclude — no numerical measurement
+398,Shaikh et al. (2023),"Communication efficiency: Communication rounds = 38 to reach 85% accuracy. Training efficiency: Training time = approximately 16 min (200 communication rounds, FedWAPR with Log-Cauchy weighting); Training time = approximately 23 h (200 communication rounds, FedAvg with 15 local epochs).",Review — metric with numerical value
+400,Suo et al. (2022),None reported.,Exclude — no numerical measurement
+403,Diao et al. (2026),None reported.,Exclude — no numerical measurement
+430,Ain et al. (2026),"Model complexity: 199,873 parameters.",Review — unrecognised numerical expression
+431,Blazquez-Folch et al. (2025),None reported.,Exclude — no numerical measurement
+445,Junior et al. (2026),None reported.,Exclude — no numerical measurement
+472,Torghabeh et al. (2026),None reported.,Exclude — no numerical measurement

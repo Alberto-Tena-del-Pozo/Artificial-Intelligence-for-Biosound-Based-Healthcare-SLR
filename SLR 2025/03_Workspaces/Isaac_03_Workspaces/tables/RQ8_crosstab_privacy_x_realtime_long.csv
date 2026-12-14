@@ -1,0 +1,146 @@
+﻿Study ID,Privacy mechanism,Real-time capability standardized
+2,Not reported,"Claimed, not demonstrated"
+9,Access control and authentication,"Claimed, not demonstrated"
+9,Secure storage,"Claimed, not demonstrated"
+10,Not reported,"Claimed, not demonstrated"
+11,Data minimisation and retention,Computational real-time demonstrated
+11,De-identification,Computational real-time demonstrated
+11,Encryption and secure communication,Computational real-time demonstrated
+13,Not reported,Computational real-time demonstrated
+18,Not reported,Not reported
+19,Not reported,Not reported
+21,Access control and authentication,Not reported
+23,Not reported,"Claimed, not demonstrated"
+32,De-identification,"Claimed, not demonstrated"
+32,Local signal processing and inference,"Claimed, not demonstrated"
+37,Not reported,Computational real-time demonstrated
+51,Not reported,"Claimed, not demonstrated"
+52,Local signal processing and inference,Computational real-time demonstrated
+55,Not reported,Computational real-time demonstrated
+57,Not reported,"Claimed, not demonstrated"
+59,Local signal processing and inference,Computational real-time demonstrated
+60,Not reported,Computational real-time demonstrated
+77,Not reported,"Claimed, not demonstrated"
+78,Not reported,"Claimed, not demonstrated"
+110,Not reported,"Claimed, not demonstrated"
+111,Not reported,Not reported
+121,Not reported,"Claimed, not demonstrated"
+123,Data minimisation and retention,Computational real-time demonstrated
+123,Local signal processing and inference,Computational real-time demonstrated
+131,Not reported,"Claimed, not demonstrated"
+138,Not reported,"Claimed, not demonstrated"
+139,Not reported,Not reported
+142,Access control and authentication,Not reported
+142,De-identification,Not reported
+151,Local signal processing and inference,Computational real-time demonstrated
+154,Data minimisation and retention,Not reported
+154,Local signal processing and inference,Not reported
+157,Not reported,Computational real-time demonstrated
+161,Not reported,Not reported
+162,Not reported,"Claimed, not demonstrated"
+165,Local signal processing and inference,"Claimed, not demonstrated"
+172,Not reported,"Claimed, not demonstrated"
+176,Not reported,Computational real-time demonstrated
+177,Not reported,Computational real-time demonstrated
+178,Federated privacy mechanisms,Not reported
+178,Local model training,Not reported
+178,Raw-data avoidance,Not reported
+191,Federated privacy mechanisms,Computational real-time demonstrated
+191,Local model training,Computational real-time demonstrated
+191,Local signal processing and inference,Computational real-time demonstrated
+191,Raw-data avoidance,Computational real-time demonstrated
+192,Federated privacy mechanisms,"Claimed, not demonstrated"
+192,Local model training,"Claimed, not demonstrated"
+192,Raw-data avoidance,"Claimed, not demonstrated"
+194,Federated privacy mechanisms,Not reported
+194,Local model training,Not reported
+194,Raw-data avoidance,Not reported
+197,Local signal processing and inference,"Claimed, not demonstrated"
+211,Local signal processing and inference,Computational real-time demonstrated
+222,Local signal processing and inference,"Claimed, not demonstrated"
+222,Raw-data avoidance,"Claimed, not demonstrated"
+228,Federated privacy mechanisms,Not reported
+228,Local model training,Not reported
+228,Raw-data avoidance,Not reported
+230,Not reported,"Claimed, not demonstrated"
+232,Local signal processing and inference,"Claimed, not demonstrated"
+234,Not reported,Not reported
+235,Access control and authentication,Computational real-time demonstrated
+240,Data minimisation and retention,Not reported
+249,Not reported,Not reported
+252,Not reported,Not reported
+257,Access control and authentication,"Claimed, not demonstrated"
+260,Data minimisation and retention,Not reported
+264,Not reported,"Claimed, not demonstrated"
+266,Data minimisation and retention,Operational real-time demonstrated
+266,Local signal processing and inference,Operational real-time demonstrated
+270,Not reported,Not reported
+271,Federated privacy mechanisms,"Claimed, not demonstrated"
+271,Local model training,"Claimed, not demonstrated"
+271,Raw-data avoidance,"Claimed, not demonstrated"
+278,Not reported,"Claimed, not demonstrated"
+279,Not reported,"Claimed, not demonstrated"
+281,Local signal processing and inference,Computational real-time demonstrated
+291,Not reported,"Claimed, not demonstrated"
+292,Access control and authentication,Computational real-time demonstrated
+292,Data minimisation and retention,Computational real-time demonstrated
+292,De-identification,Computational real-time demonstrated
+292,Secure storage,Computational real-time demonstrated
+295,Federated privacy mechanisms,Computational real-time demonstrated
+295,Local signal processing and inference,Computational real-time demonstrated
+295,Raw-data avoidance,Computational real-time demonstrated
+304,De-identification,Not reported
+304,Federated privacy mechanisms,Not reported
+304,Local signal processing and inference,Not reported
+304,Raw-data avoidance,Not reported
+305,Blockchain-based security,Not reported
+305,Data minimisation and retention,Not reported
+305,De-identification,Not reported
+305,Encryption and secure communication,Not reported
+305,Federated privacy mechanisms,Not reported
+305,Raw-data avoidance,Not reported
+308,Data minimisation and retention,Not reported
+312,De-identification,Computational real-time demonstrated
+320,Not reported,Computational real-time demonstrated
+328,Local signal processing and inference,Not reported
+328,Raw-data avoidance,Not reported
+336,Not reported,Not reported
+359,Access control and authentication,"Claimed, not demonstrated"
+359,Data minimisation and retention,"Claimed, not demonstrated"
+359,De-identification,"Claimed, not demonstrated"
+359,Encryption and secure communication,"Claimed, not demonstrated"
+359,Local signal processing and inference,"Claimed, not demonstrated"
+359,Secure storage,"Claimed, not demonstrated"
+363,Not reported,"Claimed, not demonstrated"
+365,Not reported,Not reported
+367,Not reported,Not reported
+374,Not reported,Not reported
+380,Not reported,Not reported
+381,Content filtering,Not reported
+381,De-identification,Not reported
+381,Local signal processing and inference,Not reported
+382,Content filtering,Computational real-time demonstrated
+382,Local signal processing and inference,Computational real-time demonstrated
+382,Raw-data avoidance,Computational real-time demonstrated
+394,Not reported,Not reported
+398,Federated privacy mechanisms,Not reported
+398,Local signal processing and inference,Not reported
+398,Raw-data avoidance,Not reported
+400,Not reported,Not reported
+402,Federated privacy mechanisms,Computational real-time demonstrated
+402,Local signal processing and inference,Computational real-time demonstrated
+402,Raw-data avoidance,Computational real-time demonstrated
+403,Not reported,Not reported
+416,Not reported,Computational real-time demonstrated
+418,Not reported,Computational real-time demonstrated
+430,Not reported,"Claimed, not demonstrated"
+431,Local signal processing and inference,Not reported
+431,Raw-data avoidance,Not reported
+444,Local signal processing and inference,Computational real-time demonstrated
+444,Raw-data avoidance,Computational real-time demonstrated
+445,De-identification,"Claimed, not demonstrated"
+445,Local signal processing and inference,"Claimed, not demonstrated"
+445,Secure storage,"Claimed, not demonstrated"
+446,Not reported,Computational real-time demonstrated
+471,Not reported,Computational real-time demonstrated
+472,Not reported,Not reported

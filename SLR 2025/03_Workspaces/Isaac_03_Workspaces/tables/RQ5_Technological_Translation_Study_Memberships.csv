@@ -1,0 +1,93 @@
+﻿Study ID,Deployment maturity standardized,Architectural deployment strategy standardized,Real-time capability standardized,Publication year
+2,Concept validation,Cloud,"Claimed, not demonstrated",2021
+9,Pilot deployment,Cloud,"Claimed, not demonstrated",2023
+10,Concept validation,Edge–Fog–Cloud,"Claimed, not demonstrated",2022
+11,Pilot deployment,Cloud,Computational real-time demonstrated,2021
+13,Concept validation,Local,Computational real-time demonstrated,2025
+18,Functional prototype,Edge,Not reported,2020
+19,Functional prototype,Cloud,Not reported,2023
+21,Functional prototype,Cloud,Not reported,2021
+23,Pilot deployment,Cloud,"Claimed, not demonstrated",2023
+32,Pilot deployment,Edge,"Claimed, not demonstrated",2022
+37,Concept validation,Cloud,Computational real-time demonstrated,2023
+51,Functional prototype,Cloud,"Claimed, not demonstrated",2020
+52,Concept validation,Edge–Cloud,Computational real-time demonstrated,2024
+55,Concept validation,Edge,Computational real-time demonstrated,2021
+57,Concept validation,Cloud,"Claimed, not demonstrated",2024
+59,Functional prototype,Edge,Computational real-time demonstrated,2025
+60,Pilot deployment,Cloud,Computational real-time demonstrated,2020
+77,Concept validation,Edge,"Claimed, not demonstrated",2021
+78,Functional prototype,Cloud,"Claimed, not demonstrated",2023
+110,Concept validation,Cloud,"Claimed, not demonstrated",2021
+111,Functional prototype,Edge–Cloud,Not reported,2021
+121,Concept validation,Edge–Cloud,"Claimed, not demonstrated",2021
+123,Functional prototype,Edge,Computational real-time demonstrated,2025
+131,Concept validation,Local,"Claimed, not demonstrated",2022
+138,Concept validation,Edge,"Claimed, not demonstrated",2022
+139,Pilot deployment,Edge,Not reported,2020
+142,Pilot deployment,Cloud,Not reported,2023
+151,Functional prototype,Edge,Computational real-time demonstrated,2024
+154,Pilot deployment,Edge–Cloud,Not reported,2023
+157,Concept validation,Cloud,Computational real-time demonstrated,2023
+161,Pilot deployment,Cloud,Not reported,2025
+162,Functional prototype,Cloud,"Claimed, not demonstrated",2025
+165,Pilot deployment,Edge,"Claimed, not demonstrated",2025
+172,Functional prototype,Cloud,"Claimed, not demonstrated",2023
+176,Concept validation,Edge,Computational real-time demonstrated,2020
+177,Concept validation,Edge,Computational real-time demonstrated,2024
+178,Concept validation,Federated Edge,Not reported,2025
+191,Functional prototype,Federated Edge,Computational real-time demonstrated,2023
+192,Concept validation,Federated Edge,"Claimed, not demonstrated",2024
+194,Concept validation,Federated Edge,Not reported,2025
+197,Functional prototype,Edge,"Claimed, not demonstrated",2021
+211,Functional prototype,Edge,Computational real-time demonstrated,2025
+222,Functional prototype,Edge,"Claimed, not demonstrated",2024
+228,Concept validation,Federated Edge,Not reported,2025
+230,Concept validation,Edge–Cloud,"Claimed, not demonstrated",2021
+232,Functional prototype,Local,"Claimed, not demonstrated",2020
+234,Concept validation,Cloud,Not reported,2024
+235,Concept validation,Edge,Computational real-time demonstrated,2025
+240,Pilot deployment,Cloud,Not reported,2025
+249,Concept validation,Edge,Not reported,2024
+252,Functional prototype,Cloud,Not reported,2025
+257,Functional prototype,Edge–Cloud,"Claimed, not demonstrated",2021
+260,Pilot deployment,Cloud,Not reported,2024
+264,Concept validation,Cloud,"Claimed, not demonstrated",2023
+266,Pilot deployment,Edge–Cloud,Operational real-time demonstrated,2022
+270,Pilot deployment,Cloud,Not reported,2024
+271,Concept validation,Federated Edge,"Claimed, not demonstrated",2025
+278,Concept validation,Cloud,"Claimed, not demonstrated",2024
+279,Concept validation,Cloud,"Claimed, not demonstrated",2025
+281,Functional prototype,Edge,Computational real-time demonstrated,2025
+291,Concept validation,Edge,"Claimed, not demonstrated",2022
+292,Pilot deployment,Cloud,Computational real-time demonstrated,2024
+295,Concept validation,Federated Edge,Computational real-time demonstrated,2025
+304,Concept validation,Federated Edge,Not reported,2023
+305,Concept validation,Federated Edge,Not reported,2024
+308,Pilot deployment,Cloud,Not reported,2022
+312,Pilot deployment,Cloud,Computational real-time demonstrated,2022
+320,Functional prototype,Edge,Computational real-time demonstrated,2024
+328,Functional prototype,Edge,Not reported,2020
+336,Concept validation,Edge,Not reported,2025
+359,Functional prototype,Edge–Cloud,"Claimed, not demonstrated",2021
+363,Functional prototype,Cloud,"Claimed, not demonstrated",2020
+365,Pilot deployment,Cloud,Not reported,2023
+367,Pilot deployment,Local,Not reported,2024
+374,Pilot deployment,Cloud,Not reported,2024
+380,Concept validation,Edge,Not reported,2024
+381,Pilot deployment,Edge–Cloud,Not reported,2024
+382,Functional prototype,Edge,Computational real-time demonstrated,2023
+394,Functional prototype,Edge–Cloud,Not reported,2024
+398,Concept validation,Federated Edge,Not reported,2023
+400,Functional prototype,Edge,Not reported,2022
+402,Concept validation,Federated Edge,Computational real-time demonstrated,2026
+403,Functional prototype,Local,Not reported,2026
+416,Functional prototype,Edge,Computational real-time demonstrated,2025
+418,Concept validation,Edge,Computational real-time demonstrated,2026
+430,Concept validation,Edge,"Claimed, not demonstrated",2026
+431,Concept validation,Federated Edge,Not reported,2025
+444,Concept validation,Edge–Cloud,Computational real-time demonstrated,2026
+445,Concept validation,Edge–Cloud,"Claimed, not demonstrated",2026
+446,Concept validation,Local,Computational real-time demonstrated,2025
+471,Concept validation,Edge,Computational real-time demonstrated,2026
+472,Concept validation,Edge,Not reported,2026

@@ -1,0 +1,13 @@
+﻿Privacy mechanism,Cloud,Edge,Edge–Cloud,Federated Edge,Local,Edge–Fog–Cloud
+Local signal processing and inference,0.0,44.0,28.000000000000004,24.0,4.0,0.0
+Raw-data avoidance,0.0,18.75,6.25,75.0,0.0,0.0
+Federated privacy mechanisms,0.0,0.0,0.0,100.0,0.0,0.0
+Data minimisation and retention,50.0,10.0,30.0,10.0,0.0,0.0
+De-identification,40.0,10.0,30.0,20.0,0.0,0.0
+Access control and authentication,57.14285714285714,14.285714285714285,28.57142857142857,0.0,0.0,0.0
+Local model training,0.0,0.0,0.0,100.0,0.0,0.0
+Secure storage,50.0,0.0,50.0,0.0,0.0,0.0
+Encryption and secure communication,33.33333333333333,0.0,33.33333333333333,33.33333333333333,0.0,0.0
+Content filtering,0.0,50.0,50.0,0.0,0.0,0.0
+Blockchain-based security,0.0,0.0,0.0,100.0,0.0,0.0
+Not reported,44.0,36.0,8.0,0.0,10.0,2.0

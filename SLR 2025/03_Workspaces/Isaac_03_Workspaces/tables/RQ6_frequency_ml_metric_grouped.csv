@@ -1,0 +1,15 @@
+﻿Metric group,ML metric reported,n,%
+Classification,Accuracy,71,77.17391304347827
+Classification,Sensitivity,66,71.73913043478261
+Classification,F-score,54,58.69565217391305
+Classification,Precision,47,51.08695652173913
+Classification,Specificity,37,40.21739130434783
+Classification,AUC,33,35.869565217391305
+Classification,Other classification metrics,9,9.782608695652174
+Classification,Matthews correlation coefficient (MCC),6,6.521739130434782
+Classification,Balanced accuracy,3,3.260869565217391
+Regression,MAE,4,4.3478260869565215
+Regression,RMSE,4,4.3478260869565215
+Regression,MSE,2,2.1739130434782608
+Regression,Correlation coefficient,1,1.0869565217391304
+Regression,R-squared,1,1.0869565217391304

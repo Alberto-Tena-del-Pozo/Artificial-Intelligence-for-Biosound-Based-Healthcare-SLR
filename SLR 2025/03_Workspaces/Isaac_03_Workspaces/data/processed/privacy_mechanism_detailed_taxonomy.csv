@@ -1,0 +1,26 @@
+﻿Privacy mechanism,n,pct,Observed
+Local processing,25,27.2,True
+Local inference,1,1.1,True
+Local feature extraction,0,0.0,False
+Local model training,6,6.5,True
+Raw-data avoidance (Zero raw-data sharing),15,16.3,True
+Raw-data avoidance,1,1.1,True
+Feature/embedding transmission,0,0.0,False
+Federated aggregation,6,6.5,True
+Model parameter exchange,10,10.9,True
+Federated privacy mechanisms,1,1.1,True
+De-identification,10,10.9,True
+Pseudonymisation,0,0.0,False
+Access control,5,5.4,True
+Authentication,7,7.6,True
+Encryption,2,2.2,True
+Secure communication (TLS/SSL),1,1.1,True
+Secure storage,4,4.3,True
+Local data deletion,1,1.1,True
+Data minimisation,4,4.3,True
+Data retention management,2,2.2,True
+Data minimisation and retention,3,3.3,True
+Content filtering,2,2.2,True
+Privacy-preserving signal processing,0,0.0,False
+Blockchain-based security,1,1.1,True
+Not reported,50,54.3,True

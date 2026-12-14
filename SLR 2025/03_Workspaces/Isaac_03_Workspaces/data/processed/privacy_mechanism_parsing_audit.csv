@@ -1,0 +1,158 @@
+﻿Study ID,Privacy mechanisms RAW,Privacy descriptor RAW,Normalised privacy descriptor,Privacy mechanism,Parsing status
+2,None reported,None reported,none reported,Not reported,Explicitly unreported
+9,Secure storage; Authentication.,Secure storage,secure storage,Secure storage,Recognised
+9,Secure storage; Authentication.,Authentication.,authentication,Authentication,Recognised
+10,None reported,None reported,none reported,Not reported,Explicitly unreported
+11,De-identification; TLS/SSL; Data minimisation.,De-identification,de-identification,De-identification,Recognised
+11,De-identification; TLS/SSL; Data minimisation.,TLS/SSL,tls/ssl,Secure communication (TLS/SSL),Recognised
+11,De-identification; TLS/SSL; Data minimisation.,Data minimisation.,data minimisation,Data minimisation,Recognised
+13,None reported,None reported,none reported,Not reported,Explicitly unreported
+18,None reported,None reported,none reported,Not reported,Explicitly unreported
+19,None reported,None reported,none reported,Not reported,Explicitly unreported
+21,Authentication; Access control,Authentication,authentication,Authentication,Recognised
+21,Authentication; Access control,Access control,access control,Access control,Recognised
+23,None reported,None reported,none reported,Not reported,Explicitly unreported
+32,Local processing; De-identification.,Local processing,local processing,Local processing,Recognised
+32,Local processing; De-identification.,De-identification.,de-identification,De-identification,Recognised
+37,None reported,None reported,none reported,Not reported,Explicitly unreported
+51,None reported,None reported,none reported,Not reported,Explicitly unreported
+52,Local processing,Local processing,local processing,Local processing,Recognised
+55,None reported,None reported,none reported,Not reported,Explicitly unreported
+57,None reported,None reported,none reported,Not reported,Explicitly unreported
+59,Local processing,Local processing,local processing,Local processing,Recognised
+60,None reported,None reported,none reported,Not reported,Explicitly unreported
+77,None reported,None reported,none reported,Not reported,Explicitly unreported
+78,None reported,None reported,none reported,Not reported,Explicitly unreported
+110,None reported,None reported,none reported,Not reported,Explicitly unreported
+111,None reported,None reported,none reported,Not reported,Explicitly unreported
+121,None reported,None reported,none reported,Not reported,Explicitly unreported
+123,Local processing; Data minimisation,Local processing,local processing,Local processing,Recognised
+123,Local processing; Data minimisation,Data minimisation,data minimisation,Data minimisation,Recognised
+131,None reported,None reported,none reported,Not reported,Explicitly unreported
+138,None reported,None reported,none reported,Not reported,Explicitly unreported
+139,None reported,None reported,none reported,Not reported,Explicitly unreported
+142,Access control; Authentication; De-identification,Access control,access control,Access control,Recognised
+142,Access control; Authentication; De-identification,Authentication,authentication,Authentication,Recognised
+142,Access control; Authentication; De-identification,De-identification,de-identification,De-identification,Recognised
+151,Local processing,Local processing,local processing,Local processing,Recognised
+154,Local processing; Data minimisation.,Local processing,local processing,Local processing,Recognised
+154,Local processing; Data minimisation.,Data minimisation.,data minimisation,Data minimisation,Recognised
+157,None reported,None reported,none reported,Not reported,Explicitly unreported
+161,None reported,None reported,none reported,Not reported,Explicitly unreported
+162,None reported,None reported,none reported,Not reported,Explicitly unreported
+165,Local processing; ,Local processing,local processing,Local processing,Recognised
+172,None reported,None reported,none reported,Not reported,Explicitly unreported
+176,None reported,None reported,none reported,Not reported,Explicitly unreported
+177,None reported,None reported,none reported,Not reported,Explicitly unreported
+178,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Local model training,local model training,Local model training,Recognised
+178,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Federated aggregation,federated aggregation,Federated aggregation,Recognised
+178,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Model parameter exchange,model parameter exchange,Model parameter exchange,Recognised
+178,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+191,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing; Local processing;,Local model training,local model training,Local model training,Recognised
+191,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing; Local processing;,Federated aggregation,federated aggregation,Federated aggregation,Recognised
+191,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing; Local processing;,Model parameter exchange,model parameter exchange,Model parameter exchange,Recognised
+191,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing; Local processing;,Zero raw-data sharing,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+191,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing; Local processing;,Local processing,local processing,Local processing,Recognised
+192,Local model training; Federated privacy mechanisms; Raw-data avoidance.,Local model training,local model training,Local model training,Recognised
+192,Local model training; Federated privacy mechanisms; Raw-data avoidance.,Federated privacy mechanisms,federated privacy mechanisms,Federated privacy mechanisms,Recognised
+192,Local model training; Federated privacy mechanisms; Raw-data avoidance.,Raw-data avoidance.,raw-data avoidance,Raw-data avoidance,Recognised
+194,Local model training; Model parameter exchange; Zero raw-data sharing.,Local model training,local model training,Local model training,Recognised
+194,Local model training; Model parameter exchange; Zero raw-data sharing.,Model parameter exchange,model parameter exchange,Model parameter exchange,Recognised
+194,Local model training; Model parameter exchange; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+197,Local processing,Local processing,local processing,Local processing,Recognised
+211,Local processing,Local processing,local processing,Local processing,Recognised
+222,Local processing; Local inference; Zero raw-data sharing.,Local processing,local processing,Local processing,Recognised
+222,Local processing; Local inference; Zero raw-data sharing.,Local inference,local inference,Local inference,Recognised
+222,Local processing; Local inference; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+228,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Local model training,local model training,Local model training,Recognised
+228,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Federated aggregation,federated aggregation,Federated aggregation,Recognised
+228,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Model parameter exchange,model parameter exchange,Model parameter exchange,Recognised
+228,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+230,None reported,None reported,none reported,Not reported,Explicitly unreported
+232,Local processing.,Local processing.,local processing,Local processing,Recognised
+234,None reported,None reported,none reported,Not reported,Explicitly unreported
+235,Authentication,Authentication,authentication,Authentication,Recognised
+240,Data minimisation and retention,Data minimisation and retention,data minimisation and retention,Data minimisation and retention,Recognised
+249,None reported,None reported,none reported,Not reported,Explicitly unreported
+252,None reported,None reported,none reported,Not reported,Explicitly unreported
+257,Authentication; Access control.,Authentication,authentication,Authentication,Recognised
+257,Authentication; Access control.,Access control.,access control,Access control,Recognised
+260,Data minimisation and retention,Data minimisation and retention,data minimisation and retention,Data minimisation and retention,Recognised
+264,None reported,None reported,none reported,Not reported,Explicitly unreported
+266,Local processing; Data minimisation and retention,Local processing,local processing,Local processing,Recognised
+266,Local processing; Data minimisation and retention,Data minimisation and retention,data minimisation and retention,Data minimisation and retention,Recognised
+270,None reported,None reported,none reported,Not reported,Explicitly unreported
+271,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Local model training,local model training,Local model training,Recognised
+271,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Federated aggregation,federated aggregation,Federated aggregation,Recognised
+271,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Model parameter exchange,model parameter exchange,Model parameter exchange,Recognised
+271,Local model training; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+278,None reported.,None reported.,none reported,Not reported,Explicitly unreported
+279,None reported.,None reported.,none reported,Not reported,Explicitly unreported
+281,Local processing,Local processing,local processing,Local processing,Recognised
+291,None reported,None reported,none reported,Not reported,Explicitly unreported
+292,Authentication; Access control; De-identification; Local data deletion; Secure storage.,Authentication,authentication,Authentication,Recognised
+292,Authentication; Access control; De-identification; Local data deletion; Secure storage.,Access control,access control,Access control,Recognised
+292,Authentication; Access control; De-identification; Local data deletion; Secure storage.,De-identification,de-identification,De-identification,Recognised
+292,Authentication; Access control; De-identification; Local data deletion; Secure storage.,Local data deletion,local data deletion,Local data deletion,Recognised
+292,Authentication; Access control; De-identification; Local data deletion; Secure storage.,Secure storage.,secure storage,Secure storage,Recognised
+295,Local processing; Zero raw-data sharing; Model parameter exchange.,Local processing,local processing,Local processing,Recognised
+295,Local processing; Zero raw-data sharing; Model parameter exchange.,Zero raw-data sharing,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+295,Local processing; Zero raw-data sharing; Model parameter exchange.,Model parameter exchange.,model parameter exchange,Model parameter exchange,Recognised
+304,Local processing; Model parameter exchange; Zero raw-data sharing; De-identification.,Local processing,local processing,Local processing,Recognised
+304,Local processing; Model parameter exchange; Zero raw-data sharing; De-identification.,Model parameter exchange,model parameter exchange,Model parameter exchange,Recognised
+304,Local processing; Model parameter exchange; Zero raw-data sharing; De-identification.,Zero raw-data sharing,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+304,Local processing; Model parameter exchange; Zero raw-data sharing; De-identification.,De-identification.,de-identification,De-identification,Recognised
+305,Model parameter exchange; Zero raw-data sharing; Encryption; Blockchain-based security; Data retention management; De-identification.,Model parameter exchange,model parameter exchange,Model parameter exchange,Recognised
+305,Model parameter exchange; Zero raw-data sharing; Encryption; Blockchain-based security; Data retention management; De-identification.,Zero raw-data sharing,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+305,Model parameter exchange; Zero raw-data sharing; Encryption; Blockchain-based security; Data retention management; De-identification.,Encryption,encryption,Encryption,Recognised
+305,Model parameter exchange; Zero raw-data sharing; Encryption; Blockchain-based security; Data retention management; De-identification.,Blockchain-based security,blockchain-based security,Blockchain-based security,Recognised
+305,Model parameter exchange; Zero raw-data sharing; Encryption; Blockchain-based security; Data retention management; De-identification.,Data retention management,data retention management,Data retention management,Recognised
+305,Model parameter exchange; Zero raw-data sharing; Encryption; Blockchain-based security; Data retention management; De-identification.,De-identification.,de-identification,De-identification,Recognised
+308,Data minimisation.,Data minimisation.,data minimisation,Data minimisation,Recognised
+312,De-identification.,De-identification.,de-identification,De-identification,Recognised
+320,None reported,None reported,none reported,Not reported,Explicitly unreported
+328,Local processing; Zero raw-data sharing.,Local processing,local processing,Local processing,Recognised
+328,Local processing; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+336,None reported,None reported,none reported,Not reported,Explicitly unreported
+359,Authentication; Access control; Encryption; Secure storage; De-identification; Local processing; Data retention management.,Authentication,authentication,Authentication,Recognised
+359,Authentication; Access control; Encryption; Secure storage; De-identification; Local processing; Data retention management.,Access control,access control,Access control,Recognised
+359,Authentication; Access control; Encryption; Secure storage; De-identification; Local processing; Data retention management.,Encryption,encryption,Encryption,Recognised
+359,Authentication; Access control; Encryption; Secure storage; De-identification; Local processing; Data retention management.,Secure storage,secure storage,Secure storage,Recognised
+359,Authentication; Access control; Encryption; Secure storage; De-identification; Local processing; Data retention management.,De-identification,de-identification,De-identification,Recognised
+359,Authentication; Access control; Encryption; Secure storage; De-identification; Local processing; Data retention management.,Local processing,local processing,Local processing,Recognised
+359,Authentication; Access control; Encryption; Secure storage; De-identification; Local processing; Data retention management.,Data retention management.,data retention management,Data retention management,Recognised
+363,None reported,None reported,none reported,Not reported,Explicitly unreported
+365,None reported,None reported,none reported,Not reported,Explicitly unreported
+367,None reported,None reported,none reported,Not reported,Explicitly unreported
+374,None reported,None reported,none reported,Not reported,Explicitly unreported
+380,None reported,None reported,none reported,Not reported,Explicitly unreported
+381,Content filtering; De-identification; Local processing,Content filtering,content filtering,Content filtering,Recognised
+381,Content filtering; De-identification; Local processing,De-identification,de-identification,De-identification,Recognised
+381,Content filtering; De-identification; Local processing,Local processing,local processing,Local processing,Recognised
+382,Content filtering; Zero raw-data sharing; Local processing,Content filtering,content filtering,Content filtering,Recognised
+382,Content filtering; Zero raw-data sharing; Local processing,Zero raw-data sharing,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+382,Content filtering; Zero raw-data sharing; Local processing,Local processing,local processing,Local processing,Recognised
+394,None reported,None reported,none reported,Not reported,Explicitly unreported
+398,Local processing; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Local processing,local processing,Local processing,Recognised
+398,Local processing; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Federated aggregation,federated aggregation,Federated aggregation,Recognised
+398,Local processing; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Model parameter exchange,model parameter exchange,Model parameter exchange,Recognised
+398,Local processing; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+400,None reported,None reported,none reported,Not reported,Explicitly unreported
+402,Local processing; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Local processing,local processing,Local processing,Recognised
+402,Local processing; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Federated aggregation,federated aggregation,Federated aggregation,Recognised
+402,Local processing; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Model parameter exchange,model parameter exchange,Model parameter exchange,Recognised
+402,Local processing; Federated aggregation; Model parameter exchange; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+403,None reported,None reported,none reported,Not reported,Explicitly unreported
+416,None reported,None reported,none reported,Not reported,Explicitly unreported
+418,None reported.,None reported.,none reported,Not reported,Explicitly unreported
+430,None reported.,None reported.,none reported,Not reported,Explicitly unreported
+431,Local processing; Zero raw-data sharing.,Local processing,local processing,Local processing,Recognised
+431,Local processing; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+444,Local processing; Zero raw-data sharing.,Local processing,local processing,Local processing,Recognised
+444,Local processing; Zero raw-data sharing.,Zero raw-data sharing.,zero raw-data sharing,Raw-data avoidance (Zero raw-data sharing),Recognised
+445,Local processing; Secure storage; De-identification.,Local processing,local processing,Local processing,Recognised
+445,Local processing; Secure storage; De-identification.,Secure storage,secure storage,Secure storage,Recognised
+445,Local processing; Secure storage; De-identification.,De-identification.,de-identification,De-identification,Recognised
+446,None reported.,None reported.,none reported,Not reported,Explicitly unreported
+471,None reported.,None reported.,none reported,Not reported,Explicitly unreported
+472,None reported.,None reported.,none reported,Not reported,Explicitly unreported

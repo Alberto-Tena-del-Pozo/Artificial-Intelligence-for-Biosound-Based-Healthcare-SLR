@@ -1,0 +1,197 @@
+﻿Deployment maturity,Real-time capability,Analytical dimension,Category,Group studies,Studies reporting category,Percentage within group,Percentage of corpus,Study IDs,Integrity status
+Concept validation,"Claimed, not demonstrated",Computational performance,Communication efficiency,17,1,5.88235294117647,1.0869565217391304,230,PASS
+Concept validation,"Claimed, not demonstrated",Computational performance,Model complexity,17,3,17.647058823529413,3.260869565217391,"278, 279, 430",PASS
+Concept validation,"Claimed, not demonstrated",Computational performance,Not reported,17,12,70.58823529411765,13.043478260869565,"2, 10, 57, 77, 121, 131, 138, 192, 264, 271, 291, 445",PASS
+Concept validation,"Claimed, not demonstrated",Computational performance,Runtime performance,17,1,5.88235294117647,1.0869565217391304,110,PASS
+Concept validation,"Claimed, not demonstrated",Architectural deployment strategy,Cloud,17,6,35.294117647058826,6.521739130434782,"2, 57, 110, 264, 278, 279",PASS
+Concept validation,"Claimed, not demonstrated",Architectural deployment strategy,Edge,17,4,23.52941176470588,4.3478260869565215,"77, 138, 291, 430",PASS
+Concept validation,"Claimed, not demonstrated",Architectural deployment strategy,Edge–Cloud,17,3,17.647058823529413,3.260869565217391,"121, 230, 445",PASS
+Concept validation,"Claimed, not demonstrated",Architectural deployment strategy,Edge–Fog–Cloud,17,1,5.88235294117647,1.0869565217391304,10,PASS
+Concept validation,"Claimed, not demonstrated",Architectural deployment strategy,Federated Edge,17,2,11.76470588235294,2.1739130434782608,"192, 271",PASS
+Concept validation,"Claimed, not demonstrated",Architectural deployment strategy,Local,17,1,5.88235294117647,1.0869565217391304,131,PASS
+Concept validation,"Claimed, not demonstrated",Clinical / healthcare domain,Mental health,17,2,11.76470588235294,2.1739130434782608,"10, 192",PASS
+Concept validation,"Claimed, not demonstrated",Clinical / healthcare domain,Neurological disorders,17,3,17.647058823529413,3.260869565217391,"110, 230, 445",PASS
+Concept validation,"Claimed, not demonstrated",Clinical / healthcare domain,Respiratory disorders,17,7,41.17647058823529,7.608695652173914,"2, 57, 77, 131, 138, 264, 291",PASS
+Concept validation,"Claimed, not demonstrated",Clinical / healthcare domain,Sleep-related disorders,17,3,17.647058823529413,3.260869565217391,"271, 278, 279",PASS
+Concept validation,"Claimed, not demonstrated",Clinical / healthcare domain,Speech/voice and communication disorders,17,2,11.76470588235294,2.1739130434782608,"121, 430",PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,COVID-19,17,7,41.17647058823529,7.608695652173914,"2, 57, 77, 131, 138, 264, 291",PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,Depression,17,1,5.88235294117647,1.0869565217391304,192,PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,Dysarthria,17,1,5.88235294117647,1.0869565217391304,430,PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,Nocturnal sleep sounds,17,1,5.88235294117647,1.0869565217391304,278,PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,Parkinson’s disease,17,3,17.647058823529413,3.260869565217391,"110, 230, 445",PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,Sleep staging,17,1,5.88235294117647,1.0869565217391304,271,PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,Sleep-disordered breathing,17,1,5.88235294117647,1.0869565217391304,271,PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,Snoring,17,1,5.88235294117647,1.0869565217391304,279,PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,Stress,17,1,5.88235294117647,1.0869565217391304,10,PASS
+Concept validation,"Claimed, not demonstrated",Targeted disorder,Voice pathology,17,1,5.88235294117647,1.0869565217391304,121,PASS
+Concept validation,Computational real-time demonstrated,Computational performance,Communication efficiency,14,2,14.285714285714285,2.1739130434782608,"235, 444",PASS
+Concept validation,Computational real-time demonstrated,Computational performance,Model complexity,14,7,50.0,7.608695652173914,"55, 295, 402, 418, 444, 446, 471",PASS
+Concept validation,Computational real-time demonstrated,Computational performance,Resource footprint,14,6,42.857142857142854,6.521739130434782,"177, 235, 295, 418, 444, 446",PASS
+Concept validation,Computational real-time demonstrated,Computational performance,Runtime performance,14,14,100.0,15.217391304347828,"13, 37, 52, 55, 157, 176, 177, 235, 295, 402, 418, 444, 446, 471",PASS
+Concept validation,Computational real-time demonstrated,Computational performance,Training efficiency,14,4,28.57142857142857,4.3478260869565215,"37, 52, 176, 295",PASS
+Concept validation,Computational real-time demonstrated,Architectural deployment strategy,Cloud,14,2,14.285714285714285,2.1739130434782608,"37, 157",PASS
+Concept validation,Computational real-time demonstrated,Architectural deployment strategy,Edge,14,6,42.857142857142854,6.521739130434782,"55, 176, 177, 235, 418, 471",PASS
+Concept validation,Computational real-time demonstrated,Architectural deployment strategy,Edge–Cloud,14,2,14.285714285714285,2.1739130434782608,"52, 444",PASS
+Concept validation,Computational real-time demonstrated,Architectural deployment strategy,Federated Edge,14,2,14.285714285714285,2.1739130434782608,"295, 402",PASS
+Concept validation,Computational real-time demonstrated,Architectural deployment strategy,Local,14,2,14.285714285714285,2.1739130434782608,"13, 446",PASS
+Concept validation,Computational real-time demonstrated,Clinical / healthcare domain,Mental health,14,1,7.142857142857142,1.0869565217391304,418,PASS
+Concept validation,Computational real-time demonstrated,Clinical / healthcare domain,Neurological disorders,14,7,50.0,7.608695652173914,"13, 37, 52, 55, 157, 235, 471",PASS
+Concept validation,Computational real-time demonstrated,Clinical / healthcare domain,Other disorders / healthcare applications,14,2,14.285714285714285,2.1739130434782608,"176, 446",PASS
+Concept validation,Computational real-time demonstrated,Clinical / healthcare domain,Respiratory disorders,14,4,28.57142857142857,4.3478260869565215,"177, 295, 402, 444",PASS
+Concept validation,Computational real-time demonstrated,Clinical / healthcare domain,Speech/voice and communication disorders,14,1,7.142857142857142,1.0869565217391304,446,PASS
+Concept validation,Computational real-time demonstrated,Targeted disorder,Assistive communication,14,1,7.142857142857142,1.0869565217391304,446,PASS
+Concept validation,Computational real-time demonstrated,Targeted disorder,Asthma,14,1,7.142857142857142,1.0869565217391304,177,PASS
+Concept validation,Computational real-time demonstrated,Targeted disorder,Chronic obstructive pulmonary disease,14,2,14.285714285714285,2.1739130434782608,"295, 402",PASS
+Concept validation,Computational real-time demonstrated,Targeted disorder,Depression,14,1,7.142857142857142,1.0869565217391304,418,PASS
+Concept validation,Computational real-time demonstrated,Targeted disorder,Emotion recognition,14,1,7.142857142857142,1.0869565217391304,176,PASS
+Concept validation,Computational real-time demonstrated,Targeted disorder,Parkinson’s disease,14,7,50.0,7.608695652173914,"13, 37, 52, 55, 157, 235, 471",PASS
+Concept validation,Computational real-time demonstrated,Targeted disorder,Pneumonia,14,1,7.142857142857142,1.0869565217391304,444,PASS
+Concept validation,Computational real-time demonstrated,Targeted disorder,Speech impairment,14,1,7.142857142857142,1.0869565217391304,446,PASS
+Concept validation,Not reported,Computational performance,Communication efficiency,12,4,33.33333333333333,4.3478260869565215,"178, 228, 305, 398",PASS
+Concept validation,Not reported,Computational performance,Model complexity,12,2,16.666666666666664,2.1739130434782608,"336, 380",PASS
+Concept validation,Not reported,Computational performance,Not reported,12,6,50.0,6.521739130434782,"194, 234, 249, 304, 431, 472",PASS
+Concept validation,Not reported,Computational performance,Resource footprint,12,1,8.333333333333332,1.0869565217391304,178,PASS
+Concept validation,Not reported,Computational performance,Training efficiency,12,2,16.666666666666664,2.1739130434782608,"228, 398",PASS
+Concept validation,Not reported,Architectural deployment strategy,Cloud,12,1,8.333333333333332,1.0869565217391304,234,PASS
+Concept validation,Not reported,Architectural deployment strategy,Edge,12,4,33.33333333333333,4.3478260869565215,"249, 336, 380, 472",PASS
+Concept validation,Not reported,Architectural deployment strategy,Federated Edge,12,7,58.333333333333336,7.608695652173914,"178, 194, 228, 304, 305, 398, 431",PASS
+Concept validation,Not reported,Clinical / healthcare domain,Cardiovascular disorders,12,1,8.333333333333332,1.0869565217391304,398,PASS
+Concept validation,Not reported,Clinical / healthcare domain,Neurological disorders,12,6,50.0,6.521739130434782,"194, 228, 249, 304, 431, 472",PASS
+Concept validation,Not reported,Clinical / healthcare domain,Respiratory disorders,12,5,41.66666666666667,5.434782608695652,"178, 234, 305, 380, 398",PASS
+Concept validation,Not reported,Clinical / healthcare domain,Sleep-related disorders,12,1,8.333333333333332,1.0869565217391304,336,PASS
+Concept validation,Not reported,Targeted disorder,Adventitious respiratory sounds,12,1,8.333333333333332,1.0869565217391304,380,PASS
+Concept validation,Not reported,Targeted disorder,Alzheimer’s disease,12,1,8.333333333333332,1.0869565217391304,431,PASS
+Concept validation,Not reported,Targeted disorder,Asthma,12,2,16.666666666666664,2.1739130434782608,"178, 398",PASS
+Concept validation,Not reported,Targeted disorder,Bronchiectasis,12,1,8.333333333333332,1.0869565217391304,178,PASS
+Concept validation,Not reported,Targeted disorder,Bronchiolitis,12,1,8.333333333333332,1.0869565217391304,178,PASS
+Concept validation,Not reported,Targeted disorder,Bronchitis,12,1,8.333333333333332,1.0869565217391304,398,PASS
+Concept validation,Not reported,Targeted disorder,COVID-19,12,2,16.666666666666664,2.1739130434782608,"234, 305",PASS
+Concept validation,Not reported,Targeted disorder,Central sleep apnoea,12,1,8.333333333333332,1.0869565217391304,336,PASS
+Concept validation,Not reported,Targeted disorder,Chronic obstructive pulmonary disease,12,2,16.666666666666664,2.1739130434782608,"178, 398",PASS
+Concept validation,Not reported,Targeted disorder,Heart failure,12,1,8.333333333333332,1.0869565217391304,398,PASS
+Concept validation,Not reported,Targeted disorder,Lower respiratory tract infection,12,1,8.333333333333332,1.0869565217391304,178,PASS
+Concept validation,Not reported,Targeted disorder,Mild cognitive impairment,12,1,8.333333333333332,1.0869565217391304,431,PASS
+Concept validation,Not reported,Targeted disorder,Obstructive sleep apnoea,12,1,8.333333333333332,1.0869565217391304,336,PASS
+Concept validation,Not reported,Targeted disorder,Parkinson’s disease,12,5,41.66666666666667,5.434782608695652,"194, 228, 249, 304, 472",PASS
+Concept validation,Not reported,Targeted disorder,Pneumonia,12,2,16.666666666666664,2.1739130434782608,"178, 398",PASS
+Concept validation,Not reported,Targeted disorder,Upper respiratory tract infection,12,1,8.333333333333332,1.0869565217391304,178,PASS
+Functional prototype,"Claimed, not demonstrated",Computational performance,Not reported,10,9,90.0,9.782608695652174,"78, 162, 172, 197, 222, 232, 257, 359, 363",PASS
+Functional prototype,"Claimed, not demonstrated",Computational performance,Runtime performance,10,1,10.0,1.0869565217391304,51,PASS
+Functional prototype,"Claimed, not demonstrated",Architectural deployment strategy,Cloud,10,5,50.0,5.434782608695652,"51, 78, 162, 172, 363",PASS
+Functional prototype,"Claimed, not demonstrated",Architectural deployment strategy,Edge,10,2,20.0,2.1739130434782608,"197, 222",PASS
+Functional prototype,"Claimed, not demonstrated",Architectural deployment strategy,Edge–Cloud,10,2,20.0,2.1739130434782608,"257, 359",PASS
+Functional prototype,"Claimed, not demonstrated",Architectural deployment strategy,Local,10,1,10.0,1.0869565217391304,232,PASS
+Functional prototype,"Claimed, not demonstrated",Clinical / healthcare domain,Mental health,10,1,10.0,1.0869565217391304,257,PASS
+Functional prototype,"Claimed, not demonstrated",Clinical / healthcare domain,Neurological disorders,10,2,20.0,2.1739130434782608,"78, 363",PASS
+Functional prototype,"Claimed, not demonstrated",Clinical / healthcare domain,Other disorders / healthcare applications,10,2,20.0,2.1739130434782608,"197, 359",PASS
+Functional prototype,"Claimed, not demonstrated",Clinical / healthcare domain,Respiratory disorders,10,3,30.0,3.260869565217391,"51, 162, 172",PASS
+Functional prototype,"Claimed, not demonstrated",Clinical / healthcare domain,Sleep-related disorders,10,2,20.0,2.1739130434782608,"222, 232",PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Bronchiectasis,10,1,10.0,1.0869565217391304,172,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Bronchiolitis,10,1,10.0,1.0869565217391304,172,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,COVID-19,10,1,10.0,1.0869565217391304,51,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Chronic obstructive pulmonary disease,10,2,20.0,2.1739130434782608,"162, 172",PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Cough detection,10,1,10.0,1.0869565217391304,197,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Cough type classification,10,1,10.0,1.0869565217391304,359,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Parkinson’s disease,10,1,10.0,1.0869565217391304,363,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Pneumonia,10,2,20.0,2.1739130434782608,"162, 172",PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Respiratory disease,10,1,10.0,1.0869565217391304,162,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Sleep quality,10,1,10.0,1.0869565217391304,232,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Snoring,10,1,10.0,1.0869565217391304,222,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Stress,10,1,10.0,1.0869565217391304,257,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Stroke,10,1,10.0,1.0869565217391304,78,PASS
+Functional prototype,"Claimed, not demonstrated",Targeted disorder,Upper respiratory tract infection,10,1,10.0,1.0869565217391304,172,PASS
+Functional prototype,Computational real-time demonstrated,Computational performance,Model complexity,9,2,22.22222222222222,2.1739130434782608,"382, 416",PASS
+Functional prototype,Computational real-time demonstrated,Computational performance,Resource footprint,9,8,88.88888888888889,8.695652173913043,"59, 123, 151, 211, 281, 320, 382, 416",PASS
+Functional prototype,Computational real-time demonstrated,Computational performance,Runtime performance,9,9,100.0,9.782608695652174,"59, 123, 151, 191, 211, 281, 320, 382, 416",PASS
+Functional prototype,Computational real-time demonstrated,Architectural deployment strategy,Edge,9,8,88.88888888888889,8.695652173913043,"59, 123, 151, 211, 281, 320, 382, 416",PASS
+Functional prototype,Computational real-time demonstrated,Architectural deployment strategy,Federated Edge,9,1,11.11111111111111,1.0869565217391304,191,PASS
+Functional prototype,Computational real-time demonstrated,Clinical / healthcare domain,Neurological disorders,9,2,22.22222222222222,2.1739130434782608,"59, 151",PASS
+Functional prototype,Computational real-time demonstrated,Clinical / healthcare domain,Other disorders / healthcare applications,9,4,44.44444444444444,4.3478260869565215,"123, 191, 281, 416",PASS
+Functional prototype,Computational real-time demonstrated,Clinical / healthcare domain,Respiratory disorders,9,3,33.33333333333333,3.260869565217391,"211, 320, 382",PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Asthma,9,1,11.11111111111111,1.0869565217391304,382,PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Bronchiectasis,9,1,11.11111111111111,1.0869565217391304,320,PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Bronchitis,9,1,11.11111111111111,1.0869565217391304,211,PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Chronic obstructive pulmonary disease,9,2,22.22222222222222,2.1739130434782608,"211, 320",PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Cough detection,9,1,11.11111111111111,1.0869565217391304,123,PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Cough type classification,9,1,11.11111111111111,1.0869565217391304,191,PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Emotion recognition,9,2,22.22222222222222,2.1739130434782608,"281, 416",PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Parkinson’s disease,9,2,22.22222222222222,2.1739130434782608,"59, 151",PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Pneumonia,9,2,22.22222222222222,2.1739130434782608,"211, 320",PASS
+Functional prototype,Computational real-time demonstrated,Targeted disorder,Upper respiratory tract infection,9,2,22.22222222222222,2.1739130434782608,"211, 320",PASS
+Functional prototype,Not reported,Computational performance,Not reported,9,7,77.77777777777779,7.608695652173914,"19, 111, 252, 328, 394, 400, 403",PASS
+Functional prototype,Not reported,Computational performance,Training efficiency,9,2,22.22222222222222,2.1739130434782608,"18, 21",PASS
+Functional prototype,Not reported,Architectural deployment strategy,Cloud,9,3,33.33333333333333,3.260869565217391,"19, 21, 252",PASS
+Functional prototype,Not reported,Architectural deployment strategy,Edge,9,3,33.33333333333333,3.260869565217391,"18, 328, 400",PASS
+Functional prototype,Not reported,Architectural deployment strategy,Edge–Cloud,9,2,22.22222222222222,2.1739130434782608,"111, 394",PASS
+Functional prototype,Not reported,Architectural deployment strategy,Local,9,1,11.11111111111111,1.0869565217391304,403,PASS
+Functional prototype,Not reported,Clinical / healthcare domain,Mental health,9,1,11.11111111111111,1.0869565217391304,252,PASS
+Functional prototype,Not reported,Clinical / healthcare domain,Neurological disorders,9,4,44.44444444444444,4.3478260869565215,"18, 19, 21, 111",PASS
+Functional prototype,Not reported,Clinical / healthcare domain,Other disorders / healthcare applications,9,1,11.11111111111111,1.0869565217391304,400,PASS
+Functional prototype,Not reported,Clinical / healthcare domain,Respiratory disorders,9,2,22.22222222222222,2.1739130434782608,"394, 403",PASS
+Functional prototype,Not reported,Clinical / healthcare domain,Sleep-related disorders,9,1,11.11111111111111,1.0869565217391304,328,PASS
+Functional prototype,Not reported,Targeted disorder,Adventitious respiratory sounds,9,1,11.11111111111111,1.0869565217391304,403,PASS
+Functional prototype,Not reported,Targeted disorder,Alzheimer’s disease,9,1,11.11111111111111,1.0869565217391304,19,PASS
+Functional prototype,Not reported,Targeted disorder,COVID-19,9,1,11.11111111111111,1.0869565217391304,394,PASS
+Functional prototype,Not reported,Targeted disorder,Cerebral palsy,9,1,11.11111111111111,1.0869565217391304,18,PASS
+Functional prototype,Not reported,Targeted disorder,Dementia,9,1,11.11111111111111,1.0869565217391304,18,PASS
+Functional prototype,Not reported,Targeted disorder,Depression,9,1,11.11111111111111,1.0869565217391304,252,PASS
+Functional prototype,Not reported,Targeted disorder,Huntington’s disease,9,1,11.11111111111111,1.0869565217391304,18,PASS
+Functional prototype,Not reported,Targeted disorder,Mild cognitive impairment,9,2,22.22222222222222,2.1739130434782608,"18, 19",PASS
+Functional prototype,Not reported,Targeted disorder,Obstructive sleep apnoea,9,1,11.11111111111111,1.0869565217391304,328,PASS
+Functional prototype,Not reported,Targeted disorder,Parkinson’s disease,9,3,33.33333333333333,3.260869565217391,"18, 21, 111",PASS
+Functional prototype,Not reported,Targeted disorder,Respiratory activity monitoring,9,1,11.11111111111111,1.0869565217391304,400,PASS
+Functional prototype,Not reported,Targeted disorder,Stroke-related impairment,9,1,11.11111111111111,1.0869565217391304,18,PASS
+Pilot deployment,"Claimed, not demonstrated",Computational performance,Model complexity,4,1,25.0,1.0869565217391304,9,PASS
+Pilot deployment,"Claimed, not demonstrated",Computational performance,Not reported,4,2,50.0,2.1739130434782608,"23, 165",PASS
+Pilot deployment,"Claimed, not demonstrated",Computational performance,Resource footprint,4,1,25.0,1.0869565217391304,32,PASS
+Pilot deployment,"Claimed, not demonstrated",Architectural deployment strategy,Cloud,4,2,50.0,2.1739130434782608,"9, 23",PASS
+Pilot deployment,"Claimed, not demonstrated",Architectural deployment strategy,Edge,4,2,50.0,2.1739130434782608,"32, 165",PASS
+Pilot deployment,"Claimed, not demonstrated",Clinical / healthcare domain,Mental health,4,1,25.0,1.0869565217391304,23,PASS
+Pilot deployment,"Claimed, not demonstrated",Clinical / healthcare domain,Neurological disorders,4,1,25.0,1.0869565217391304,9,PASS
+Pilot deployment,"Claimed, not demonstrated",Clinical / healthcare domain,Respiratory disorders,4,1,25.0,1.0869565217391304,165,PASS
+Pilot deployment,"Claimed, not demonstrated",Clinical / healthcare domain,Sleep-related disorders,4,1,25.0,1.0869565217391304,32,PASS
+Pilot deployment,"Claimed, not demonstrated",Targeted disorder,Amyotrophic lateral sclerosis,4,1,25.0,1.0869565217391304,9,PASS
+Pilot deployment,"Claimed, not demonstrated",Targeted disorder,Anxiety,4,1,25.0,1.0869565217391304,23,PASS
+Pilot deployment,"Claimed, not demonstrated",Targeted disorder,Chronic obstructive pulmonary disease,4,1,25.0,1.0869565217391304,165,PASS
+Pilot deployment,"Claimed, not demonstrated",Targeted disorder,Chronic respiratory disease,4,1,25.0,1.0869565217391304,165,PASS
+Pilot deployment,"Claimed, not demonstrated",Targeted disorder,Depression,4,1,25.0,1.0869565217391304,23,PASS
+Pilot deployment,"Claimed, not demonstrated",Targeted disorder,Snoring,4,1,25.0,1.0869565217391304,32,PASS
+Pilot deployment,"Claimed, not demonstrated",Targeted disorder,Suicide risk,4,1,25.0,1.0869565217391304,23,PASS
+Pilot deployment,Computational real-time demonstrated,Computational performance,Runtime performance,4,4,100.0,4.3478260869565215,"11, 60, 292, 312",PASS
+Pilot deployment,Computational real-time demonstrated,Computational performance,Training efficiency,4,1,25.0,1.0869565217391304,11,PASS
+Pilot deployment,Computational real-time demonstrated,Architectural deployment strategy,Cloud,4,4,100.0,4.3478260869565215,"11, 60, 292, 312",PASS
+Pilot deployment,Computational real-time demonstrated,Clinical / healthcare domain,Neurological disorders,4,2,50.0,2.1739130434782608,"60, 292",PASS
+Pilot deployment,Computational real-time demonstrated,Clinical / healthcare domain,Respiratory disorders,4,2,50.0,2.1739130434782608,"11, 312",PASS
+Pilot deployment,Computational real-time demonstrated,Targeted disorder,COVID-19,4,2,50.0,2.1739130434782608,"11, 312",PASS
+Pilot deployment,Computational real-time demonstrated,Targeted disorder,Parkinson’s disease,4,2,50.0,2.1739130434782608,"60, 292",PASS
+Pilot deployment,Operational real-time demonstrated,Computational performance,Resource footprint,1,1,100.0,1.0869565217391304,266,PASS
+Pilot deployment,Operational real-time demonstrated,Computational performance,Runtime performance,1,1,100.0,1.0869565217391304,266,PASS
+Pilot deployment,Operational real-time demonstrated,Architectural deployment strategy,Edge–Cloud,1,1,100.0,1.0869565217391304,266,PASS
+Pilot deployment,Operational real-time demonstrated,Clinical / healthcare domain,Other disorders / healthcare applications,1,1,100.0,1.0869565217391304,266,PASS
+Pilot deployment,Operational real-time demonstrated,Clinical / healthcare domain,Respiratory disorders,1,1,100.0,1.0869565217391304,266,PASS
+Pilot deployment,Operational real-time demonstrated,Targeted disorder,Chronic obstructive pulmonary disease,1,1,100.0,1.0869565217391304,266,PASS
+Pilot deployment,Operational real-time demonstrated,Targeted disorder,Respiratory activity monitoring,1,1,100.0,1.0869565217391304,266,PASS
+Pilot deployment,Not reported,Computational performance,Not reported,12,10,83.33333333333334,10.869565217391305,"142, 154, 161, 240, 260, 270, 308, 365, 367, 374",PASS
+Pilot deployment,Not reported,Computational performance,Resource footprint,12,1,8.333333333333332,1.0869565217391304,381,PASS
+Pilot deployment,Not reported,Computational performance,Training efficiency,12,1,8.333333333333332,1.0869565217391304,139,PASS
+Pilot deployment,Not reported,Architectural deployment strategy,Cloud,12,8,66.66666666666666,8.695652173913043,"142, 161, 240, 260, 270, 308, 365, 374",PASS
+Pilot deployment,Not reported,Architectural deployment strategy,Edge,12,1,8.333333333333332,1.0869565217391304,139,PASS
+Pilot deployment,Not reported,Architectural deployment strategy,Edge–Cloud,12,2,16.666666666666664,2.1739130434782608,"154, 381",PASS
+Pilot deployment,Not reported,Architectural deployment strategy,Local,12,1,8.333333333333332,1.0869565217391304,367,PASS
+Pilot deployment,Not reported,Clinical / healthcare domain,Mental health,12,4,33.33333333333333,4.3478260869565215,"142, 260, 270, 367",PASS
+Pilot deployment,Not reported,Clinical / healthcare domain,Neurological disorders,12,4,33.33333333333333,4.3478260869565215,"161, 365, 374, 381",PASS
+Pilot deployment,Not reported,Clinical / healthcare domain,Other disorders / healthcare applications,12,1,8.333333333333332,1.0869565217391304,367,PASS
+Pilot deployment,Not reported,Clinical / healthcare domain,Respiratory disorders,12,3,25.0,3.260869565217391,"154, 240, 308",PASS
+Pilot deployment,Not reported,Clinical / healthcare domain,Speech/voice and communication disorders,12,1,8.333333333333332,1.0869565217391304,139,PASS
+Pilot deployment,Not reported,Targeted disorder,Alzheimer’s disease,12,1,8.333333333333332,1.0869565217391304,381,PASS
+Pilot deployment,Not reported,Targeted disorder,Anxiety,12,1,8.333333333333332,1.0869565217391304,367,PASS
+Pilot deployment,Not reported,Targeted disorder,Attention-deficit/hyperactivity disorder,12,1,8.333333333333332,1.0869565217391304,367,PASS
+Pilot deployment,Not reported,Targeted disorder,Bipolar disorder,12,1,8.333333333333332,1.0869565217391304,260,PASS
+Pilot deployment,Not reported,Targeted disorder,COVID-19,12,2,16.666666666666664,2.1739130434782608,"154, 308",PASS
+Pilot deployment,Not reported,Targeted disorder,Dementia,12,2,16.666666666666664,2.1739130434782608,"365, 374",PASS
+Pilot deployment,Not reported,Targeted disorder,Depression,12,1,8.333333333333332,1.0869565217391304,367,PASS
+Pilot deployment,Not reported,Targeted disorder,Major depressive disorder,12,2,16.666666666666664,2.1739130434782608,"142, 270",PASS
+Pilot deployment,Not reported,Targeted disorder,Mild cognitive impairment,12,3,25.0,3.260869565217391,"365, 374, 381",PASS
+Pilot deployment,Not reported,Targeted disorder,Neurogenic speech impairment,12,1,8.333333333333332,1.0869565217391304,139,PASS
+Pilot deployment,Not reported,Targeted disorder,Parkinson’s disease,12,1,8.333333333333332,1.0869565217391304,161,PASS
+Pilot deployment,Not reported,Targeted disorder,Respiratory disease,12,1,8.333333333333332,1.0869565217391304,240,PASS

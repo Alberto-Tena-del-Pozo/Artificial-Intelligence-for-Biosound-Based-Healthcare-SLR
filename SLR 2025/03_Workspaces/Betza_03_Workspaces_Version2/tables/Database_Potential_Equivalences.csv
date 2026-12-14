@@ -1,0 +1,6 @@
+﻿Database A,Database B,Study IDs A,Study IDs B,Decision,Reason
+UCI Parkinson's voice dataset,UCI Parkinson's Disease Dataset,363,13; 52; 59; 60; 110; 111; 151; 249,Retained separately,Database identity not confirmed
+UEX Database,University of Extremadura Speech Dataset,21,249,Retained separately,Database identity not confirmed
+mPower,mPower Voice dataset,21,235,Retained separately,Database identity not confirmed
+Neural Impairment Test Suite (NITS),Private NITS speech dataset,18,139,Retained separately,Database identity not confirmed
+Oxford Parkinson Voice Dataset,UCI Parkinson's Disease Dataset,157,13; 52; 59; 60; 110; 111; 151; 249,Retained separately,Database identity not confirmed

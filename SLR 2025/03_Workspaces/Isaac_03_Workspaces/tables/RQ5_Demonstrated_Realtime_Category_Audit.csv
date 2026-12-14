@@ -1,0 +1,23 @@
+﻿Real-time capability,Deployment maturity,Targeted disorder,Group studies,Studies reporting disorder,Percentage within group,Percentage of demonstrated studies,Percentage of corpus,Study IDs,Citation keys,Number of citation keys,Integrity status
+Operational real-time demonstrated,Pilot deployment,Chronic obstructive pulmonary disease,1,1,100.0,3.571428571428571,1.0869565217391304,266,TranAnh2022study266,1,PASS
+Operational real-time demonstrated,Pilot deployment,Respiratory activity monitoring,1,1,100.0,3.571428571428571,1.0869565217391304,266,TranAnh2022study266,1,PASS
+Computational real-time demonstrated,Concept validation,Parkinson’s disease,14,7,50.0,25.0,7.608695652173914,"13, 37, 52, 55, 157, 235, 471","Abirami2023study157, Amato2021study55, Anter2023study37, Guo2026study471, Hamad2025study13, Pragadeeswaran2025study235, Saleh2024study52",7,PASS
+Computational real-time demonstrated,Concept validation,Chronic obstructive pulmonary disease,14,2,14.285714285714285,7.142857142857142,2.1739130434782608,"295, 402","Jabbar2025study295, Jabbar2026study402",2,PASS
+Computational real-time demonstrated,Concept validation,Assistive communication,14,1,7.142857142857142,3.571428571428571,1.0869565217391304,446,Das2025study446,1,PASS
+Computational real-time demonstrated,Concept validation,Asthma,14,1,7.142857142857142,3.571428571428571,1.0869565217391304,177,Abadade2024study177,1,PASS
+Computational real-time demonstrated,Concept validation,Depression,14,1,7.142857142857142,3.571428571428571,1.0869565217391304,418,Wang2026study418,1,PASS
+Computational real-time demonstrated,Concept validation,Emotion recognition,14,1,7.142857142857142,3.571428571428571,1.0869565217391304,176,Uddin2020study176,1,PASS
+Computational real-time demonstrated,Concept validation,Pneumonia,14,1,7.142857142857142,3.571428571428571,1.0869565217391304,444,Ibam2026study444,1,PASS
+Computational real-time demonstrated,Concept validation,Speech impairment,14,1,7.142857142857142,3.571428571428571,1.0869565217391304,446,Das2025study446,1,PASS
+Computational real-time demonstrated,Functional prototype,Chronic obstructive pulmonary disease,9,2,22.22222222222222,7.142857142857142,2.1739130434782608,"211, 320","Mahmood2024study320, TrongThanh2025study211",2,PASS
+Computational real-time demonstrated,Functional prototype,Emotion recognition,9,2,22.22222222222222,7.142857142857142,2.1739130434782608,"281, 416","Imran2025study416, Kim2025study281",2,PASS
+Computational real-time demonstrated,Functional prototype,Parkinson’s disease,9,2,22.22222222222222,7.142857142857142,2.1739130434782608,"59, 151","Khan2025study59, Majidinia2024study151",2,PASS
+Computational real-time demonstrated,Functional prototype,Pneumonia,9,2,22.22222222222222,7.142857142857142,2.1739130434782608,"211, 320","Mahmood2024study320, TrongThanh2025study211",2,PASS
+Computational real-time demonstrated,Functional prototype,Upper respiratory tract infection,9,2,22.22222222222222,7.142857142857142,2.1739130434782608,"211, 320","Mahmood2024study320, TrongThanh2025study211",2,PASS
+Computational real-time demonstrated,Functional prototype,Asthma,9,1,11.11111111111111,3.571428571428571,1.0869565217391304,382,Wu2023study382,1,PASS
+Computational real-time demonstrated,Functional prototype,Bronchiectasis,9,1,11.11111111111111,3.571428571428571,1.0869565217391304,320,Mahmood2024study320,1,PASS
+Computational real-time demonstrated,Functional prototype,Bronchitis,9,1,11.11111111111111,3.571428571428571,1.0869565217391304,211,TrongThanh2025study211,1,PASS
+Computational real-time demonstrated,Functional prototype,Cough detection,9,1,11.11111111111111,3.571428571428571,1.0869565217391304,123,Albini2025study123,1,PASS
+Computational real-time demonstrated,Functional prototype,Cough type classification,9,1,11.11111111111111,3.571428571428571,1.0869565217391304,191,Hoang2023study191,1,PASS
+Computational real-time demonstrated,Pilot deployment,COVID-19,4,2,50.0,7.142857142857142,2.1739130434782608,"11, 312","AndreuPerez2021study11, Rahman2022study312",2,PASS
+Computational real-time demonstrated,Pilot deployment,Parkinson’s disease,4,2,50.0,7.142857142857142,2.1739130434782608,"60, 292","Mishra2024study292, Zhang2020study60",2,PASS

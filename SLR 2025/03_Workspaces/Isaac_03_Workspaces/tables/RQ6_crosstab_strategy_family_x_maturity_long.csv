@@ -1,0 +1,130 @@
+﻿Study ID,Validation strategy family,Deployment maturity standardized
+2,Hold-out validation,Concept validation
+9,Hold-out validation,Pilot deployment
+10,Hold-out validation,Concept validation
+11,Cross-validation,Pilot deployment
+13,Cross-validation,Concept validation
+18,Cross-validation,Functional prototype
+18,Hold-out validation,Functional prototype
+19,Cross-validation,Functional prototype
+21,External validation,Functional prototype
+21,Hold-out validation,Functional prototype
+23,Cross-validation,Pilot deployment
+32,Hold-out validation,Pilot deployment
+37,Cross-validation,Concept validation
+37,Hold-out validation,Concept validation
+51,Cross-validation,Functional prototype
+52,Cross-validation,Concept validation
+55,Cross-validation,Concept validation
+55,External validation,Concept validation
+55,Hold-out validation,Concept validation
+57,Hold-out validation,Concept validation
+59,Cross-validation,Functional prototype
+59,Hold-out validation,Functional prototype
+60,Cross-validation,Pilot deployment
+60,External validation,Pilot deployment
+60,Hold-out validation,Pilot deployment
+77,Not reported,Concept validation
+78,Hold-out validation,Functional prototype
+110,Hold-out validation,Concept validation
+111,Hold-out validation,Functional prototype
+121,Hold-out validation,Concept validation
+123,Cross-validation,Functional prototype
+123,Hold-out validation,Functional prototype
+131,Hold-out validation,Concept validation
+138,Cross-validation,Concept validation
+139,Hold-out validation,Pilot deployment
+142,Hold-out validation,Pilot deployment
+151,Cross-validation,Functional prototype
+154,Cross-validation,Pilot deployment
+154,External validation,Pilot deployment
+157,Cross-validation,Concept validation
+157,Hold-out validation,Concept validation
+161,Cross-validation,Pilot deployment
+161,External validation,Pilot deployment
+161,Hold-out validation,Pilot deployment
+162,External validation,Functional prototype
+162,Hold-out validation,Functional prototype
+165,Cross-validation,Pilot deployment
+165,External validation,Pilot deployment
+165,Hold-out validation,Pilot deployment
+172,Not reported,Functional prototype
+176,Cross-validation,Concept validation
+177,Hold-out validation,Concept validation
+178,Cross-validation,Concept validation
+178,Hold-out validation,Concept validation
+191,Cross-validation,Functional prototype
+191,Federated or distributed validation,Functional prototype
+192,Not reported,Concept validation
+194,Federated or distributed validation,Concept validation
+194,Hold-out validation,Concept validation
+197,Hold-out validation,Functional prototype
+211,Hold-out validation,Functional prototype
+222,Hold-out validation,Functional prototype
+228,Hold-out validation,Concept validation
+230,Cross-validation,Concept validation
+232,Cross-validation,Functional prototype
+232,Hold-out validation,Functional prototype
+234,Hold-out validation,Concept validation
+235,Cross-validation,Concept validation
+235,Hold-out validation,Concept validation
+240,Cross-validation,Pilot deployment
+240,External validation,Pilot deployment
+240,Hold-out validation,Pilot deployment
+249,Cross-validation,Concept validation
+252,Cross-validation,Functional prototype
+257,Cross-validation,Functional prototype
+260,Temporal or longitudinal validation,Pilot deployment
+264,Cross-validation,Concept validation
+264,Hold-out validation,Concept validation
+264,Temporal or longitudinal validation,Concept validation
+266,Hold-out validation,Pilot deployment
+270,Cross-validation,Pilot deployment
+271,Federated or distributed validation,Concept validation
+271,Hold-out validation,Concept validation
+278,Cross-validation,Concept validation
+279,Not reported,Concept validation
+281,Hold-out validation,Functional prototype
+291,External validation,Concept validation
+291,Hold-out validation,Concept validation
+292,Hold-out validation,Pilot deployment
+295,Cross-validation,Concept validation
+295,Federated or distributed validation,Concept validation
+304,Federated or distributed validation,Concept validation
+304,Hold-out validation,Concept validation
+305,Hold-out validation,Concept validation
+308,Cross-validation,Pilot deployment
+308,External validation,Pilot deployment
+312,Cross-validation,Pilot deployment
+320,Cross-validation,Functional prototype
+320,Hold-out validation,Functional prototype
+328,Hold-out validation,Functional prototype
+336,Cross-validation,Concept validation
+336,Hold-out validation,Concept validation
+359,Not reported,Functional prototype
+363,Cross-validation,Functional prototype
+365,Cross-validation,Pilot deployment
+367,Cross-validation,Pilot deployment
+374,Cross-validation,Pilot deployment
+380,Cross-validation,Concept validation
+380,Hold-out validation,Concept validation
+381,Cross-validation,Pilot deployment
+381,Hold-out validation,Pilot deployment
+382,Hold-out validation,Functional prototype
+394,Hold-out validation,Functional prototype
+398,Not reported,Concept validation
+400,Hold-out validation,Functional prototype
+402,Hold-out validation,Concept validation
+403,Cross-validation,Functional prototype
+416,External validation,Functional prototype
+416,Hold-out validation,Functional prototype
+418,Hold-out validation,Concept validation
+430,Hold-out validation,Concept validation
+431,Hold-out validation,Concept validation
+444,Cross-validation,Concept validation
+444,External validation,Concept validation
+444,Hold-out validation,Concept validation
+445,Hold-out validation,Concept validation
+446,Cross-validation,Concept validation
+471,Hold-out validation,Concept validation
+472,Cross-validation,Concept validation

@@ -1,0 +1,134 @@
+﻿Study ID,Deployment maturity standardized,Targeted disorder standardized
+2,Concept validation,COVID-19
+9,Pilot deployment,Amyotrophic lateral sclerosis
+10,Concept validation,Stress
+11,Pilot deployment,COVID-19
+13,Concept validation,Parkinson’s disease
+18,Functional prototype,Cerebral palsy
+18,Functional prototype,Dementia
+18,Functional prototype,Huntington’s disease
+18,Functional prototype,Mild cognitive impairment
+18,Functional prototype,Parkinson’s disease
+18,Functional prototype,Stroke-related impairment
+19,Functional prototype,Alzheimer’s disease
+19,Functional prototype,Mild cognitive impairment
+21,Functional prototype,Parkinson’s disease
+23,Pilot deployment,Anxiety
+23,Pilot deployment,Depression
+23,Pilot deployment,Suicide risk
+32,Pilot deployment,Snoring
+37,Concept validation,Parkinson’s disease
+51,Functional prototype,COVID-19
+52,Concept validation,Parkinson’s disease
+55,Concept validation,Parkinson’s disease
+57,Concept validation,COVID-19
+59,Functional prototype,Parkinson’s disease
+60,Pilot deployment,Parkinson’s disease
+77,Concept validation,COVID-19
+78,Functional prototype,Stroke
+110,Concept validation,Parkinson’s disease
+111,Functional prototype,Parkinson’s disease
+121,Concept validation,Voice pathology
+123,Functional prototype,Cough detection
+131,Concept validation,COVID-19
+138,Concept validation,COVID-19
+139,Pilot deployment,Neurogenic speech impairment
+142,Pilot deployment,Major depressive disorder
+151,Functional prototype,Parkinson’s disease
+154,Pilot deployment,COVID-19
+157,Concept validation,Parkinson’s disease
+161,Pilot deployment,Parkinson’s disease
+162,Functional prototype,Chronic obstructive pulmonary disease
+162,Functional prototype,Pneumonia
+162,Functional prototype,Respiratory disease
+165,Pilot deployment,Chronic obstructive pulmonary disease
+165,Pilot deployment,Chronic respiratory disease
+172,Functional prototype,Bronchiectasis
+172,Functional prototype,Bronchiolitis
+172,Functional prototype,Chronic obstructive pulmonary disease
+172,Functional prototype,Pneumonia
+172,Functional prototype,Upper respiratory tract infection
+176,Concept validation,Emotion recognition
+177,Concept validation,Asthma
+178,Concept validation,Asthma
+178,Concept validation,Bronchiectasis
+178,Concept validation,Bronchiolitis
+178,Concept validation,Chronic obstructive pulmonary disease
+178,Concept validation,Lower respiratory tract infection
+178,Concept validation,Pneumonia
+178,Concept validation,Upper respiratory tract infection
+191,Functional prototype,Cough type classification
+192,Concept validation,Depression
+194,Concept validation,Parkinson’s disease
+197,Functional prototype,Cough detection
+211,Functional prototype,Bronchitis
+211,Functional prototype,Chronic obstructive pulmonary disease
+211,Functional prototype,Pneumonia
+211,Functional prototype,Upper respiratory tract infection
+222,Functional prototype,Snoring
+228,Concept validation,Parkinson’s disease
+230,Concept validation,Parkinson’s disease
+232,Functional prototype,Sleep quality
+234,Concept validation,COVID-19
+235,Concept validation,Parkinson’s disease
+240,Pilot deployment,Respiratory disease
+249,Concept validation,Parkinson’s disease
+252,Functional prototype,Depression
+257,Functional prototype,Stress
+260,Pilot deployment,Bipolar disorder
+264,Concept validation,COVID-19
+266,Pilot deployment,Chronic obstructive pulmonary disease
+266,Pilot deployment,Respiratory activity monitoring
+270,Pilot deployment,Major depressive disorder
+271,Concept validation,Sleep staging
+271,Concept validation,Sleep-disordered breathing
+278,Concept validation,Nocturnal sleep sounds
+279,Concept validation,Snoring
+281,Functional prototype,Emotion recognition
+291,Concept validation,COVID-19
+292,Pilot deployment,Parkinson’s disease
+295,Concept validation,Chronic obstructive pulmonary disease
+304,Concept validation,Parkinson’s disease
+305,Concept validation,COVID-19
+308,Pilot deployment,COVID-19
+312,Pilot deployment,COVID-19
+320,Functional prototype,Bronchiectasis
+320,Functional prototype,Chronic obstructive pulmonary disease
+320,Functional prototype,Pneumonia
+320,Functional prototype,Upper respiratory tract infection
+328,Functional prototype,Obstructive sleep apnoea
+336,Concept validation,Central sleep apnoea
+336,Concept validation,Obstructive sleep apnoea
+359,Functional prototype,Cough type classification
+363,Functional prototype,Parkinson’s disease
+365,Pilot deployment,Dementia
+365,Pilot deployment,Mild cognitive impairment
+367,Pilot deployment,Anxiety
+367,Pilot deployment,Attention-deficit/hyperactivity disorder
+367,Pilot deployment,Depression
+374,Pilot deployment,Dementia
+374,Pilot deployment,Mild cognitive impairment
+380,Concept validation,Adventitious respiratory sounds
+381,Pilot deployment,Alzheimer’s disease
+381,Pilot deployment,Mild cognitive impairment
+382,Functional prototype,Asthma
+394,Functional prototype,COVID-19
+398,Concept validation,Asthma
+398,Concept validation,Bronchitis
+398,Concept validation,Chronic obstructive pulmonary disease
+398,Concept validation,Heart failure
+398,Concept validation,Pneumonia
+400,Functional prototype,Respiratory activity monitoring
+402,Concept validation,Chronic obstructive pulmonary disease
+403,Functional prototype,Adventitious respiratory sounds
+416,Functional prototype,Emotion recognition
+418,Concept validation,Depression
+430,Concept validation,Dysarthria
+431,Concept validation,Alzheimer’s disease
+431,Concept validation,Mild cognitive impairment
+444,Concept validation,Pneumonia
+445,Concept validation,Parkinson’s disease
+446,Concept validation,Assistive communication
+446,Concept validation,Speech impairment
+471,Concept validation,Parkinson’s disease
+472,Concept validation,Parkinson’s disease

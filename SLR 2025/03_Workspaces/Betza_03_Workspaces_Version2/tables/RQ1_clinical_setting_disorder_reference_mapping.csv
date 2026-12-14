@@ -1,0 +1,136 @@
+﻿Clinical Setting standardized,Targeted disorder standardized,Supporting Study IDs
+Assistive communication,Assistive communication,446
+Assistive communication,Speech impairment,446
+Clinical research environment,Anxiety,367
+Clinical research environment,Attention-deficit/hyperactivity disorder,367
+Clinical research environment,Depression,367
+Clinical research environment,Neurogenic speech impairment,139
+Clinical research environment,Parkinson’s disease,161
+Community screening,COVID-19,"51, 131, 138, 191, 197, 264, 291, 308, 312"
+Community screening,Chronic Obstructive Pulmonary Disease,295
+Community screening,Influenza-like illness,197
+Community screening,Parkinson’s disease,292
+Consumer digital health,Dysarthria,430
+Consumer digital health,Emotion recognition,"176, 281"
+Consumer digital health,Stress,10
+Home monitoring,Alzheimer’s disease,381
+Home monitoring,Amyotrophic Lateral Sclerosis,9
+Home monitoring,Asthma,382
+Home monitoring,Bronchiectasis,172
+Home monitoring,Bronchiolitis,172
+Home monitoring,COVID-19,"359, 394"
+Home monitoring,Chronic Obstructive Pulmonary Disease,"172, 266"
+Home monitoring,Chronic cough,123
+Home monitoring,Mild cognitive impairment,381
+Home monitoring,Nocturnal sleep sounds,278
+Home monitoring,Obstructive sleep apnoea,"32, 222, 328"
+Home monitoring,Obstructive sleep apnoea–hypopnoea syndrome (OSAHS),279
+Home monitoring,Parkinson’s disease,"37, 55, 230, 292, 363, 445, 472"
+Home monitoring,Pneumonia,"172, 444"
+Home monitoring,Respiratory activity monitoring,266
+Home monitoring,Respiratory disease,240
+Home monitoring,Respiratory infection,359
+Home monitoring,Sleep quality,232
+Home monitoring,Snoring,32
+Home monitoring,Stress,257
+Home monitoring,Upper Respiratory Tract Infection,172
+Home screening,Asthma,177
+Home screening,Bronchiectasis,172
+Home screening,Bronchiolitis,172
+Home screening,Chronic Obstructive Pulmonary Disease,172
+Home screening,Pneumonia,172
+Home screening,Upper Respiratory Tract Infection,172
+Home self-assessment,COVID-19,77
+Home self-assessment,Cerebral palsy,18
+Home self-assessment,Dementia,18
+Home self-assessment,Huntington’s disease,18
+Home self-assessment,Mild cognitive impairment,18
+Home self-assessment,Parkinson’s disease,"18, 21"
+Home self-assessment,Stroke-related impairment,18
+Hospital inpatient care,COVID-19,154
+Hospital inpatient care,Chronic Obstructive Pulmonary Disease,266
+Hospital inpatient care,Parkinson’s disease,230
+Hospital inpatient care,Respiratory activity monitoring,266
+Hospital outpatient care,Major depressive disorder,"142, 270"
+Hospital outpatient care,Parkinson’s disease,"21, 161"
+Hospital-based screening,COVID-19,"11, 131, 305, 308"
+Hospital-based screening,Chronic respiratory disease,165
+Hospital-based screening,Emotion recognition,416
+Hospital-based screening,Idiopathic pulmonary fibrosis,403
+Hospital-based screening,Parkinson’s disease,445
+Hospital-based screening,Pneumonia,444
+Hospital-based screening,Stress,416
+Not reported,Adventitious respiratory sounds,380
+Not reported,Asthma,398
+Not reported,Bronchitis,398
+Not reported,Chronic Obstructive Pulmonary Disease,"398, 402"
+Not reported,Depression,"192, 418"
+Not reported,Freezing of gait,228
+Not reported,Heart failure,398
+Not reported,Parkinson’s disease,"151, 194, 228, 249, 304"
+Not reported,Pneumonia,398
+Not reported,Respiratory activity monitoring,400
+Point-of-care screening,Adventitious respiratory sounds,208
+Point-of-care screening,Asthma,177
+Point-of-care screening,Bronchiectasis,320
+Point-of-care screening,Bronchitis,211
+Point-of-care screening,COVID-19,"11, 264"
+Point-of-care screening,Chronic Obstructive Pulmonary Disease,"162, 211, 320"
+Point-of-care screening,Parkinson’s disease,"59, 471"
+Point-of-care screening,Pneumonia,"162, 211, 320"
+Point-of-care screening,Respiratory disease,162
+Point-of-care screening,Upper Respiratory Tract Infection,"211, 320"
+Preventive healthcare,Stress,10
+Primary care,COVID-19,359
+Primary care,Respiratory infection,359
+Remote patient monitoring,Anxiety,23
+Remote patient monitoring,Asthma,178
+Remote patient monitoring,Bipolar disorder,260
+Remote patient monitoring,Bronchiectasis,178
+Remote patient monitoring,Bronchiolitis,178
+Remote patient monitoring,COVID-19,"57, 359"
+Remote patient monitoring,Chronic Obstructive Pulmonary Disease,178
+Remote patient monitoring,Depression,23
+Remote patient monitoring,Heart disease,57
+Remote patient monitoring,Lower respiratory tract infection,178
+Remote patient monitoring,Major depressive disorder,270
+Remote patient monitoring,Parkinson’s disease,"37, 60, 110, 157, 235"
+Remote patient monitoring,Pneumonia,178
+Remote patient monitoring,Respiratory disease,240
+Remote patient monitoring,Respiratory infection,359
+Remote patient monitoring,Stroke-related neurogenic bladder,78
+Remote patient monitoring,Suicide risk,23
+Remote patient monitoring,Upper Respiratory Tract Infection,178
+Remote screening,Alzheimer’s disease,"19, 381"
+Remote screening,Asthma,382
+Remote screening,COVID-19,"2, 131, 138, 234, 264, 291, 308, 312, 394"
+Remote screening,Depression,252
+Remote screening,Mild cognitive impairment,"19, 381"
+Remote screening,Parkinson’s disease,"52, 111"
+Remote screening,Voice pathology,121
+Specialist clinic,Alzheimer’s disease,"19, 365, 431"
+Specialist clinic,Central sleep apnoea,336
+Specialist clinic,Dementia,"365, 374"
+Specialist clinic,Mild cognitive impairment,"19, 365, 374, 431"
+Specialist clinic,Obstructive sleep apnoea,"271, 328, 336"
+Specialist clinic,Parkinson’s disease,363
+Specialist clinic,Sleep quality,232
+Specialist clinic,Sleep staging,271
+Specialist clinic,Sleep-disordered breathing,271
+Specialist clinic,Subjective cognitive decline,"365, 374"
+Telemedicine,Amyotrophic Lateral Sclerosis,9
+Telemedicine,Anxiety,23
+Telemedicine,Asthma,178
+Telemedicine,Bronchiectasis,178
+Telemedicine,Bronchiolitis,178
+Telemedicine,COVID-19,"2, 11, 234"
+Telemedicine,Chronic Obstructive Pulmonary Disease,"162, 178"
+Telemedicine,Depression,23
+Telemedicine,Lower respiratory tract infection,178
+Telemedicine,Major depressive disorder,142
+Telemedicine,Parkinson’s disease,"13, 37, 52, 60, 110, 111, 157, 363"
+Telemedicine,Pneumonia,"162, 178"
+Telemedicine,Respiratory disease,162
+Telemedicine,Suicide risk,23
+Telemedicine,Upper Respiratory Tract Infection,178
+Telemedicine,Voice pathology,121

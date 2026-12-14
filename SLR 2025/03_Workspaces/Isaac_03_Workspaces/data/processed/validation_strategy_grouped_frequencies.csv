@@ -1,0 +1,7 @@
+﻿Validation strategy,n,pct
+Hold-out validation,58,63.0
+Cross-validation,46,50.0
+External validation,12,13.0
+Not reported,6,6.5
+Federated or distributed validation,5,5.4
+Temporal or longitudinal validation,2,2.2

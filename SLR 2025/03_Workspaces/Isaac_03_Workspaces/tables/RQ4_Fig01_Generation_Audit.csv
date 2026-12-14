@@ -1,0 +1,2 @@
+﻿Figure,Analytical corpus,Operation stages displayed,Architectural layers displayed,Total matrix cells,Non-zero cells,Zero-frequency cells,Maximum cell frequency,Total study-stage-layer memberships,Matrix matches source cross-tabulation,PDF exported,EPS exported,Integrity status
+Fig_RQ4_01_Operation_by_Layer,92,12,9,108,51,57,69,475,True,True,True,PASS

@@ -1,0 +1,93 @@
+Study ID,Architectural deployment strategy RAW,Architectural deployment strategy standardized
+2,Cloud,Cloud
+9,Cloud,Cloud
+10,Edge–Fog–Cloud,Edge–Fog–Cloud
+11,Cloud,Cloud
+13,Local,Local
+18,Edge,Edge
+19,Cloud,Cloud
+21,Cloud,Cloud
+23,Cloud,Cloud
+32,Edge,Edge
+37,Cloud,Cloud
+51,Cloud,Cloud
+52,Edge-Cloud,Edge–Cloud
+55,Edge,Edge
+57,Cloud,Cloud
+59,Edge,Edge
+60,Cloud,Cloud
+77,Edge,Edge
+78,Cloud,Cloud
+110,Cloud,Cloud
+111,Edge–Cloud,Edge–Cloud
+121,Edge–Cloud,Edge–Cloud
+123,Edge,Edge
+131,Local,Local
+138,Edge,Edge
+139,Edge,Edge
+142,Cloud,Cloud
+151,Edge,Edge
+154,Edge–Cloud,Edge–Cloud
+157,Cloud,Cloud
+161,Cloud,Cloud
+162,Cloud,Cloud
+165,Edge,Edge
+172,Cloud,Cloud
+176,Edge,Edge
+177,Edge,Edge
+178,Federated Edge,Federated Edge
+191,Federated Edge,Federated Edge
+192,Federated Edge,Federated Edge
+194,Federated Edge,Federated Edge
+197,Edge,Edge
+211,Edge,Edge
+222,Edge,Edge
+228,Federated Edge,Federated Edge
+230,Edge–Cloud,Edge–Cloud
+232,Local,Local
+234,Cloud,Cloud
+235,Edge,Edge
+240,Cloud,Cloud
+249,Edge,Edge
+252,Cloud,Cloud
+257,Edge–Cloud,Edge–Cloud
+260,Cloud,Cloud
+264,Cloud,Cloud
+266,Edge-Cloud,Edge–Cloud
+270,Cloud,Cloud
+271,Federated Edge,Federated Edge
+278,Cloud,Cloud
+279,Cloud,Cloud
+281,Edge,Edge
+291,Edge,Edge
+292,Cloud,Cloud
+295,Federated Edge,Federated Edge
+304,Federated Edge,Federated Edge
+305,Federated Edge,Federated Edge
+308,Cloud,Cloud
+312,Cloud,Cloud
+320,Edge,Edge
+328,Edge,Edge
+336,Edge,Edge
+359,Edge-Cloud,Edge–Cloud
+363,Cloud,Cloud
+365,Cloud,Cloud
+367,Local,Local
+374,Cloud,Cloud
+380,Edge,Edge
+381,Edge-Cloud,Edge–Cloud
+382,Edge,Edge
+394,Edge-Cloud,Edge–Cloud
+398,Federated Edge,Federated Edge
+400,Edge,Edge
+402,Federated Edge,Federated Edge
+403,Local,Local
+416,Edge,Edge
+418,Edge,Edge
+430,Edge,Edge
+431,Federated Edge,Federated Edge
+444,Edge-Cloud,Edge–Cloud
+445,Edge-Cloud,Edge–Cloud
+446,Local,Local
+471,Edge,Edge
+472,Edge,Edge

@@ -1,0 +1,13 @@
+﻿Privacy mechanism,n,Percentage of corpus,Corpus denominator,Deployment strategy categories,Deployment maturity categories,Real-time capability categories,Clinical domain categories,Unique reference labels,Reference label ambiguity,Study IDs,Exact Study ID correspondence,Frequency correspondence verified,Deployment strategy union verified,Deployment maturity union verified,Real-time capability union verified,Clinical domain union verified,Supporting reference correspondence verified,Integrity status
+Local signal processing and inference,25,27.173913043478258,92,4,3,4,5,25,False,"32, 52, 59, 123, 151, 154, 165, 191, 197, 211, 222, 232, 266, 281, 295, 304, 328, 359, 381, 382, 398, 402, 431, 444, 445",True,True,True,True,True,True,True,PASS
+Raw-data avoidance,16,17.391304347826086,92,3,2,3,6,16,False,"178, 191, 192, 194, 222, 228, 271, 295, 304, 305, 328, 382, 398, 402, 431, 444",True,True,True,True,True,True,True,PASS
+Federated privacy mechanisms,11,11.956521739130435,92,1,2,3,6,11,False,"178, 191, 192, 194, 228, 271, 295, 304, 305, 398, 402",True,True,True,True,True,True,True,PASS
+Data minimisation and retention,10,10.869565217391305,92,4,3,4,4,10,False,"11, 123, 154, 240, 260, 266, 292, 305, 308, 359",True,True,True,True,True,True,True,PASS
+De-identification,10,10.869565217391305,92,4,3,3,5,10,False,"11, 32, 142, 292, 304, 305, 312, 359, 381, 445",True,True,True,True,True,True,True,PASS
+Access control and authentication,7,7.608695652173914,92,3,3,3,3,7,False,"9, 21, 142, 235, 257, 292, 359",True,True,True,True,True,True,True,PASS
+Local model training,6,6.521739130434782,92,1,2,3,5,6,False,"178, 191, 192, 194, 228, 271",True,True,True,True,True,True,True,PASS
+Secure storage,4,4.3478260869565215,92,2,3,2,2,4,False,"9, 292, 359, 445",True,True,True,True,True,True,True,PASS
+Encryption and secure communication,3,3.260869565217391,92,3,3,3,2,3,False,"11, 305, 359",True,True,True,True,True,True,True,PASS
+Content filtering,2,2.1739130434782608,92,2,2,2,2,2,False,"381, 382",True,True,True,True,True,True,True,PASS
+Blockchain-based security,1,1.0869565217391304,92,1,1,1,1,1,False,305,True,True,True,True,True,True,True,PASS
+Not reported,50,54.347826086956516,92,5,3,3,6,49,True,"2, 10, 13, 18, 19, 23, 37, 51, 55, 57, 60, 77, 78, 110, 111, 121, 131, 138, 139, 157, 161, 162, 172, 176, 177, 230, 234, 249, 252, 264, 270, 278, 279, 291, 320, 336, 363, 365, 367, 374, 380, 394, 400, 403, 416, 418, 430, 446, 471, 472",True,True,True,True,True,True,True,PASS

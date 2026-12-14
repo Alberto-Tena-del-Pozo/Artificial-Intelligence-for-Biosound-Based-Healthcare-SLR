@@ -1,0 +1,10 @@
+﻿Dataset,Filename,Source workspace,Representation,Rows,Unique studies,Columns,Expected studies,Exact corpus correspondence,Excluded studies absent,Integrity status
+df,data_extraction_processed_RQ4_RQ8.csv,Local analytical workspace,Study-level,92,92,60,92,True,True,PASS
+validation_detailed,validation_strategy_long.csv,Local analytical workspace,Multi-label,174,92,2,92,True,True,PASS
+validation,validation_strategy_grouped_long.csv,Local analytical workspace,Multi-label,129,92,2,92,True,True,PASS
+independence_detailed,validation_independence_long.csv,Local analytical workspace,Study-level,92,92,2,92,True,True,PASS
+independence,validation_independence_categorised.csv,Local analytical workspace,Study-level,92,92,2,92,True,True,PASS
+metric_detailed,ml_metric_reported_long.csv,Local analytical workspace,Multi-label,342,92,2,92,True,True,PASS
+metric,ml_metric_reported_categorised.csv,Local analytical workspace,Multi-label,338,92,2,92,True,True,PASS
+sample,sample_size_prepared.csv,Shared data-preparation workspace,Study-level,92,92,5,92,True,True,PASS
+disorder,targeted_disorder_long.csv,Shared data-preparation workspace,Multi-label,133,92,5,92,True,True,PASS

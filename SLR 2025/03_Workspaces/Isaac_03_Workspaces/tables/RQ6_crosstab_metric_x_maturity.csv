@@ -1,0 +1,15 @@
+﻿ML metric reported,Concept validation,Functional prototype,Pilot deployment
+Accuracy,37,24,10
+Sensitivity,32,21,13
+F-score,30,16,8
+Precision,23,15,9
+Specificity,15,13,9
+AUC,17,6,10
+Other classification metrics,3,2,4
+Matthews correlation coefficient (MCC),4,1,1
+Balanced accuracy,1,1,1
+MAE,3,0,1
+RMSE,3,0,1
+MSE,2,0,0
+Correlation coefficient,1,0,0
+R-squared,0,0,1

@@ -1,0 +1,47 @@
+﻿Study ID,Deployment maturity standardized,Architectural deployment strategy standardized,BibTeX key,Computational performance category
+2,Concept validation,Cloud,Jayachitra2021study2,Not reported
+10,Concept validation,Edge–Fog–Cloud,Singh2022study10,Not reported
+19,Functional prototype,Cloud,Yamada2023study19,Not reported
+23,Pilot deployment,Cloud,Cohen2023study23,Not reported
+57,Concept validation,Cloud,Jiao2024study57,Not reported
+77,Concept validation,Edge,Gokcen2021study77,Not reported
+78,Functional prototype,Cloud,Kim2023study78,Not reported
+111,Functional prototype,Edge–Cloud,Nasser2021study111,Not reported
+121,Concept validation,Edge–Cloud,Muhammad2021study121,Not reported
+131,Concept validation,Local,Costantini2022study131,Not reported
+138,Concept validation,Edge,Alkhodari2022study138,Not reported
+142,Pilot deployment,Cloud,Wasserzug2023study142,Not reported
+154,Pilot deployment,Edge–Cloud,Altshuler2023study154,Not reported
+161,Pilot deployment,Cloud,Guo2025study161,Not reported
+162,Functional prototype,Cloud,Sueaseenak2025study162,Not reported
+165,Pilot deployment,Edge,RivasNavarrete2025study165,Not reported
+172,Functional prototype,Cloud,Li2023study172,Not reported
+192,Concept validation,Federated Edge,Patil2024study192,Not reported
+194,Concept validation,Federated Edge,Quan2025study194,Not reported
+197,Functional prototype,Edge,Ward2021study197,Not reported
+222,Functional prototype,Edge,Torres2024study222,Not reported
+232,Functional prototype,Local,Saleem2020study232,Not reported
+234,Concept validation,Cloud,AlKhaleefa2024study234,Not reported
+240,Pilot deployment,Cloud,Santamaria2025study240,Not reported
+249,Concept validation,Edge,Jeong2024study249,Not reported
+252,Functional prototype,Cloud,Zhou2025study252,Not reported
+257,Functional prototype,Edge–Cloud,Kim2021study257,Not reported
+260,Pilot deployment,Cloud,SokoSzawowska2024study260,Not reported
+264,Concept validation,Cloud,Chetupalli2023study264,Not reported
+270,Pilot deployment,Cloud,Chen2024study270,Not reported
+271,Concept validation,Federated Edge,Lin2025study271,Not reported
+291,Concept validation,Edge,Aly2022study291,Not reported
+304,Concept validation,Federated Edge,Altalbe2023study304,Not reported
+308,Pilot deployment,Cloud,Ponomarchuk2022study308,Not reported
+328,Functional prototype,Edge,Tiron2020study328,Not reported
+359,Functional prototype,Edge–Cloud,Petrellis2021study359,Not reported
+363,Functional prototype,Cloud,Sajal2020study363,Not reported
+365,Pilot deployment,Cloud,Huurne2023study365,Not reported
+367,Pilot deployment,Local,Loftness2024study367,Not reported
+374,Pilot deployment,Cloud,Possemis2024study374,Not reported
+394,Functional prototype,Edge–Cloud,Ghani2024study394,Not reported
+400,Functional prototype,Edge,Suo2022study400,Not reported
+403,Functional prototype,Local,Diao2026study403,Not reported
+431,Concept validation,Federated Edge,BlazquezFolch2025study431,Not reported
+445,Concept validation,Edge–Cloud,Junior2026study445,Not reported
+472,Concept validation,Edge,Torghabeh2026study472,Not reported

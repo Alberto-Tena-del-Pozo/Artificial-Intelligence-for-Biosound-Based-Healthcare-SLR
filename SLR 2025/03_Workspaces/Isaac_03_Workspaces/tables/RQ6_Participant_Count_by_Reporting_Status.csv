@@ -1,0 +1,4 @@
+﻿Participant reporting status,Total studies,Studies with participant count,Studies without participant count,Participant count coverage (%),Minimum,Q1,Median,Q3,IQR,Maximum
+Reported — exact,40,40,0,100.0,15.0,31.75,67.5,126.5,94.75,2239.0
+Reported — complex,29,0,29,0.0,,,,,,
+Not reported,23,0,23,0.0,,,,,,

@@ -1,0 +1,6 @@
+﻿Analytical dimension,Unique studies,Observed categories,Study-category memberships,Sum of frequencies,Exact category frequencies verified,Integrity status
+Validation strategy,92,6,129,129,True,PASS
+Validation independence,92,2,92,92,True,PASS
+ML metric,92,14,338,338,True,PASS
+Participant reporting status,92,3,92,92,True,PASS
+Study design,92,4,104,104,True,PASS

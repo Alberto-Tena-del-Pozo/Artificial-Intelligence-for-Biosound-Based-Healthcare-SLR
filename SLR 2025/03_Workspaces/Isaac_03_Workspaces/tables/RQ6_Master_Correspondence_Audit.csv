@@ -1,0 +1,4 @@
+﻿Dataset,Master column,Representation,Verified studies,Mismatched studies,Integrity status
+validation,Validation strategies,Multi-label,92,0,PASS
+independence,Validation independence,Single-label,92,0,PASS
+metric,ML metrics reported,Multi-label,92,0,PASS

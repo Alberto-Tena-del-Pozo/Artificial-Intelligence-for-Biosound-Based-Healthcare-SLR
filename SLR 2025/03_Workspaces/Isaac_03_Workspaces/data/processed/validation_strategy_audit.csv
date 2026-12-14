@@ -1,0 +1,184 @@
+﻿Study ID,Validation RAW,Validation component,Validation strategy
+2,Hold-out validation (75%/25%).,Hold-out validation (75%/25%),Hold-out validation
+9,Hold-out validation (80/20); Not explicitly subject-independent.,Hold-out validation (80/20),Hold-out validation
+9,Hold-out validation (80/20); Not explicitly subject-independent.,Not explicitly subject-independent,No positive strategy identified
+10,Hold-out validation.,Hold-out validation,Hold-out validation
+11,Stratified 10-fold cross-validation (sample-level folds; data pooled from two centres).,Stratified 10-fold cross-validation (sample-level folds; data pooled from two centres),k-fold cross-validation
+13,2-fold cross-validation; 5-fold cross-validation; 10-fold cross-validation.,2-fold cross-validation,k-fold cross-validation
+13,2-fold cross-validation; 5-fold cross-validation; 10-fold cross-validation.,5-fold cross-validation,k-fold cross-validation
+13,2-fold cross-validation; 5-fold cross-validation; 10-fold cross-validation.,10-fold cross-validation,k-fold cross-validation
+18,"10-fold cross-validation; Subject-independent hold-out validation (multimodal hybrid model); Hold-out validation (speech BiLSTM model, overlapping subjects).",10-fold cross-validation,k-fold cross-validation
+18,"10-fold cross-validation; Subject-independent hold-out validation (multimodal hybrid model); Hold-out validation (speech BiLSTM model, overlapping subjects).",Subject-independent hold-out validation (multimodal hybrid model),Hold-out validation
+18,"10-fold cross-validation; Subject-independent hold-out validation (multimodal hybrid model); Hold-out validation (speech BiLSTM model, overlapping subjects).",Subject-independent hold-out validation (multimodal hybrid model),Independent test-set validation
+18,"10-fold cross-validation; Subject-independent hold-out validation (multimodal hybrid model); Hold-out validation (speech BiLSTM model, overlapping subjects).",Subject-independent hold-out validation (multimodal hybrid model),Subject-independent evaluation
+18,"10-fold cross-validation; Subject-independent hold-out validation (multimodal hybrid model); Hold-out validation (speech BiLSTM model, overlapping subjects).","Hold-out validation (speech BiLSTM model, overlapping subjects)",Hold-out validation
+19,Nested Leave-One-Out Cross-Validation (LOOCV); Subject-independent evaluation.,Nested Leave-One-Out Cross-Validation (LOOCV),Leave-one-out (LOOCV) cross-validation
+19,Nested Leave-One-Out Cross-Validation (LOOCV); Subject-independent evaluation.,Nested Leave-One-Out Cross-Validation (LOOCV),Nested cross-validation
+19,Nested Leave-One-Out Cross-Validation (LOOCV); Subject-independent evaluation.,Subject-independent evaluation,Independent test-set validation
+19,Nested Leave-One-Out Cross-Validation (LOOCV); Subject-independent evaluation.,Subject-independent evaluation,Subject-independent evaluation
+21,Repeated stratified hold-out validation (75/25); Cross-dataset validation.; Subject-independent evaluation.,Repeated stratified hold-out validation (75/25),Hold-out validation
+21,Repeated stratified hold-out validation (75/25); Cross-dataset validation.; Subject-independent evaluation.,Repeated stratified hold-out validation (75/25),Repeated evaluation
+21,Repeated stratified hold-out validation (75/25); Cross-dataset validation.; Subject-independent evaluation.,Cross-dataset validation,Cross-dataset validation
+21,Repeated stratified hold-out validation (75/25); Cross-dataset validation.; Subject-independent evaluation.,Subject-independent evaluation,Independent test-set validation
+21,Repeated stratified hold-out validation (75/25); Cross-dataset validation.; Subject-independent evaluation.,Subject-independent evaluation,Subject-independent evaluation
+23,Leave-One-Subject-Out (LOSO) cross-validation. Subject-independent evaluation.,Leave-One-Subject-Out (LOSO) cross-validation. Subject-independent evaluation,Independent test-set validation
+23,Leave-One-Subject-Out (LOSO) cross-validation. Subject-independent evaluation.,Leave-One-Subject-Out (LOSO) cross-validation. Subject-independent evaluation,Leave-one-subject-out (LOSO) cross-validation
+23,Leave-One-Subject-Out (LOSO) cross-validation. Subject-independent evaluation.,Leave-One-Subject-Out (LOSO) cross-validation. Subject-independent evaluation,Subject-independent evaluation
+32,Hold-out validation (80/20).,Hold-out validation (80/20),Hold-out validation
+37,Hold-out validation (70/30); 10-fold cross-validation,Hold-out validation (70/30),Hold-out validation
+37,Hold-out validation (70/30); 10-fold cross-validation,10-fold cross-validation,k-fold cross-validation
+51,5-fold cross-validation.,5-fold cross-validation,k-fold cross-validation
+52,Leave-One-Out Cross-Validation (LOOCV); Stratified 5-fold cross-validation.,Leave-One-Out Cross-Validation (LOOCV),Leave-one-out (LOOCV) cross-validation
+52,Leave-One-Out Cross-Validation (LOOCV); Stratified 5-fold cross-validation.,Stratified 5-fold cross-validation,k-fold cross-validation
+55,Speaker-independent hold-out validation (70/30); 10-fold cross-validation; Repeated evaluation over five random train-test splits; Cross-corpus validation on an independent external dataset.,Speaker-independent hold-out validation (70/30),Hold-out validation
+55,Speaker-independent hold-out validation (70/30); 10-fold cross-validation; Repeated evaluation over five random train-test splits; Cross-corpus validation on an independent external dataset.,Speaker-independent hold-out validation (70/30),Independent test-set validation
+55,Speaker-independent hold-out validation (70/30); 10-fold cross-validation; Repeated evaluation over five random train-test splits; Cross-corpus validation on an independent external dataset.,Speaker-independent hold-out validation (70/30),Speaker-independent evaluation
+55,Speaker-independent hold-out validation (70/30); 10-fold cross-validation; Repeated evaluation over five random train-test splits; Cross-corpus validation on an independent external dataset.,10-fold cross-validation,k-fold cross-validation
+55,Speaker-independent hold-out validation (70/30); 10-fold cross-validation; Repeated evaluation over five random train-test splits; Cross-corpus validation on an independent external dataset.,Repeated evaluation over five random train-test splits,Hold-out validation
+55,Speaker-independent hold-out validation (70/30); 10-fold cross-validation; Repeated evaluation over five random train-test splits; Cross-corpus validation on an independent external dataset.,Repeated evaluation over five random train-test splits,Repeated evaluation
+55,Speaker-independent hold-out validation (70/30); 10-fold cross-validation; Repeated evaluation over five random train-test splits; Cross-corpus validation on an independent external dataset.,Cross-corpus validation on an independent external dataset,Cross-corpus validation
+57,Hold-out validation (75/25).,Hold-out validation (75/25),Hold-out validation
+59,Hold-out validation (70/30); 10-fold cross-validation.,Hold-out validation (70/30),Hold-out validation
+59,Hold-out validation (70/30); 10-fold cross-validation.,10-fold cross-validation,k-fold cross-validation
+60,5-fold cross-validation; External validation on an independent hospital cohort; Hold-out validation (4:1:1).,5-fold cross-validation,k-fold cross-validation
+60,5-fold cross-validation; External validation on an independent hospital cohort; Hold-out validation (4:1:1).,External validation on an independent hospital cohort,External validation
+60,5-fold cross-validation; External validation on an independent hospital cohort; Hold-out validation (4:1:1).,Hold-out validation (4:1:1),Hold-out validation
+77,None reported,,Not reported
+78,Hold-out validation; Independent test-set validation.,Hold-out validation,Hold-out validation
+78,Hold-out validation; Independent test-set validation.,Independent test-set validation,Independent test-set validation
+110,Random hold-out validation.,Random hold-out validation,Hold-out validation
+111,Hold-out validation (70/30).,Hold-out validation (70/30),Hold-out validation
+121,Hold-out validation.,Hold-out validation,Hold-out validation
+123,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation; Subject-independent hold-out validation.,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation,Leave-one-subject-out (LOSO) cross-validation
+123,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation; Subject-independent hold-out validation.,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation,Nested cross-validation
+123,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation; Subject-independent hold-out validation.,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation,Subject-independent evaluation
+123,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation; Subject-independent hold-out validation.,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation,k-fold cross-validation
+123,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation; Subject-independent hold-out validation.,Subject-independent hold-out validation,Hold-out validation
+123,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation; Subject-independent hold-out validation.,Subject-independent hold-out validation,Independent test-set validation
+123,Nested Leave-One-Subject-Out (LOSO) cross-validation with inner 5-fold cross-validation; Subject-independent hold-out validation.,Subject-independent hold-out validation,Subject-independent evaluation
+131,Subject-independent hold-out validation (85/15).,Subject-independent hold-out validation (85/15),Hold-out validation
+131,Subject-independent hold-out validation (85/15).,Subject-independent hold-out validation (85/15),Independent test-set validation
+131,Subject-independent hold-out validation (85/15).,Subject-independent hold-out validation (85/15),Subject-independent evaluation
+138,Subject-independent Leave-One-Out Cross-Validation (LOOCV).,Subject-independent Leave-One-Out Cross-Validation (LOOCV),Leave-one-out (LOOCV) cross-validation
+138,Subject-independent Leave-One-Out Cross-Validation (LOOCV).,Subject-independent Leave-One-Out Cross-Validation (LOOCV),Subject-independent evaluation
+139,Hold-out validation (70/30 split).,Hold-out validation (70/30 split),Hold-out validation
+142,Repeated random sub-sampling validation (10 iterations; 80/20 split),Repeated random sub-sampling validation (10 iterations; 80/20 split),Random sub-sampling validation
+142,Repeated random sub-sampling validation (10 iterations; 80/20 split),Repeated random sub-sampling validation (10 iterations; 80/20 split),Repeated evaluation
+151,10-fold cross-validation.,10-fold cross-validation,k-fold cross-validation
+154,Repeated 5-fold cross-validation; External validation.,Repeated 5-fold cross-validation,Repeated evaluation
+154,Repeated 5-fold cross-validation; External validation.,Repeated 5-fold cross-validation,k-fold cross-validation
+154,Repeated 5-fold cross-validation; External validation.,External validation,External validation
+157,Hold-out validation; 3-fold cross-validation.,Hold-out validation,Hold-out validation
+157,Hold-out validation; 3-fold cross-validation.,3-fold cross-validation,k-fold cross-validation
+161,Hold-out validation (80/20); 5-fold cross-validation; External validation on an independent cohort.,Hold-out validation (80/20),Hold-out validation
+161,Hold-out validation (80/20); 5-fold cross-validation; External validation on an independent cohort.,5-fold cross-validation,k-fold cross-validation
+161,Hold-out validation (80/20); 5-fold cross-validation; External validation on an independent cohort.,External validation on an independent cohort,External validation
+162,Hold-out validation (80/20); External Validation,Hold-out validation (80/20),Hold-out validation
+162,Hold-out validation (80/20); External Validation,External Validation,External validation
+165,Subject-independent hold-out validation (70/30); 5-fold cross-validation; External validation.,Subject-independent hold-out validation (70/30),Hold-out validation
+165,Subject-independent hold-out validation (70/30); 5-fold cross-validation; External validation.,Subject-independent hold-out validation (70/30),Independent test-set validation
+165,Subject-independent hold-out validation (70/30); 5-fold cross-validation; External validation.,Subject-independent hold-out validation (70/30),Subject-independent evaluation
+165,Subject-independent hold-out validation (70/30); 5-fold cross-validation; External validation.,5-fold cross-validation,k-fold cross-validation
+165,Subject-independent hold-out validation (70/30); 5-fold cross-validation; External validation.,External validation,External validation
+172,None reported,,Not reported
+176,5-fold cross-validation.,5-fold cross-validation,k-fold cross-validation
+177,Hold-out validation (72/10/18).,Hold-out validation (72/10/18),Hold-out validation
+178,Hold-out validation (80/20); 5-fold cross-validation.,Hold-out validation (80/20),Hold-out validation
+178,Hold-out validation (80/20); 5-fold cross-validation.,5-fold cross-validation,k-fold cross-validation
+191,"Cross-validation (novel-class splits: two of eight cough types held out per split); Federated validation (five simulated local clients, each with local base and novel sets).",Cross-validation (novel-class splits: two of eight cough types held out per split),Cross-validation
+191,"Cross-validation (novel-class splits: two of eight cough types held out per split); Federated validation (five simulated local clients, each with local base and novel sets).","Federated validation (five simulated local clients, each with local base and novel sets)",Federated validation
+192,None reported,,Not reported
+194,Hold-out validation (non-overlapping local training and test sets per client); Federated validation (per-client evaluation on local test nodes across five multilingual scenarios).,Hold-out validation (non-overlapping local training and test sets per client),Hold-out validation
+194,Hold-out validation (non-overlapping local training and test sets per client); Federated validation (per-client evaluation on local test nodes across five multilingual scenarios).,Federated validation (per-client evaluation on local test nodes across five multilingual scenarios),Federated validation
+197,Independent hold-out validation.,Independent hold-out validation,Hold-out validation
+197,Independent hold-out validation.,Independent hold-out validation,Independent test-set validation
+211,Hold-out validation (60/20/20).,Hold-out validation (60/20/20),Hold-out validation
+222,Hold-out validation (60/20/20).,Hold-out validation (60/20/20),Hold-out validation
+228,Hold-out validation (80/20);,Hold-out validation (80/20),Hold-out validation
+230,"Repeated cross-validation (1,000 iterations)","Repeated cross-validation (1,000 iterations)",Cross-validation
+230,"Repeated cross-validation (1,000 iterations)","Repeated cross-validation (1,000 iterations)",Repeated evaluation
+232,"Repeated random hold-out validation (2/3 training, 1/3 testing; 10 repetitions); 10-fold cross-validation.","Repeated random hold-out validation (2/3 training, 1/3 testing; 10 repetitions)",Hold-out validation
+232,"Repeated random hold-out validation (2/3 training, 1/3 testing; 10 repetitions); 10-fold cross-validation.","Repeated random hold-out validation (2/3 training, 1/3 testing; 10 repetitions)",Repeated evaluation
+232,"Repeated random hold-out validation (2/3 training, 1/3 testing; 10 repetitions); 10-fold cross-validation.",10-fold cross-validation,k-fold cross-validation
+234,Hold-out validation (70/30).,Hold-out validation (70/30),Hold-out validation
+235,Hold-out validation; k-fold cross-validation,Hold-out validation,Hold-out validation
+235,Hold-out validation; k-fold cross-validation,k-fold cross-validation,k-fold cross-validation
+240,Participant-independent hold-out validation (80/20); Three-times repeated stratified 5-fold cross-validation; Independent validation on separate participant cohorts.,Participant-independent hold-out validation (80/20),Hold-out validation
+240,Participant-independent hold-out validation (80/20); Three-times repeated stratified 5-fold cross-validation; Independent validation on separate participant cohorts.,Participant-independent hold-out validation (80/20),Independent test-set validation
+240,Participant-independent hold-out validation (80/20); Three-times repeated stratified 5-fold cross-validation; Independent validation on separate participant cohorts.,Participant-independent hold-out validation (80/20),Subject-independent evaluation
+240,Participant-independent hold-out validation (80/20); Three-times repeated stratified 5-fold cross-validation; Independent validation on separate participant cohorts.,Three-times repeated stratified 5-fold cross-validation,Repeated evaluation
+240,Participant-independent hold-out validation (80/20); Three-times repeated stratified 5-fold cross-validation; Independent validation on separate participant cohorts.,Three-times repeated stratified 5-fold cross-validation,k-fold cross-validation
+240,Participant-independent hold-out validation (80/20); Three-times repeated stratified 5-fold cross-validation; Independent validation on separate participant cohorts.,Independent validation on separate participant cohorts,Independent cohort validation
+249,10-fold cross-validation,10-fold cross-validation,k-fold cross-validation
+252,Participant-independent 3-fold cross-validation,Participant-independent 3-fold cross-validation,Subject-independent evaluation
+252,Participant-independent 3-fold cross-validation,Participant-independent 3-fold cross-validation,k-fold cross-validation
+257,10-fold cross-validation,10-fold cross-validation,k-fold cross-validation
+260,"Prospective real-world clinical validation against psychiatrist clinical evaluations (HDRS, YMRS, CGI).","Prospective real-world clinical validation against psychiatrist clinical evaluations (HDRS, YMRS, CGI)",Prospective validation
+264,Stratified subject-independent 5-fold cross-validation; Subject-independent hold-out validation (80/20); Temporal validation on post-development sets.,Stratified subject-independent 5-fold cross-validation,Subject-independent evaluation
+264,Stratified subject-independent 5-fold cross-validation; Subject-independent hold-out validation (80/20); Temporal validation on post-development sets.,Stratified subject-independent 5-fold cross-validation,k-fold cross-validation
+264,Stratified subject-independent 5-fold cross-validation; Subject-independent hold-out validation (80/20); Temporal validation on post-development sets.,Subject-independent hold-out validation (80/20),Hold-out validation
+264,Stratified subject-independent 5-fold cross-validation; Subject-independent hold-out validation (80/20); Temporal validation on post-development sets.,Subject-independent hold-out validation (80/20),Independent test-set validation
+264,Stratified subject-independent 5-fold cross-validation; Subject-independent hold-out validation (80/20); Temporal validation on post-development sets.,Subject-independent hold-out validation (80/20),Subject-independent evaluation
+264,Stratified subject-independent 5-fold cross-validation; Subject-independent hold-out validation (80/20); Temporal validation on post-development sets.,Temporal validation on post-development sets,Temporal validation
+266,Patient-independent hold-out validation (70/20/10),Patient-independent hold-out validation (70/20/10),Hold-out validation
+266,Patient-independent hold-out validation (70/20/10),Patient-independent hold-out validation (70/20/10),Independent test-set validation
+266,Patient-independent hold-out validation (70/20/10),Patient-independent hold-out validation (70/20/10),Subject-independent evaluation
+270,Leave-One-Out Cross-Validation (LOOCV).,Leave-One-Out Cross-Validation (LOOCV),Leave-one-out (LOOCV) cross-validation
+271,Patient-level hold-out validation (80/10/10); Cross-site validation; Repeated validation (5 runs with different random seeds).,Patient-level hold-out validation (80/10/10),Hold-out validation
+271,Patient-level hold-out validation (80/10/10); Cross-site validation; Repeated validation (5 runs with different random seeds).,Cross-site validation,Cross-site validation
+271,Patient-level hold-out validation (80/10/10); Cross-site validation; Repeated validation (5 runs with different random seeds).,Repeated validation (5 runs with different random seeds),Repeated evaluation
+278,5-fold cross-validation,5-fold cross-validation,k-fold cross-validation
+279,Not reported,,Not reported
+281,Hold-out validation.,Hold-out validation,Hold-out validation
+291,Hold-out validation (80/20); External validation.,Hold-out validation (80/20),Hold-out validation
+291,Hold-out validation (80/20); External validation.,External validation,External validation
+292,Hold-out validation (80/20).,Hold-out validation (80/20),Hold-out validation
+295,Stratified cross-validation; Patient-level cross-site federated validation across 10 simulated healthcare institutions.,Stratified cross-validation,Cross-validation
+295,Stratified cross-validation; Patient-level cross-site federated validation across 10 simulated healthcare institutions.,Patient-level cross-site federated validation across 10 simulated healthcare institutions,Cross-site validation
+295,Stratified cross-validation; Patient-level cross-site federated validation across 10 simulated healthcare institutions.,Patient-level cross-site federated validation across 10 simulated healthcare institutions,Federated validation
+304,Hold-out validation (75/25); Cross-node federated validation across two simulated clients.,Hold-out validation (75/25),Hold-out validation
+304,Hold-out validation (75/25); Cross-node federated validation across two simulated clients.,Cross-node federated validation across two simulated clients,Cross-node validation
+304,Hold-out validation (75/25); Cross-node federated validation across two simulated clients.,Cross-node federated validation across two simulated clients,Federated validation
+305,Hold-out validation (80/20/10).,Hold-out validation (80/20/10),Hold-out validation
+308,10-fold cross-validation; External validation on an independent real-world mobile application dataset; 5-fold cross-validation.,10-fold cross-validation,k-fold cross-validation
+308,10-fold cross-validation; External validation on an independent real-world mobile application dataset; 5-fold cross-validation.,External validation on an independent real-world mobile application dataset,External validation
+308,10-fold cross-validation; External validation on an independent real-world mobile application dataset; 5-fold cross-validation.,5-fold cross-validation,k-fold cross-validation
+312,5-fold cross-validation,5-fold cross-validation,k-fold cross-validation
+320,Hold-out validation (80/20); 4-fold cross-validation (training set),Hold-out validation (80/20),Hold-out validation
+320,Hold-out validation (80/20); 4-fold cross-validation (training set),4-fold cross-validation (training set),k-fold cross-validation
+328,Independent hold-out validation,Independent hold-out validation,Hold-out validation
+328,Independent hold-out validation,Independent hold-out validation,Independent test-set validation
+336,Hold-out validation (test set of 661 events; remaining events split 90/10 for training and validation); 3-fold cross-validation,Hold-out validation (test set of 661 events; remaining events split 90/10 for training and validation),Hold-out validation
+336,Hold-out validation (test set of 661 events; remaining events split 90/10 for training and validation); 3-fold cross-validation,3-fold cross-validation,k-fold cross-validation
+359,None reported,,Not reported
+363,10-fold cross-validation.,10-fold cross-validation,k-fold cross-validation
+365,Leave-One-Out Cross-Validation (LOOCV).,Leave-One-Out Cross-Validation (LOOCV),Leave-one-out (LOOCV) cross-validation
+367,Stratified 2-fold shuffled cross-validation.,Stratified 2-fold shuffled cross-validation,k-fold cross-validation
+374,Leave-One-Out Cross-Validation (LOOCV).,Leave-One-Out Cross-Validation (LOOCV),Leave-one-out (LOOCV) cross-validation
+380,Hold-out validation (70/30); 5-fold cross-validation; 10-fold cross-validation.,Hold-out validation (70/30),Hold-out validation
+380,Hold-out validation (70/30); 5-fold cross-validation; 10-fold cross-validation.,5-fold cross-validation,k-fold cross-validation
+380,Hold-out validation (70/30); 5-fold cross-validation; 10-fold cross-validation.,10-fold cross-validation,k-fold cross-validation
+381,5-fold cross-validation; Hold-out validation.,5-fold cross-validation,k-fold cross-validation
+381,5-fold cross-validation; Hold-out validation.,Hold-out validation,Hold-out validation
+382,Hold-out validation (75/25).,Hold-out validation (75/25),Hold-out validation
+394,Hold-out validation (85/15).,Hold-out validation (85/15),Hold-out validation
+398,Not reported,,Not reported
+400,Hold-out validation (70/30).,Hold-out validation (70/30),Hold-out validation
+402,Repetead Hold-out validation,Repetead Hold-out validation,Hold-out validation
+402,Repetead Hold-out validation,Repetead Hold-out validation,Repeated evaluation
+403,5-fold cross-validation.,5-fold cross-validation,k-fold cross-validation
+416,Hold-out validation (80/10/10); External validation,Hold-out validation (80/10/10),Hold-out validation
+416,Hold-out validation (80/10/10); External validation,External validation,External validation
+418,Hold-out validation.,Hold-out validation,Hold-out validation
+430,Hold-out validation (80/20).,Hold-out validation (80/20),Hold-out validation
+431,Hold-out validation (70/30).,Hold-out validation (70/30),Hold-out validation
+444,Hold-out validation; 5-fold stratified cross-validation; External validation,Hold-out validation,Hold-out validation
+444,Hold-out validation; 5-fold stratified cross-validation; External validation,5-fold stratified cross-validation,k-fold cross-validation
+444,Hold-out validation; 5-fold stratified cross-validation; External validation,External validation,External validation
+445,Subject-disjoint hold-out validation.,Subject-disjoint hold-out validation,Hold-out validation
+445,Subject-disjoint hold-out validation.,Subject-disjoint hold-out validation,Subject-independent evaluation
+446,Participant-independent 5-fold cross-validation.,Participant-independent 5-fold cross-validation,Subject-independent evaluation
+446,Participant-independent 5-fold cross-validation.,Participant-independent 5-fold cross-validation,k-fold cross-validation
+471,Stratified hold-out validation (60/20/20).,Stratified hold-out validation (60/20/20),Hold-out validation
+472,Stratified speaker-independent 5-fold cross-validation.,Stratified speaker-independent 5-fold cross-validation,Speaker-independent evaluation
+472,Stratified speaker-independent 5-fold cross-validation.,Stratified speaker-independent 5-fold cross-validation,k-fold cross-validation

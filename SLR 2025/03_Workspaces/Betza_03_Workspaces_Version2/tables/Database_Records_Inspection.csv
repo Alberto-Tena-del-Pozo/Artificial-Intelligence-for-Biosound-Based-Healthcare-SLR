@@ -1,0 +1,93 @@
+﻿Study ID,Database,Data availability
+2,Virufy; Coswara,Public
+9,Homely Care dataset ,Private
+10,Kaggle Speech Emotion Recognition Dataset; Private counselling-session speech dataset,Mixed
+11,CoughDetect,Private
+13,UCI Parkinson's Disease Dataset,Public
+18,Neural Impairment Test Suite (NITS),Private
+19,Private mobile speech dataset,Private
+21,UEX Database; mPower,Mixed
+23,Private multimodal speech dataset,Private
+32,Private snoring dataset,Private
+37,UCI Parkinson's Telemonitoring Dataset,Public
+51,ESC-50; Private clinical cough dataset,Mixed
+52,UCI Parkinson's Disease Dataset,Public
+55,PC-GITA Parkinson's Speech Corpus; Private Spanish speech dataset,Mixed
+57,Coswara,Public
+59,UCI Parkinson's Disease Dataset,Public
+60,UCI Parkinson's Disease Dataset; UCI Parkinson's Telemonitoring Dataset; Private Dalian Medical University Speech Dataset,Mixed
+77,MIT Open Voice Dataset,Public
+78,Private clinical speech dataset,Private
+110,UCI Parkinson's Disease Dataset; Public GitHub Parkinson's voice dataset,Public
+111,UCI Parkinson's Disease Dataset,Public
+121,Saarbruecken Voice Database (SVD),Public
+123,Public multimodal cough dataset; COUGHVID,Public
+131,Private multicentre COVID-19 voice dataset,Private
+138,Coswara,Public
+139,Private NITS speech dataset,Private
+142,Private MDD conversational speech dataset,Private
+151,UCI Parkinson's Disease Dataset,Public
+154,Private hospital cough dataset,Private
+157,Cerrahpasa Parkinson Voice Dataset; Oxford Parkinson Voice Dataset,Public
+161,Private multicentre clinical-trial smartphone dataset; Private Xuanwu Hospital external validation dataset,Private
+162,Respiratory Sound Database; CoronaHack Respiratory Sound Dataset; Private smart-stethoscope volunteer recordings,Mixed
+165,Private respiratory sound dataset,Private
+172,ICBHI 2017 Respiratory Sound Database; Private FESS recordings,Mixed
+176,Berlin emotional speech database,Public
+177,King Abdullah University Hospital (KAUH) Respiratory Sound Dataset,Public
+178,ICBHI 2017 Respiratory Sound Database; RespiratoryDatabase@TR; Chest Wall Lung Sound Database,Public
+191,COVID-19 Thermal Face & Cough Dataset,Public
+192,MPI-Leipzig Mind-Brain-Body Dataset (MPI-LMBB),Public
+194,PC-GITA Parkinson's Speech Corpus; Italian Parkinson's Voice and Speech Database; Chinese Parkinson's Speech Dataset; Czech Parkinson's Speech Dataset; MDVR-KCL,Mixed
+197,COVID-19 Thermal Face & Cough Dataset,Public
+211,ICBHI 2017 Respiratory Sound Database,Public
+222,ESC-50,Public
+228,Italian Parkinson's Voice and Speech Database; Vowel Pronunciation Dataset,Public
+230,Parkinson's telemonitoring dataset,Public
+232,Private day/night sleep sensor dataset,Private
+234,CoronaHack Respiratory Sound Dataset,Public
+235,mPower Voice dataset,Public
+240,Private AcRIS trial dataset,Private
+249,Korean Parkinson's Speech Dataset; UCI Parkinson's Disease Dataset; University of Extremadura Speech Dataset,Mixed
+252,EATD-Corpus; DAIC-WOZ,Public
+257,Public sound effects dataset,Public
+260,Private MoodMon clinical study dataset,Private
+264,Coswara,Public
+266,BreathSet; ICBHI 2017 Respiratory Sound Database,Public
+270,Private D-MOMO dataset,Private
+271,APPLES; SHHS; HMC sleep staging dataset,Public
+278,Nocturnal Sleep Sound Dataset,Public
+279,Snoring Dataset,Public
+281,RAVDESS; CREMA-D; SAVEE; TEES,Public
+291,Coswara; Virufy Open Cough dataset; Virufy Clinical-India-1 dataset,Public
+292,UCI Parkinson's Telemonitoring Dataset,Public
+295,Respiratory Sound Database,Public
+304,Kay Elemetrics Voice Disorders Database,Public
+305,COUGHVID,Public
+308,COUGHVID; Coswara; COVID-19 Cough Dataset; Private hospital cough dataset; Project Achoo Dataset; Virufy,Mixed
+312,Cambridge COVID-19 Sounds Dataset; QU Cough Dataset,Mixed
+320,ICBHI 2017 Respiratory Sound Database,Public
+328,Firefly Sleep Dataset,Private
+336,Private tracheal breathing sound dataset,Private
+359,Cough sound files from SoundSnap,Public
+363,UCI Parkinson's voice dataset,Public
+365,BioBank Alzheimer Centre Limburg (BBACL),Private
+367,Private ChAMP dataset,Private
+374,BioBank Alzheimer Centre Limburg (BBACL),Private
+380,ICBHI 2017 Respiratory Sound Database,Public
+381,Private Ubi-AD smartwatch dataset,Private
+382,Private smartwatch breathing and guttural sound dataset,Private
+394,COUGHVID,Public
+398,ICBHI 2017 Respiratory Sound Database; JUT Respiratory Sound Dataset,Public
+400,Private respiratory activity dataset,Private
+402,ICBHI 2017 Respiratory Sound Database,Public
+403,Velcro Crackle Dataset; KAUH Respiratory Sound Dataset,Mixed
+416,Private bilingual speech emotion corpus; Berlin EMO-DB,Mixed
+418,EATD-Corpus; DAIC-WOZ,Public
+430,TORGO,Public
+431,Ace Alzheimer Center Barcelona Memory Clinic Speech Cohort,Private
+444,Coswara; Private local wearable clinical dataset,Mixed
+445,Public voice dataset,Public
+446,UNLP-CONICET; KaraOne,Public
+471,Vowels of Speakers with Parkinson's Disease and Parkinsonism Dataset,Public
+472,MDVR-KCL,Public

@@ -1,0 +1,41 @@
+﻿Deployment maturity,Deployment strategy,Privacy mechanism,n,Study IDs,BibTeX keys,Exact Study ID correspondence,Citation correspondence verified,Denominators verified,Percentages verified,Integrity status
+Concept validation,Edge,Access control and authentication,1,235,Pragadeeswaran2025study235,True,True,True,True,PASS
+Concept validation,Edge–Cloud,Local signal processing and inference,3,"52, 444, 445","Saleh2024study52,Ibam2026study444,Junior2026study445",True,True,True,True,PASS
+Concept validation,Edge–Cloud,De-identification,1,445,Junior2026study445,True,True,True,True,PASS
+Concept validation,Edge–Cloud,Raw-data avoidance,1,444,Ibam2026study444,True,True,True,True,PASS
+Concept validation,Edge–Cloud,Secure storage,1,445,Junior2026study445,True,True,True,True,PASS
+Concept validation,Federated Edge,Raw-data avoidance,11,"178, 192, 194, 228, 271, 295, 304, 305, 398, 402, 431","Kumar2025study178,Patil2024study192,Quan2025study194,Pratihar2025study228,Lin2025study271,Jabbar2025study295,Altalbe2023study304,Thandu2024study305,Shaikh2023study398,Jabbar2026study402,BlazquezFolch2025study431",True,True,True,True,PASS
+Concept validation,Federated Edge,Federated privacy mechanisms,10,"178, 192, 194, 228, 271, 295, 304, 305, 398, 402","Kumar2025study178,Patil2024study192,Quan2025study194,Pratihar2025study228,Lin2025study271,Jabbar2025study295,Altalbe2023study304,Thandu2024study305,Shaikh2023study398,Jabbar2026study402",True,True,True,True,PASS
+Concept validation,Federated Edge,Local model training,5,"178, 192, 194, 228, 271","Kumar2025study178,Patil2024study192,Quan2025study194,Pratihar2025study228,Lin2025study271",True,True,True,True,PASS
+Concept validation,Federated Edge,Local signal processing and inference,5,"295, 304, 398, 402, 431","Jabbar2025study295,Altalbe2023study304,Shaikh2023study398,Jabbar2026study402,BlazquezFolch2025study431",True,True,True,True,PASS
+Concept validation,Federated Edge,De-identification,2,"304, 305","Altalbe2023study304,Thandu2024study305",True,True,True,True,PASS
+Concept validation,Federated Edge,Blockchain-based security,1,305,Thandu2024study305,True,True,True,True,PASS
+Concept validation,Federated Edge,Data minimisation and retention,1,305,Thandu2024study305,True,True,True,True,PASS
+Concept validation,Federated Edge,Encryption and secure communication,1,305,Thandu2024study305,True,True,True,True,PASS
+Functional prototype,Cloud,Access control and authentication,1,21,Carron2021study21,True,True,True,True,PASS
+Functional prototype,Edge,Local signal processing and inference,9,"59, 123, 151, 197, 211, 222, 281, 328, 382","Khan2025study59,Albini2025study123,Al2024study151,Ward2021study197,TrongThanh2025study211,Torres2024study222,Kim2025study281,Tiron2020study328,Wu2023study382",True,True,True,True,PASS
+Functional prototype,Edge,Raw-data avoidance,3,"222, 328, 382","Torres2024study222,Tiron2020study328,Wu2023study382",True,True,True,True,PASS
+Functional prototype,Edge,Content filtering,1,382,Wu2023study382,True,True,True,True,PASS
+Functional prototype,Edge,Data minimisation and retention,1,123,Albini2025study123,True,True,True,True,PASS
+Functional prototype,Edge–Cloud,Access control and authentication,2,"257, 359","Kim2021study257,Petrellis2021study359",True,True,True,True,PASS
+Functional prototype,Edge–Cloud,Data minimisation and retention,1,359,Petrellis2021study359,True,True,True,True,PASS
+Functional prototype,Edge–Cloud,De-identification,1,359,Petrellis2021study359,True,True,True,True,PASS
+Functional prototype,Edge–Cloud,Encryption and secure communication,1,359,Petrellis2021study359,True,True,True,True,PASS
+Functional prototype,Edge–Cloud,Local signal processing and inference,1,359,Petrellis2021study359,True,True,True,True,PASS
+Functional prototype,Edge–Cloud,Secure storage,1,359,Petrellis2021study359,True,True,True,True,PASS
+Functional prototype,Federated Edge,Federated privacy mechanisms,1,191,Hoang2023study191,True,True,True,True,PASS
+Functional prototype,Federated Edge,Local model training,1,191,Hoang2023study191,True,True,True,True,PASS
+Functional prototype,Federated Edge,Local signal processing and inference,1,191,Hoang2023study191,True,True,True,True,PASS
+Functional prototype,Federated Edge,Raw-data avoidance,1,191,Hoang2023study191,True,True,True,True,PASS
+Functional prototype,Local,Local signal processing and inference,1,232,Saleem2020study232,True,True,True,True,PASS
+Pilot deployment,Cloud,Data minimisation and retention,5,"11, 240, 260, 292, 308","AndreuPerez2021study11,Santamaria2025study240,SokoSzawowska2024study260,Mishra2024study292,Ponomarchuk2022study308",True,True,True,True,PASS
+Pilot deployment,Cloud,De-identification,4,"11, 142, 292, 312","AndreuPerez2021study11,Wasserzug2023study142,Mishra2024study292,Rahman2022study312",True,True,True,True,PASS
+Pilot deployment,Cloud,Access control and authentication,3,"9, 142, 292","Migliorelli2023study9,Wasserzug2023study142,Mishra2024study292",True,True,True,True,PASS
+Pilot deployment,Cloud,Secure storage,2,"9, 292","Migliorelli2023study9,Mishra2024study292",True,True,True,True,PASS
+Pilot deployment,Cloud,Encryption and secure communication,1,11,AndreuPerez2021study11,True,True,True,True,PASS
+Pilot deployment,Edge,Local signal processing and inference,2,"32, 165","He2022study32,RivasNavarrete2025study165",True,True,True,True,PASS
+Pilot deployment,Edge,De-identification,1,32,He2022study32,True,True,True,True,PASS
+Pilot deployment,Edge–Cloud,Local signal processing and inference,3,"154, 266, 381","Altshuler2023study154,TranAnh2022study266,Wu2024study381",True,True,True,True,PASS
+Pilot deployment,Edge–Cloud,Data minimisation and retention,2,"154, 266","Altshuler2023study154,TranAnh2022study266",True,True,True,True,PASS
+Pilot deployment,Edge–Cloud,Content filtering,1,381,Wu2024study381,True,True,True,True,PASS
+Pilot deployment,Edge–Cloud,De-identification,1,381,Wu2024study381,True,True,True,True,PASS

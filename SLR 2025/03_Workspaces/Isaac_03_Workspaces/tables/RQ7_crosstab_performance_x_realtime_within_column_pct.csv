@@ -1,0 +1,7 @@
+﻿Computational performance category,"Claimed, not demonstrated",Computational real-time demonstrated,Operational real-time demonstrated,Not reported
+Runtime performance,6.451612903225806,47.368421052631575,50.0,0.0
+Resource footprint,3.225806451612903,24.561403508771928,50.0,5.555555555555555
+Model complexity,12.903225806451612,15.789473684210526,0.0,5.555555555555555
+Training efficiency,0.0,8.771929824561402,0.0,13.88888888888889
+Communication efficiency,3.225806451612903,3.508771929824561,0.0,11.11111111111111
+Not reported,74.19354838709677,0.0,0.0,63.888888888888886

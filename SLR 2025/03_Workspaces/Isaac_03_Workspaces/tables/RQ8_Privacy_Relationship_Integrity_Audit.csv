@@ -1,0 +1,5 @@
+﻿Relationship,Unique studies,Corpus denominator,Corpus coverage (%),Privacy categories,Computational categories,Study-category combinations,Matrix total,Privacy dimension multi-label,Computational dimension multi-label,Exact corpus correspondence,Cell-level study correspondence verified,Unique-study denominators verified,Applicable marginal checks passed,Additional categorisation,Integrity status
+privacy_deployment,92,92,100.0,12,6,145,145,True,False,True,True,True,True,False,PASS
+privacy_infrastructure,92,92,100.0,12,9,318,318,True,True,True,True,True,True,False,PASS
+privacy_realtime,92,92,100.0,12,4,145,145,True,False,True,True,True,True,False,PASS
+privacy_maturity,92,92,100.0,12,3,145,145,True,False,True,True,True,True,False,PASS
