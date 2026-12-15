@@ -1,0 +1,13 @@
+﻿Dataset,Input file,Source workspace,Rows,Unique studies,Corpus coverage (%),Representation
+df,data_extraction_processed_RQ4_RQ8.csv,RQ4_RQ8 — analytical input,92,92,100.0,Study-level
+workflow_detailed,workflow_layer_operation_long.csv,RQ4_RQ8 — analytical input,537,92,100.0,Relational
+workflow,workflow_layer_operation_categorised.csv,RQ4_RQ8 — analytical input,537,92,100.0,Relational
+infra,infrastructure_type_long.csv,RQ4_RQ8 — analytical input,207,92,100.0,Relational
+capability,computational_capability_long.csv,RQ4_RQ8 — analytical input,93,92,100.0,Relational
+infra_capability,infrastructure_capability_long.csv,RQ4_RQ8 — analytical input,207,92,100.0,Relational
+deployment,architectural_deployment_strategy_prepared.csv,General_RQ1_RQ3 — shared input,92,92,100.0,Study-level
+maturity,deployment_maturity_prepared.csv,RQ4_RQ8 — analytical input,92,92,100.0,Study-level
+realtime,realtime_capability_prepared.csv,RQ4_RQ8 — analytical input,92,92,100.0,Study-level
+comp_perf,computational_performance_long.csv,RQ4_RQ8 — analytical input,126,92,100.0,Relational
+privacy_detailed,privacy_mechanism_long.csv,RQ4_RQ8 — analytical input,157,92,100.0,Relational
+privacy,privacy_mechanism_categorised.csv,RQ4_RQ8 — analytical input,145,92,100.0,Relational

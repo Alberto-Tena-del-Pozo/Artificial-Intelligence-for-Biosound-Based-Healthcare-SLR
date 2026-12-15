@@ -1,6 +1,6 @@
 # Data extraction and audit
 
-This directory contains the prompts used for data extraction and the subsequent audit for the systematic review *Artificial Intelligence for Biosound-Based Healthcare: A Systematic Review of Machine Learning, Deployment Architectures, and Technological Maturity*.
+This directory contains the prompts used for data extraction and the subsequent audit for the systematic review *From Algorithms to Deployment: A Systematic Review of Machine-Learning Systems for Biosound-Based Healthcare*.
 
 ## Workflow
 
@@ -31,5 +31,5 @@ The reviewer retains defensible entries, checks the source further when the supp
 ## AI tool
 
 - **Tool:** ChatGPT Plus (OpenAI).
-- **Model:** [GPT-6]
+- **Model:** GPT-5.5
 - **Training setting:** The “Improve the model for everyone” setting was turned off during data extraction and the subsequent audit.

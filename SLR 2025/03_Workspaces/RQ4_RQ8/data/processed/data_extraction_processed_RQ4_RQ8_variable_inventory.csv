@@ -1,0 +1,61 @@
+﻿Column,Origin,Data type,Non-missing values,Missing values
+Study ID,Base processed master,int64,92,0
+Title,Base processed master,str,92,0
+ISSN,Base processed master,str,92,0
+Journal,Base processed master,str,92,0
+Authors,Base processed master,str,92,0
+Publication year,Base processed master,int64,92,0
+Country of origin,Base processed master,str,92,0
+Study aim,Base processed master,str,92,0
+Targeted disorder / application domain,Base processed master,str,92,0
+Clinical or functional purpose,Base processed master,str,92,0
+Study design,Base processed master,str,92,0
+Database,Base processed master,str,92,0
+Data availability,Base processed master,str,92,0
+Sample Size,Base processed master,str,92,0
+Biosound modality,Base processed master,str,92,0
+Feature sets,Base processed master,str,92,0
+Additional data,Base processed master,str,92,0
+ML paradigm,Base processed master,str,92,0
+Proposed ML algoritm,Base processed master,str,92,0
+Computational workflow architecture,Base processed master,str,92,0
+Computational infrastructure,Base processed master,str,92,0
+Architectural deployment strategy,Base processed master,str,92,0
+Deployment maturity,Base processed master,str,92,0
+Clinical Setting,Base processed master,str,92,0
+Real-time capability,Base processed master,str,92,0
+Privacy/confidential mechanisms,Base processed master,str,92,0
+Explainability,Base processed master,str,92,0
+Primary ML Task(s),Base processed master,str,92,0
+Quantitative ML result(s),Base processed master,str,92,0
+Quantitative computational result(s),Base processed master,str,92,0
+Type(s) of validation,Base processed master,str,92,0
+Targeted disorder standardized,Base processed master,str,92,0
+Clinical/Healthcare domain,Base processed master,str,92,0
+Clinical purpose standardized,Base processed master,str,92,0
+Clinical Setting standardized,Base processed master,str,92,0
+Biosound modality standardized,Base processed master,str,92,0
+Acquisition task standardized,Base processed master,str,92,0
+ML paradigm standardized,Base processed master,str,92,0
+Algorithmic family,Base processed master,str,92,0
+Architectural / modelling characteristic,Base processed master,str,13,79
+Primary ML task standardized,Base processed master,str,92,0
+Explainability standardized,Base processed master,str,92,0
+Feature set standardized,Base processed master,str,92,0
+Additional data family,Base processed master,str,92,0
+Architectural deployment strategy standardized,Base processed master,str,92,0
+Country of origin standardized,Base processed master,str,92,0
+XAI method(s),Base processed master,str,10,82
+Participant reporting status,Base processed master,str,92,0
+Participant N (conservative),Base processed master,float64,40,52
+Deployment maturity standardized,RQ4-RQ8 analytical consolidation,str,92,0
+Real-time capability standardized,RQ4-RQ8 analytical consolidation,str,92,0
+Workflow layers,RQ4-RQ8 analytical consolidation,str,92,0
+Workflow operations,RQ4-RQ8 analytical consolidation,str,92,0
+Infrastructure types,RQ4-RQ8 analytical consolidation,str,92,0
+Computational capabilities,RQ4-RQ8 analytical consolidation,str,92,0
+Validation strategies,RQ4-RQ8 analytical consolidation,str,92,0
+Validation independence,RQ4-RQ8 analytical consolidation,str,92,0
+ML metrics reported,RQ4-RQ8 analytical consolidation,str,92,0
+Computational performance categories,RQ4-RQ8 analytical consolidation,str,92,0
+Privacy mechanisms,RQ4-RQ8 analytical consolidation,str,92,0

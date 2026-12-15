@@ -1,51 +1,58 @@
-# Artificial-Intelligence-for-Biosound-Based-Healthcare-SLR
+# From Algorithms to Deployment: A Systematic Review of Machine-Learning Systems for Biosound-Based Healthcare
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22214645.svg)](https://doi.org/10.5281/zenodo.22214645)
-Protocol, methodological resources, and supplementary materials for a systematic review of machine learning using biosound signals for health condition detection via mobile and wearable technologies.
-## Systematic Review Protocol
 
-The `protocol/` directory contains the prospectively deposited protocol for the systematic literature review.
+This repository contains the protocol, data, code and results of the systematic review.
 
-The protocol defines the review scope, research questions, literature search strategy, eligibility criteria, study selection procedure, quality assessment, data extraction framework, and planned evidence synthesis.
+The review examines how machine learning has been applied to biosounds, such as voice, speech, cough, breathing and snoring, for health condition detection and monitoring. It covers studies published in English between January 2020 and June 2026, and includes 92 of them.
 
-### Current Version
+## Contents
 
-- **Version:** 1.0
-- **Date:** 31 August 2026
-- **File:** `protocol/SLR_Protocol_v1.0.pdf`
+| Folder | Contents |
+| --- | --- |
+| [`protocol/`](protocol/) | Review protocol, version 1.0 (31 August 2026) |
+| [`data-extraction/`](data-extraction/) | Prompts used for data extraction and for the later audit |
+| [`SLR 2025/`](SLR%202025/) | Data, notebooks, tables and figures of the review |
 
-This version represents the review protocol deposited prior to completion of the systematic review.
+## Research questions
 
-## Repository Development
+| Question | Topic |
+| --- | --- |
+| RQ1 | Clinical scope and healthcare applications |
+| RQ2 | Biosound data and computational representations |
+| RQ3 | Machine-learning methods |
+| RQ4 | Computational architecture and processing distribution |
+| RQ5 | Deployment maturity and clinical translation |
+| RQ6 | Predictive evidence and validation quality |
+| RQ7 | Computational performance and real-time evidence |
+| RQ8 | Privacy-preserving mechanisms |
 
-This repository will be progressively expanded to provide methodological documentation and supplementary materials associated with the systematic review.
+## Reproducing the results
 
-Future materials may include:
+All tables and figures can be regenerated from the extraction workbook by running the notebooks. The [README of the `SLR 2025` folder](SLR%202025/README.md) explains the installation, the running order and how to read the results.
 
-- Search strategies
-- Data extraction documentation
-- Supplementary tables
-- Analysis resources
-- Additional materials supporting the transparency and reproducibility of the review
+## Versions and citation
 
-The deposited protocol will remain preserved as a versioned record. Subsequent additions to the repository will not retrospectively modify the documented protocol version.
+Each version has its own DOI. Please cite the one you use.
 
-## Citation
+### Complete repository (v2.0)
 
-The systematic review protocol (Version 1.0) is permanently archived in Zenodo.
+Protocol, extraction prompts, data, code and results of the review.
 
-**DOI:** [10.5281/zenodo.22214645](https://doi.org/10.5281/zenodo.22214645)
+> Tena del Pozo, A., Torres Espuña, I., León, B., & Solsona, F. (2026). *Protocol, Data and Analysis of the Systematic Literature Review: From Algorithms to Deployment: A Systematic Review of Machine-Learning Systems for Biosound-Based Healthcare* (Version v2.0) [Data set]. Zenodo. DOI available in the *Versions* section of the [Zenodo record](https://doi.org/10.5281/zenodo.22214645).
 
-If you use or refer to this protocol, please cite:
+### Review protocol only (v1.0)
+
+Deposited on 31 August 2026, before the review was completed.
 
 > Tena del Pozo, A., Torres Espuña, I., León, B., & Solsona, F. (2026). *Protocol of the Systematic Literature Review: Artificial Intelligence for Biosound-Based Healthcare: A Systematic Review of Machine Learning, Deployment Architectures, and Technological Maturity* (Version v1.0). Zenodo. https://doi.org/10.5281/zenodo.22214645
 
+The protocol file is the same in both versions. It keeps the initial title of the review, which was changed later.
+
+## Contact
+
+Alberto Tena, Universitat de Lleida: alberto.tena@udl.cat
+
 ## Licence
 
-Unless otherwise stated, the original research and documentation materials contained in this repository are licensed under the **Creative Commons Attribution 4.0 International Licence (CC BY 4.0)**.
-
-Under this licence, the materials may be shared and adapted for any purpose, provided that appropriate attribution is given to the original authors.
-
-Third-party materials, where applicable, remain subject to their respective copyright and licensing terms.
-
-For further information, see the [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/).
-
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The materials can be shared and adapted with appropriate credit to the authors. Third-party materials keep their own licences.

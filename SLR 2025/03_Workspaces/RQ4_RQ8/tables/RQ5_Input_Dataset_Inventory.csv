@@ -1,0 +1,9 @@
+﻿Dataset,Input file,Source workspace,Rows,Unique studies,Corpus coverage (%),Representation,Exact Study ID correspondence,Integrity status
+df,data_extraction_processed_RQ4_RQ8.csv,RQ4_RQ8,92,92,100.0,Single-label / study-level,True,PASS
+maturity,deployment_maturity_prepared.csv,RQ4_RQ8,92,92,100.0,Single-label / study-level,True,PASS
+realtime,realtime_capability_prepared.csv,RQ4_RQ8,92,92,100.0,Single-label / study-level,True,PASS
+disorder,targeted_disorder_long.csv,General_RQ1_RQ3,133,92,100.0,Multi-label / long-format,True,PASS
+purpose,clinical_purpose_long.csv,General_RQ1_RQ3,121,92,100.0,Multi-label / long-format,True,PASS
+setting,clinical_setting_long.csv,General_RQ1_RQ3,141,92,100.0,Multi-label / long-format,True,PASS
+biosound,biosound_long.csv,General_RQ1_RQ3,128,92,100.0,Multi-label / long-format,True,PASS
+deployment,architectural_deployment_strategy_prepared.csv,General_RQ1_RQ3,92,92,100.0,Single-label / study-level,True,PASS
