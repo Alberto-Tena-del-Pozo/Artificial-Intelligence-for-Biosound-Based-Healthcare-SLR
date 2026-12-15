@@ -3,6 +3,7 @@ message: "If you use this repository, please cite it as below."
 type: dataset
 title: "Protocol, Data and Analysis of the Systematic Literature Review: From Algorithms to Deployment: A Systematic Review of Machine-Learning Systems for Biosound-Based Healthcare"
 version: "v2.0"
+doi: "10.5281/zenodo.25253515"
 date-released: "2026-12-15"
 authors:
   - family-names: "Tena del Pozo"

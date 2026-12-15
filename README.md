@@ -1,6 +1,6 @@
 # From Algorithms to Deployment: A Systematic Review of Machine-Learning Systems for Biosound-Based Healthcare
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22214645.svg)](https://doi.org/10.5281/zenodo.22214645)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25253515.svg)](https://doi.org/10.5281/zenodo.25253515)
 
 This repository contains the protocol, data, code and results of the systematic review.
 
@@ -39,7 +39,7 @@ Each version has its own DOI. Please cite the one you use.
 
 Protocol, extraction prompts, data, code and results of the review.
 
-> Tena del Pozo, A., Torres Espuña, I., León, B., & Solsona, F. (2026). *Protocol, Data and Analysis of the Systematic Literature Review: From Algorithms to Deployment: A Systematic Review of Machine-Learning Systems for Biosound-Based Healthcare* (Version v2.0) [Data set]. Zenodo. DOI available in the *Versions* section of the [Zenodo record](https://doi.org/10.5281/zenodo.22214645).
+> Tena del Pozo, A., Torres Espuña, I., León, B., & Solsona, F. (2026). *Protocol, Data and Analysis of the Systematic Literature Review: From Algorithms to Deployment: A Systematic Review of Machine-Learning Systems for Biosound-Based Healthcare* (Version v2.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25253515
 
 ### Review protocol only (v1.0)
 
