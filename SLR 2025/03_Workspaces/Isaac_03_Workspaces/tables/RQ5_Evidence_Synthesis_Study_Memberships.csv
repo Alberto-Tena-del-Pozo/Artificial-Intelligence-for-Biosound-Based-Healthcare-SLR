@@ -26,7 +26,7 @@
 138,Concept validation,Edge,"Claimed, not demonstrated",Respiratory disorders,COVID-19,Breathing sounds,Alkhodari and Khandoker (2022)
 139,Pilot deployment,Edge,Not reported,Speech/voice and communication disorders,Neurogenic speech impairment,Speech,Lauraitis et al. (2020)
 142,Pilot deployment,Cloud,Not reported,Mental health,Major depressive disorder,Speech,Wasserzug et al. (2023)
-151,Functional prototype,Edge,Computational real-time demonstrated,Neurological disorders,Parkinson’s disease,Voice,Majidinia el al. (2024)
+151,Functional prototype,Edge,Computational real-time demonstrated,Neurological disorders,Parkinson’s disease,Voice,Majidinia et al. (2024)
 154,Pilot deployment,Edge–Cloud,Not reported,Respiratory disorders,COVID-19,Cough,Altshuler et al. (2023)
 157,Concept validation,Cloud,Computational real-time demonstrated,Neurological disorders,Parkinson’s disease,Voice,Abirami and Karthikeyan (2023)
 161,Pilot deployment,Cloud,Not reported,Neurological disorders,Parkinson’s disease,Voice,Guo et al. (2025)

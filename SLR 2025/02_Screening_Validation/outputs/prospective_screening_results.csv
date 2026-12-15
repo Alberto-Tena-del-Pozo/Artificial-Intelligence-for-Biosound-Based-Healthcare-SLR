@@ -1,0 +1,4 @@
+﻿Comparison,Agreement statistic,Value,Compared records,Observed agreement,Disagreements
+AT vs IT,Cohen's kappa,0.819,67,0.94,4
+AT vs BL,Cohen's kappa,0.791,67,0.925,5
+AT vs IT vs BL,Fleiss' kappa,0.771,67,,

@@ -93,7 +93,7 @@ Computational performance,Model complexity,Multi-label,15,16.304347826086957,92,
 Computational performance,Training efficiency,Multi-label,10,10.869565217391305,92,Substantive category
 Computational performance,Communication efficiency,Multi-label,7,7.608695652173914,92,Substantive category
 Privacy mechanisms,Not reported,Multi-label,50,54.347826086956516,92,Not reported
-Privacy mechanisms,Local processing,Multi-label,25,27.173913043478258,92,Substantive category
+Privacy mechanisms,Local signal processing and inference,Multi-label,25,27.173913043478258,92,Substantive category
 Privacy mechanisms,Raw-data avoidance,Multi-label,16,17.391304347826086,92,Substantive category
 Privacy mechanisms,Federated privacy mechanisms,Multi-label,11,11.956521739130435,92,Substantive category
 Privacy mechanisms,Data minimisation and retention,Multi-label,10,10.869565217391305,92,Substantive category

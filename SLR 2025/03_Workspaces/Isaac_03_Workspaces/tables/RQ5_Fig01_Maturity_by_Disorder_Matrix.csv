@@ -19,3 +19,7 @@ Bronchitis,1,1,0
 Cough detection,0,2,0
 Cough type classification,0,2,0
 Major depressive disorder,0,0,2
+Obstructive sleep apnoea,1,1,0
+Respiratory activity monitoring,0,1,1
+Respiratory disease,0,1,1
+Stress,1,1,0

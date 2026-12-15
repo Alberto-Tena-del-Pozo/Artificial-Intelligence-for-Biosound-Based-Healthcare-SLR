@@ -7,38 +7,38 @@ Mild cognitive impairment,6,6.521739130434782
 Depression,5,5.434782608695652
 Asthma,4,4.3478260869565215
 Upper respiratory tract infection,4,4.3478260869565215
-Emotion recognition,3,3.260869565217391
-Dementia,3,3.260869565217391
-Bronchiectasis,3,3.260869565217391
 Alzheimer’s disease,3,3.260869565217391
+Bronchiectasis,3,3.260869565217391
+Dementia,3,3.260869565217391
+Emotion recognition,3,3.260869565217391
 Snoring,3,3.260869565217391
 Adventitious respiratory sounds,2,2.1739130434782608
-Obstructive sleep apnoea,2,2.1739130434782608
-Stress,2,2.1739130434782608
-Respiratory disease,2,2.1739130434782608
-Respiratory activity monitoring,2,2.1739130434782608
 Anxiety,2,2.1739130434782608
 Bronchiolitis,2,2.1739130434782608
 Bronchitis,2,2.1739130434782608
+Cough detection,2,2.1739130434782608
 Cough type classification,2,2.1739130434782608
 Major depressive disorder,2,2.1739130434782608
-Cough detection,2,2.1739130434782608
-Central sleep apnoea,1,1.0869565217391304
+Obstructive sleep apnoea,2,2.1739130434782608
+Respiratory activity monitoring,2,2.1739130434782608
+Respiratory disease,2,2.1739130434782608
+Stress,2,2.1739130434782608
 Amyotrophic lateral sclerosis,1,1.0869565217391304
-Bipolar disorder,1,1.0869565217391304
-Attention-deficit/hyperactivity disorder,1,1.0869565217391304
 Assistive communication,1,1.0869565217391304
-Nocturnal sleep sounds,1,1.0869565217391304
-Neurogenic speech impairment,1,1.0869565217391304
-Huntington’s disease,1,1.0869565217391304
-Lower respiratory tract infection,1,1.0869565217391304
-Heart failure,1,1.0869565217391304
+Attention-deficit/hyperactivity disorder,1,1.0869565217391304
+Bipolar disorder,1,1.0869565217391304
+Central sleep apnoea,1,1.0869565217391304
 Cerebral palsy,1,1.0869565217391304
 Chronic respiratory disease,1,1.0869565217391304
 Dysarthria,1,1.0869565217391304
-Sleep-disordered breathing,1,1.0869565217391304
-Sleep staging,1,1.0869565217391304
+Heart failure,1,1.0869565217391304
+Huntington’s disease,1,1.0869565217391304
+Lower respiratory tract infection,1,1.0869565217391304
+Neurogenic speech impairment,1,1.0869565217391304
+Nocturnal sleep sounds,1,1.0869565217391304
 Sleep quality,1,1.0869565217391304
+Sleep staging,1,1.0869565217391304
+Sleep-disordered breathing,1,1.0869565217391304
 Speech impairment,1,1.0869565217391304
 Stroke,1,1.0869565217391304
 Stroke-related impairment,1,1.0869565217391304

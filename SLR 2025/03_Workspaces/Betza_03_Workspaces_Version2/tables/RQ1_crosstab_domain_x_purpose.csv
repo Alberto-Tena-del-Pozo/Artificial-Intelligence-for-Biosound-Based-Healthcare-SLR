@@ -1,7 +1,7 @@
-﻿Clinical/Healthcare domain,Classification,Event detection,Severity assessment,Monitoring,Functional assessment,Prognosis,Detection,Screening,Intervention
-Neurological disorders,26,0,5,1,3,0,1,0,0
-Respiratory disorders,30,3,0,1,0,1,0,1,0
-Other disorders / healthcare applications,8,3,0,0,0,0,1,0,0
+﻿Clinical/Healthcare domain,Classification,Event detection,Severity assessment,Monitoring,Functional assessment,Detection,Prognosis,Screening,Intervention
+Neurological disorders,26,0,5,1,3,1,0,0,0
+Respiratory disorders,30,3,0,1,0,0,1,1,0
+Other disorders / healthcare applications,8,3,0,0,0,1,0,0,0
 Mental health,8,1,0,2,0,1,1,0,0
 Sleep-related disorders,6,2,1,1,0,0,0,1,1
 Speech/voice and communication disorders,4,0,0,0,0,0,0,0,0

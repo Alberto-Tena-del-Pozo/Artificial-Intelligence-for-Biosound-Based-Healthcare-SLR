@@ -1,0 +1,16 @@
+﻿Validation check,Status
+Original validation sample size,PASS
+Unique validation Study IDs,PASS
+Not retrieved Study IDs,PASS
+Evaluable records (AT vs IT),PASS
+Evaluable records (AT vs BL),PASS
+Evaluable records (three reviewers),PASS
+Cohen's kappa (AT vs IT),PASS
+Cohen's kappa (AT vs BL),PASS
+Fleiss' kappa (three reviewers),PASS
+Observed agreement (AT vs IT),PASS
+Observed agreement (AT vs BL),PASS
+Disagreements (AT vs IT),PASS
+Disagreements (AT vs BL),PASS
+Records requiring consensus,PASS
+Authoritative workbook unchanged,PASS

@@ -2,18 +2,18 @@ Feature set analytical,n,%
 MFCCs,48,52.17391304347826
 Temporal features,31,33.69565217391305
 Spectral features,26,28.26086956521739
-Prosodic features,22,23.91304347826087
 Phonatory features,22,23.91304347826087
+Prosodic features,22,23.91304347826087
 Mel-spectrograms,20,21.73913043478261
 Nonlinear acoustic features,15,16.304347826086957
 Spectrograms,11,11.956521739130435
-Wavelet-based representations,6,6.521739130434782
 Chroma features,6,6.521739130434782
 Raw waveforms,6,6.521739130434782
+Wavelet-based representations,6,6.521739130434782
 Other cepstral features,5,5.434782608695652
-Linguistic features,3,3.260869565217391
 Deep embeddings,3,3.260869565217391
+Linguistic features,3,3.260869565217391
 Unspecified acoustic features,3,3.260869565217391
 Cochleagram representations,1,1.0869565217391304
-Not reported,1,1.0869565217391304
 Fourier–Bessel Series Expansion coefficients,1,1.0869565217391304
+Not reported,1,1.0869565217391304

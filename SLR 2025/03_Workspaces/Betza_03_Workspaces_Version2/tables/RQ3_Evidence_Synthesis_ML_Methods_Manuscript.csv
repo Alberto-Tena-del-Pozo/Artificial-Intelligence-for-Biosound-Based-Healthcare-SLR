@@ -6,7 +6,7 @@ Deep learning,CNN-based,CNN-based architecture;.,Multiclass classification,No ex
 Deep learning,CNN-based,CNN-based architecture; Kernel-based architecture.,Detection; Multiclass classification; Binary classification,Intrinsic interpretability mechanisms,Cloud,Imran et al.~\cite{Imran2020study51}
 Deep learning,CNN-based,CNN-based architecture.,Binary classification,No explainability,Cloud,Kim et al.~\cite{Kim2023study78}
 Deep learning,CNN-based,Tree-based architecture; CNN-based architecture,Binary classification,Intrinsic interpretability mechanisms,Local,Costantini et al.~\cite{Costantini2022study131}
-Deep learning,CNN-based,CNN-based architecture,Binary classification,No explainability,Edge,Majidinia et al.~\cite{Majidinia2024study151}
+Deep learning,CNN-based,CNN-based architecture,Binary classification,No explainability,Edge,Majidinia et al.~\cite{Al2024study151}
 Deep learning,CNN-based,CNN-based architecture; Linear architecture,Detection; Binary classification,No explainability,Edge–Cloud,Altshuler et al.~\cite{Altshuler2023study154}
 Deep learning,CNN-based,CNN-based architecture.,Binary classification; Multiclass classification,No explainability,Edge,Rivas-Navarrete et al.~\cite{RivasNavarrete2025study165}
 Deep learning,CNN-based,CNN-based architecture.,Multiclass classification,No explainability,Cloud,Li et al.~\cite{Li2023study172}

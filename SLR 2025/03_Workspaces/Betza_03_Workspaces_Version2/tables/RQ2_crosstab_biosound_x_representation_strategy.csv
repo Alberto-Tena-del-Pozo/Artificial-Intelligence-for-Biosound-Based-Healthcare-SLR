@@ -1,8 +1,0 @@
-Biosound modality standardized,Data / representation augmentation,Dimensionality reduction,Embedding extraction,Feature engineering / segmentation,Feature fusion,Feature selection,Feature weighting,Learned feature extraction,None reported,Representation learning,Representation transformation / projection
-Breathing sounds,1,0,0,0,0,2,0,0,10,1,0
-Cough,1,1,2,0,0,3,0,1,11,1,3
-Non-speech sounds,0,0,0,0,0,1,0,1,1,0,1
-Respiratory sounds,0,0,0,0,0,1,0,1,9,1,3
-Snoring sounds,0,1,0,0,1,0,0,0,4,0,1
-Speech,1,1,2,1,1,8,1,0,22,0,2
-Voice,0,1,1,1,0,11,1,0,9,0,2

@@ -1,46 +1,46 @@
-Targeted disorder standardized,Remote patient monitoring,Remote screening,Home monitoring,Not reported,Community screening,Clinical research environment,Point-of-care screening,Specialist clinic,Home self-assessment,Hospital inpatient care,Home screening,Primary care,Hospital-based screening,Hospital outpatient care,Consumer digital health,Assistive communication,Preventive healthcare
-Parkinson’s disease,10,4,6,6,1,1,1,2,2,1,0,1,0,1,0,0,0
-COVID-19,4,10,0,1,5,0,3,0,2,1,2,0,1,0,0,0,0
-Chronic obstructive pulmonary disease,4,0,1,5,0,0,2,0,0,1,0,0,1,0,0,0,0
-Pneumonia,4,0,0,3,0,0,1,0,0,0,0,1,0,0,0,0,0
-Mild cognitive impairment,0,2,1,0,0,2,0,4,1,0,0,0,0,0,0,0,0
-Depression,1,1,0,2,0,1,0,0,0,0,0,0,0,0,0,0,0
+Targeted disorder standardized,Remote patient monitoring,Home monitoring,Remote screening,Not reported,Clinical research environment,Community screening,Point-of-care screening,Specialist clinic,Home self-assessment,Hospital inpatient care,Home screening,Hospital-based screening,Primary care,Consumer digital health,Hospital outpatient care,Assistive communication,Preventive healthcare
+Parkinson’s disease,10,6,4,6,1,1,1,2,2,1,0,0,1,0,1,0,0
+COVID-19,4,0,10,1,0,5,3,0,2,1,2,1,0,0,0,0,0
+Chronic obstructive pulmonary disease,4,1,0,5,0,0,2,0,0,1,0,1,0,0,0,0,0
+Pneumonia,4,0,0,3,0,0,1,0,0,0,0,0,1,0,0,0,0
+Mild cognitive impairment,0,1,2,0,2,0,0,4,1,0,0,0,0,0,0,0,0
+Depression,1,0,1,2,1,0,0,0,0,0,0,0,0,0,0,0,0
 Asthma,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0
 Upper respiratory tract infection,2,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0
-Emotion recognition,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0
-Dementia,0,0,0,0,0,2,0,2,1,0,0,0,0,0,0,0,0
+Alzheimer’s disease,0,1,2,0,0,0,0,2,0,0,0,0,0,0,0,0,0
 Bronchiectasis,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-Alzheimer’s disease,0,2,1,0,0,0,0,2,0,0,0,0,0,0,0,0,0
-Snoring,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dementia,0,0,0,0,2,0,0,2,1,0,0,0,0,0,0,0,0
+Emotion recognition,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+Snoring,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 Adventitious respiratory sounds,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0
-Obstructive sleep apnoea,0,0,2,0,0,2,0,0,0,0,1,0,0,0,0,0,0
-Stress,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-Respiratory disease,2,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,0
-Respiratory activity monitoring,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0
-Anxiety,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Anxiety,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 Bronchiolitis,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 Bronchitis,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0
-Cough type classification,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
-Major depressive disorder,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-Cough detection,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-Central sleep apnoea,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-Amyotrophic lateral sclerosis,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-Bipolar disorder,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-Attention-deficit/hyperactivity disorder,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Cough detection,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Cough type classification,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+Major depressive disorder,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Obstructive sleep apnoea,0,2,0,0,2,0,0,0,0,0,1,0,0,0,0,0,0
+Respiratory activity monitoring,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0
+Respiratory disease,2,1,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0
+Stress,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Amyotrophic lateral sclerosis,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 Assistive communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-Nocturnal sleep sounds,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-Neurogenic speech impairment,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Attention-deficit/hyperactivity disorder,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Bipolar disorder,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Central sleep apnoea,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Cerebral palsy,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Chronic respiratory disease,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+Dysarthria,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Heart failure,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 Huntington’s disease,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 Lower respiratory tract infection,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-Heart failure,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-Cerebral palsy,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-Chronic respiratory disease,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0
-Dysarthria,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
-Sleep-disordered breathing,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Neurogenic speech impairment,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Nocturnal sleep sounds,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sleep quality,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 Sleep staging,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-Sleep quality,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Sleep-disordered breathing,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 Speech impairment,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-Stroke,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Stroke,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
 Stroke-related impairment,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 Suicide risk,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-Voice pathology,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Voice pathology,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0

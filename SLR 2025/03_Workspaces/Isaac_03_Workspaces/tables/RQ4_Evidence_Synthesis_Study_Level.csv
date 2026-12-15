@@ -47,7 +47,7 @@
 18,Edge,Functional prototype,Acquisition; Evaluation; Feature engineering; Inference; Storage; Training,Edge; Local workstation; On-device,Local workstation (GPU-accelerated); Mobile device,Not reported,\cite{Lauraitis2020study18}
 59,Edge,Functional prototype,Evaluation; Feature engineering; Inference; Preprocessing; Training,Edge; Local workstation,Edge device; Local workstation,Computational real-time demonstrated,\cite{Khan2025study59}
 123,Edge,Functional prototype,Feature engineering; Inference; Preprocessing; Storage,Edge,Edge device; Wearable device,Computational real-time demonstrated,\cite{Albini2025study123}
-151,Edge,Functional prototype,Feature engineering; Inference; Preprocessing,Edge,Edge device,Computational real-time demonstrated,\cite{Majidinia2024study151}
+151,Edge,Functional prototype,Feature engineering; Inference; Preprocessing,Edge,Edge device,Computational real-time demonstrated,\cite{Al2024study151}
 197,Edge,Functional prototype,Acquisition; Decision-making; Feature engineering; Inference; Preprocessing,Edge; On-device,Audio device; Edge device (NPU-accelerated),"Claimed, not demonstrated",\cite{Ward2021study197}
 211,Edge,Functional prototype,Feature engineering; Inference; Preprocessing; Training,Edge; Local workstation,Edge device; Local workstation (GPU-accelerated),Computational real-time demonstrated,\cite{TrongThanh2025study211}
 222,Edge,Functional prototype,Acquisition; Decision-making; Inference; Preprocessing,Edge; On-device,Audio device; Edge device,"Claimed, not demonstrated",\cite{Torres2024study222}

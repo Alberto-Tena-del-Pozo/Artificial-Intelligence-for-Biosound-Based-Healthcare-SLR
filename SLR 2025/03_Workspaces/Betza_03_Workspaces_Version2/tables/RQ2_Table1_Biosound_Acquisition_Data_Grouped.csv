@@ -95,7 +95,7 @@ Speech,Articulation / diadochokinesis,Homely Care dataset,Private,"Migliorelli e
 ,Word repetition / isolated words,Private respiratory activity dataset,Private,Suo et al. (2022): Participants: 31.,1,Suo et al. (2022),400
 Voice,Not reported,Cerrahpasa Parkinson Voice Dataset; Oxford Parkinson Voice Dataset,Public,"Abirami and Karthikeyan (2023): Participants: Cohort 1: 31 (23 PD, 8 HC); Cohort 2: 195 (147 PD, 48 HC).",1,Abirami and Karthikeyan (2023),157
 ,Not reported,Kay Elemetrics Voice Disorders Database,Public,Altalbe and Javed (2023): Participants: NR.,1,Altalbe and Javed (2023),304
-,Not reported,UCI Parkinson's Disease Dataset,Public,"Hamad et al. (2025): Participants: 31 (23 PD, 8 HC). | Saleh et al. (2024): Participants: 31 (23 PD, 8 HC). | Majidinia el al. (2024): Participants: NR.",3,Hamad et al. (2025); Saleh et al. (2024); Majidinia el al. (2024),"13, 52, 151"
+,Not reported,UCI Parkinson's Disease Dataset,Public,"Hamad et al. (2025): Participants: 31 (23 PD, 8 HC). | Saleh et al. (2024): Participants: 31 (23 PD, 8 HC). | Majidinia et al. (2024): Participants: NR.",3,Hamad et al. (2025); Saleh et al. (2024); Majidinia et al. (2024),"13, 52, 151"
 ,Not reported,UCI Parkinson's Telemonitoring Dataset,Public,"Anter et al. (2023): Participants: 42 PD. | Mishra et al. (2024): Participants: 31 (23 PD, 8 HC).",2,Anter et al. (2023); Mishra et al. (2024),"37, 292"
 ,Not reported,mPower Voice dataset,Public,"Pragadeeswaran and Kannimuthu (2025): Participants: 31 (23 PD, 8 HC).",1,Pragadeeswaran and Kannimuthu (2025),235
 ,Sustained phonation,Coswara; Virufy Open Cough dataset; Virufy Clinical-India-1 dataset,Public,"Aly et al. (2022): Participants: Cohort 1: 1,299 (1,173 HC, 126 CD); Cohort 2: NR.",1,Aly et al. (2022),291

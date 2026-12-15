@@ -1,8 +1,8 @@
-Biosound modality standardized,BFCCs,Cepstral features,Chroma features,Cochleagram representations,Deep embeddings,Dysphonia-related biomarkers,Fourier–Bessel Series Expansion coefficients,GFCCs,GTCCs,LPC features,LPC-derived cepstral coefficients,Linguistic features,MFCCs,Mel-spectrograms,Nonlinear acoustic features,Not reported,Phonatory features,Prosodic features,Raw waveforms,Spectral features,Spectrograms,Temporal features,Unspecified acoustic features,Wavelet Scattering Transform coefficients,Wavelet representations
-Breathing sounds,0,0,0,1,2,0,0,0,0,0,0,0,7,3,1,0,1,0,1,4,3,3,1,0,0
-Cough,0,1,1,1,1,0,0,0,0,1,0,0,12,8,0,0,2,1,1,5,3,5,2,0,0
-Non-speech sounds,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,1,2,0,2,0,0,0
-Respiratory sounds,1,0,1,0,0,0,1,1,0,0,0,0,10,6,0,0,0,0,2,4,3,4,0,0,2
-Snoring sounds,0,0,0,0,1,0,0,0,0,0,0,0,3,1,0,0,0,0,1,2,1,3,0,0,0
-Speech,0,1,4,1,1,0,0,0,2,0,1,3,20,8,4,0,11,17,1,13,2,17,0,1,2
-Voice,0,1,1,0,1,3,0,0,0,0,0,0,9,3,13,1,16,10,0,6,2,5,1,0,2
+Biosound modality standardized,Chroma features,Cochleagram representations,Deep embeddings,Fourier–Bessel Series Expansion coefficients,Linguistic features,MFCCs,Mel-spectrograms,Nonlinear acoustic features,Not reported,Other cepstral features,Phonatory features,Prosodic features,Raw waveforms,Spectral features,Spectrograms,Temporal features,Unspecified acoustic features,Wavelet-based representations
+Breathing sounds,0,1,2,0,0,7,3,1,0,0,1,0,1,4,3,3,1,0
+Cough,1,1,1,0,0,12,8,0,0,1,2,1,1,6,3,5,2,0
+Non-speech sounds,0,0,0,0,0,2,0,0,0,0,0,0,1,2,0,2,0,0
+Respiratory sounds,1,0,0,1,0,10,6,0,0,1,0,0,2,4,3,4,0,2
+Snoring sounds,0,0,1,0,0,3,1,0,0,0,0,0,1,2,1,3,0,0
+Speech,4,1,1,0,3,20,8,4,0,4,11,17,1,13,2,17,0,3
+Voice,1,0,1,0,0,9,3,13,1,1,16,10,0,6,2,5,1,2

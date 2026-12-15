@@ -26,7 +26,7 @@
 138,Subject-independent evaluation,Concept validation,Cross-validation,Accuracy; AUC; F-score; Precision; Sensitivity; Specificity,Respiratory disorders,COVID-19,Reported — exact,240,Alkhodari and Khandoker (2022)
 139,Not explicitly subject-independent,Pilot deployment,Hold-out validation,Accuracy,Speech/voice and communication disorders,Neurogenic speech impairment,Reported — exact,15,Lauraitis et al. (2020)
 142,Not explicitly subject-independent,Pilot deployment,Hold-out validation,Accuracy; Precision; Sensitivity; Specificity,Mental health,Major depressive disorder,Reported — exact,144,Wasserzug et al. (2023)
-151,Not explicitly subject-independent,Functional prototype,Cross-validation,Accuracy; Precision; Sensitivity; Specificity,Neurological disorders,Parkinson’s disease,Not reported,,Majidinia el al. (2024)
+151,Not explicitly subject-independent,Functional prototype,Cross-validation,Accuracy; Precision; Sensitivity; Specificity,Neurological disorders,Parkinson’s disease,Not reported,,Majidinia et al. (2024)
 154,Not explicitly subject-independent,Pilot deployment,Cross-validation; External validation,AUC; Other classification metrics; Precision; Sensitivity; Specificity,Respiratory disorders,COVID-19,Reported — complex,,Altshuler et al. (2023)
 157,Not explicitly subject-independent,Concept validation,Cross-validation; Hold-out validation,Accuracy; F-score; Matthews correlation coefficient (MCC),Neurological disorders,Parkinson’s disease,Reported — complex,,Abirami and Karthikeyan (2023)
 161,Not explicitly subject-independent,Pilot deployment,Cross-validation; External validation; Hold-out validation,Accuracy; AUC; Other classification metrics,Neurological disorders,Parkinson’s disease,Reported — complex,,Guo et al. (2025)

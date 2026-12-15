@@ -7,38 +7,38 @@ Mild cognitive impairment,1,0,0,2,2,1,0
 Depression,0,0,0,1,2,1,1
 Asthma,0,0,0,2,1,1,0
 Upper respiratory tract infection,0,0,0,1,1,2,0
-Emotion recognition,1,0,0,0,0,2,0
-Dementia,1,0,0,1,1,0,0
-Bronchiectasis,0,0,0,1,1,1,0
 Alzheimer’s disease,0,0,0,1,1,1,0
+Bronchiectasis,0,0,0,1,1,1,0
+Dementia,1,0,0,1,1,0,0
+Emotion recognition,1,0,0,0,0,2,0
 Snoring,0,0,1,0,1,1,0
 Adventitious respiratory sounds,0,0,0,0,1,0,1
-Obstructive sleep apnoea,1,0,0,0,0,1,0
-Stress,0,1,1,0,0,0,0
-Respiratory disease,0,0,0,0,0,2,0
-Respiratory activity monitoring,0,0,2,0,0,0,0
 Anxiety,0,0,0,1,1,0,0
 Bronchiolitis,0,0,0,1,0,1,0
 Bronchitis,0,0,0,1,0,1,0
+Cough detection,0,1,0,0,0,1,0
 Cough type classification,0,1,0,1,0,0,0
 Major depressive disorder,0,0,0,1,1,0,0
-Cough detection,0,1,0,0,0,1,0
-Central sleep apnoea,0,0,0,0,0,1,0
+Obstructive sleep apnoea,1,0,0,0,0,1,0
+Respiratory activity monitoring,0,0,2,0,0,0,0
+Respiratory disease,0,0,0,0,0,2,0
+Stress,0,1,1,0,0,0,0
 Amyotrophic lateral sclerosis,0,0,0,1,0,0,0
-Bipolar disorder,0,0,0,0,1,0,0
-Attention-deficit/hyperactivity disorder,0,0,0,0,1,0,0
 Assistive communication,0,0,0,0,0,1,0
-Nocturnal sleep sounds,0,0,0,0,1,0,0
-Neurogenic speech impairment,1,0,0,0,0,0,0
-Huntington’s disease,1,0,0,0,0,0,0
-Lower respiratory tract infection,0,0,0,0,0,1,0
-Heart failure,0,0,0,1,0,0,0
+Attention-deficit/hyperactivity disorder,0,0,0,0,1,0,0
+Bipolar disorder,0,0,0,0,1,0,0
+Central sleep apnoea,0,0,0,0,0,1,0
 Cerebral palsy,1,0,0,0,0,0,0
 Chronic respiratory disease,0,0,0,0,0,1,0
 Dysarthria,0,0,0,0,0,0,1
-Sleep-disordered breathing,0,0,0,0,0,1,0
-Sleep staging,0,0,0,0,0,1,0
+Heart failure,0,0,0,1,0,0,0
+Huntington’s disease,1,0,0,0,0,0,0
+Lower respiratory tract infection,0,0,0,0,0,1,0
+Neurogenic speech impairment,1,0,0,0,0,0,0
+Nocturnal sleep sounds,0,0,0,0,1,0,0
 Sleep quality,1,0,0,0,0,0,0
+Sleep staging,0,0,0,0,0,1,0
+Sleep-disordered breathing,0,0,0,0,0,1,0
 Speech impairment,0,0,0,0,0,1,0
 Stroke,0,0,0,1,0,0,0
 Stroke-related impairment,1,0,0,0,0,0,0
